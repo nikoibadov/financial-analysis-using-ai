@@ -60,6 +60,15 @@ td.r,th.r{text-align:right}tr.zero td{color:var(--muted)}tr.total td{font-weight
 .method{font-size:13.5px;color:var(--muted);display:grid;gap:6px}.method p{margin:0;max-width:82ch}
 @media (max-width:760px){.strip{grid-template-columns:repeat(2,minmax(0,1fr))}.two,.compare{grid-template-columns:minmax(0,1fr)}.kpis{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media (max-width:420px){.strip{grid-template-columns:minmax(0,1fr)}}
+@page{size:A4;margin:12mm 11mm 14mm;@bottom-right{content:counter(page) " / " counter(pages);font:9px "IBM Plex Mono",monospace;color:#5b6676}}
+@media print{body{background:#fff;font-size:10.5px}.wrap{max-width:none;padding:0;gap:16px}h1{font-size:24px}h2{font-size:14px}
+.lede{font-size:11px}.sig{padding:10px}.sig .v{font-size:20px}.sig .note,.legend,.quote .ctx,.method{font-size:9.5px}
+.pill{font-size:12px;padding:3px 9px}.panel{padding:12px}.tone{height:22px}.kpi .n{font-size:14px}.quote{padding:10px 12px}
+.quote blockquote{font-size:11.5px}.shift{padding:12px 14px}.shift p{font-size:11.5px}table{font-size:9.5px}th,td{padding:4px 6px}
+.sig,.kpi,.quote,.panel,.shift,section{break-inside:avoid}.two{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}
+.strip{grid-template-columns:repeat(3,minmax(0,1fr))}.kpis{grid-template-columns:repeat(4,minmax(0,1fr))}
+.eyebrow,.sig .k,th,.meta,.rank,.chip,.kpi .g,.kpi .l,.sec-head p{font-size:8.5px}.compare div,.compare li{font-size:10px}
+.legend{gap:4px 14px}.legend span{display:inline-block}}
 """
 
 E = html.escape
@@ -123,9 +132,13 @@ def render(L: dict, ticker: str = "", theme: str | None = None) -> str:
     # tone bar
     p = t["pct"]
     dr = t["drivers"]
+
+    def seg(k, col):          # no label on a sliver too thin to hold it; no element at all for 0%
+        return (f'<span class="num" style="width:{p[k]}%;background:var({col})">{str(p[k]) + "%" if p[k] >= 6 else ""}</span>'
+                if p[k] > 0 else "")
     parts.append(f"""<section aria-labelledby="tone-h"><div class="sec-head"><h2 id="tone-h">Tone breakdown</h2><p>Share of management words, by the sentence's rule score</p></div>
 <div class="panel"><div class="tone" role="img" aria-label="Positive {p['positive']} percent, neutral {p['neutral']} percent, cautious {p['cautious']} percent">
-<span class="num" style="width:{p['positive']}%;background:var(--pos)">{p['positive']}%</span><span class="num" style="width:{p['neutral']}%;background:var(--neu)">{p['neutral']}%</span><span class="num" style="width:{p['cautious']}%;background:var(--warn)">{p['cautious']}%</span></div>
+{seg('positive', '--pos')}{seg('neutral', '--neu')}{seg('cautious', '--warn')}</div>
 <div class="legend"><span><b style="background:var(--pos)"></b>Positive: {E(', '.join(dr.get('positive', [])) or '–')}</span>
 <span><b style="background:var(--neu)"></b>Neutral: sentences with no scored word (readouts, product walkthroughs)</span>
 <span><b style="background:var(--warn)"></b>Cautious: {E(', '.join(dr.get('cautious', [])) or '–')}</span></div></div></section>""")
@@ -135,7 +148,7 @@ def render(L: dict, ticker: str = "", theme: str | None = None) -> str:
             f'<div class="kpi" title="{E(n["source"])}"><span class="l">{E(n["metric"])}</span><span class="n num">{E(n["value"] or "–")}</span>'
             f'<span class="g {"up" if n["direction"] == "up" else "down" if n["direction"] == "down" else ""} num">{E(n["change"] or "level only")}</span></div>'
             for n in L["numbers"])
-        parts.append(f"""<section aria-labelledby="kpi-h"><div class="sec-head"><h2 id="kpi-h">Numbers reported on the call</h2><p>Extracted by pattern from management's sentences; hover for the source sentence</p></div><div class="kpis">{k}</div></section>""")
+        parts.append(f"""<section aria-labelledby="kpi-h"><div class="sec-head"><h2 id="kpi-h">Numbers reported on the call</h2><p>Extracted by pattern from management's sentences; check against the release</p></div><div class="kpis">{k}</div></section>""")
     # quotes
     if L.get("quotes"):
         qs = "".join(
@@ -174,3 +187,43 @@ def render(L: dict, ticker: str = "", theme: str | None = None) -> str:
             f"<title>{E(L['company'])} {E(q)} call signals</title>"
             "<link rel=preconnect href=https://fonts.googleapis.com><link rel=stylesheet href=\"https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans:wght@400;500;600&family=Space+Grotesk:wght@500;600;700&display=swap\">"
             f"<style>{CSS}</style></head><body><div class=wrap>" + "".join(parts) + "</div></body></html>")
+
+
+def _chrome() -> str | None:
+    import shutil
+    for c in ("/Applications/Google Chrome.app/Contents/MacOS/Google Chrome",
+              "/Applications/Microsoft Edge.app/Contents/MacOS/Microsoft Edge",
+              "/Applications/Chromium.app/Contents/MacOS/Chromium",
+              r"C:\Program Files\Google\Chrome\Application\chrome.exe",
+              r"C:\Program Files (x86)\Microsoft\Edge\Application\msedge.exe"):
+        if __import__("os").path.exists(c):
+            return c
+    for c in ("google-chrome", "chromium", "chromium-browser", "microsoft-edge"):
+        if shutil.which(c):
+            return shutil.which(c)
+    return None
+
+
+def to_pdf(L: dict, ticker: str, path) -> str:
+    """Write the dashboard as an A4 PDF (always the light theme). WeasyPrint first; headless Chrome/Edge if WeasyPrint
+    or its system libraries are missing. Returns the engine used; raises RuntimeError if neither is available."""
+    import pathlib
+    import subprocess
+    import tempfile
+    page = render(L, ticker, theme="light")
+    path = pathlib.Path(path)
+    try:
+        from weasyprint import HTML
+        HTML(string=page).write_pdf(str(path))
+        return "weasyprint"
+    except Exception as e:  # noqa: BLE001  (not installed, or pango/cairo missing)
+        why = f"{type(e).__name__}: {e}"
+    chrome = _chrome()
+    if not chrome:
+        raise RuntimeError(f"No PDF engine: WeasyPrint failed ({why}) and no Chrome/Edge was found")
+    with tempfile.TemporaryDirectory() as d:
+        src = pathlib.Path(d) / "page.html"
+        src.write_text(page, encoding="utf-8")
+        subprocess.run([chrome, "--headless=new", "--disable-gpu", "--no-pdf-header-footer", f"--print-to-pdf={path}",
+                        src.as_uri()], check=True, capture_output=True, timeout=120)
+    return "chrome"
