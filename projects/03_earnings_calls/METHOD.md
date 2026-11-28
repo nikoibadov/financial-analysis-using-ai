@@ -95,3 +95,14 @@ reproducibility). Code: `earnings/engine/`; tests: `tests/test_engine.py`.
   change. Mean tone before vs after for both executives (the other one is the control), permutation test, 4,000 draws.
 - **Market:** close on the trading day before the call to the day after, minus the local index (DAX for .DE,
   S&P 500 for US listings, ...), plus 20-day drift; Spearman correlation with management tone.
+
+- **Latest-call page** (`earnings/engine/latest.py`, `dashboard.py`; first section of the Earnings Calls page and of the
+  skill's output): the newest call against the one before, every field a fixed rule. Sentiment 0–10 = 5 + 2 × the
+  z-score of management's net ratio against the company's earlier calls in the sample (5 = a usual call, so the
+  boilerplate optimism every call shares is not rewarded). Tone split = words in management sentences whose rule
+  score is positive / zero / negative. Hedge words = whole-word counts of 10 terms, safe-harbor sentences excluded.
+  Guidance and capex = phrase rules on management sentences (questions and hypotheticals ignored; "upper end of the
+  range" = reaffirmed with a steer). Q&A rating per question: non-answer < 25 words, deflected = refusal phrase,
+  partial = short or < 20% overlap with the question's content words, else direct; score = 10 × weighted share.
+  Cautious quotes = management sentences with hedge words first, then the most negative rule score (questions
+  excluded). Key numbers are pattern-extracted from reported (not forward-looking) sentences and must be checked.

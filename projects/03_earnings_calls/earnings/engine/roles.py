@@ -50,8 +50,23 @@ def tag(turns: list[dict]) -> tuple[list[dict], str]:
             t["firm"] = firm or "Company"
         else:
             t["role"], t["firm"] = "analyst", firm
+    _untitled(turns)
     _one_per_call(turns, "CFO")
     return turns, company_firm(turns)
+
+
+def _untitled(turns: list[dict]) -> None:
+    """Speakers without a title ('Speaker 12', or a name with no company): an analyst if they only speak after the
+    first sell-side question and ask questions; otherwise management."""
+    first_q = next((i for i, t in enumerate(turns) if t["role"] == "analyst"), len(turns))
+    untitled = {t["speaker"] for t in turns if not firm_of(t["title_raw"]) and t["speaker"] != "Operator"
+                and t["title_raw"] in (t["speaker_raw"], "")}
+    for name in untitled:
+        idx = [i for i, t in enumerate(turns) if t["speaker"] == name]
+        asks = any("?" in turns[i]["text"] for i in idx)
+        if (min(idx) >= first_q or name.lower().startswith("speaker")) and asks:
+            for i in idx:
+                turns[i]["role"], turns[i]["firm"] = "analyst", ""
 
 
 def _one_per_call(turns: list[dict], role: str, keep_all: re.Pattern | None = None) -> None:

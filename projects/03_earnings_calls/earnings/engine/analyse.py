@@ -52,13 +52,14 @@ class Result:
     exec_changes: pd.DataFrame   # detected changes + before/after tests
     market: pd.DataFrame         # quarter -> stock, index, abnormal reaction, 20-day drift
     examples: pd.DataFrame       # most positive / negative management sentences
+    latest: dict | None = None         # latest-call signals for the dashboard (earnings/engine/latest.py)
     rows: pd.DataFrame | None = None   # every scored word (kept out of snapshots: full transcript text)
 
     TABLES = ("calls", "speakers", "topics", "themes", "theme_words", "phrases",
               "exec_changes", "market", "examples")
 
     def to_json(self) -> str:
-        return json.dumps(dict(ticker=self.ticker, company=self.company, meta=self.meta,
+        return json.dumps(dict(ticker=self.ticker, company=self.company, meta=self.meta, latest=self.latest,
                                **{k: json.loads(getattr(self, k).to_json(orient="split", date_format="iso"))
                                   for k in self.TABLES}))
 
@@ -69,7 +70,7 @@ class Result:
         for k in ("calls", "market"):
             if "date" in tabs[k]:
                 tabs[k]["date"] = pd.to_datetime(tabs[k]["date"]).dt.date
-        return cls(ticker=d["ticker"], company=d["company"], meta=d["meta"], **tabs)
+        return cls(ticker=d["ticker"], company=d["company"], meta=d["meta"], latest=d.get("latest"), **tabs)
 
 
 # ------------------------------------------------------------------ loading calls
@@ -381,13 +382,16 @@ def analyse(ticker: str, calls: list[dict], progress=lambda m: None) -> Result:
     progress("Market reaction (Yahoo Finance)")
     mk = market_table(ticker, per)
     company = calls[-1]["company"] or ticker
+    progress("Latest-call signals")
+    from earnings.engine import latest as LT
+    latest = json.loads(json.dumps(LT.signals(calls, rows, per, topics, company), default=str))
     meta = dict(version=VERSION, source="StockAnalysis.com (transcripts by Quartr)", benchmark=fetch.benchmark(ticker),
                 n_calls=len(calls), first=calls[0]["quarter"], last=calls[-1]["quarter"],
                 built=dt.date.today().isoformat(),
                 roles="speakers.yaml roster (hand-checked)" if ticker.upper() in SAP_TICKERS else "generic title rules")
     return Result(ticker=ticker.upper(), company=company, meta=meta, calls=per, speakers=spk, topics=topics,
                   themes=themes, theme_words=theme_words, phrases=phrases,
-                  exec_changes=ex, market=mk, examples=example_table(rows), rows=rows)
+                  exec_changes=ex, market=mk, examples=example_table(rows), latest=latest, rows=rows)
 
 
 def run(ticker: str, n: int = 12, progress=lambda m: None) -> Result:

@@ -104,3 +104,13 @@ def test_one_cfo_per_call():
     turns, _ = roles.tag(turns)
     role = {t["speaker"]: t["role"] for t in turns}
     assert role["Dan Durn"] == "CFO" and role["Steve Day"] == "other_mgmt" and role["Pat Lee"] == "CEO"
+
+
+def test_untitled_questioners_are_analysts():
+    turns = [dict(speaker_raw="Operator", title_raw="Operator", text="First question."),
+             dict(speaker_raw="Pat Lee", title_raw="CEO, Acme", text="word " * 200),
+             dict(speaker_raw="Kim Ray", title_raw="Analyst, UBS", text="How is demand?"),
+             dict(speaker_raw="Pat Lee", title_raw="CEO, Acme", text="Strong."),
+             dict(speaker_raw="Speaker 12", title_raw="Speaker 12", text="Is it really about seat softness?")]
+    turns, _ = roles.tag(turns)
+    assert {t["speaker"]: t["role"] for t in turns}["Speaker 12"] == "analyst"

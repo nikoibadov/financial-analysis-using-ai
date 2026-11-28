@@ -14,6 +14,8 @@ cd ../.. && PYTHONPATH=common:projects/03_earnings_calls .venv/bin/python -m ear
   `output/rule_sentiment_summary.csv` exactly.
 - **Topics:** keyword dictionary `lexicon/topics_any_company.yaml` (shares sum to 100%), for management and analysts, plus an
   attention gap. **Themes:** NMF on the company's own words. **Analyst phrases:** most-asked 2–3 word phrases.
+- **Latest call** on one page (sentiment vs the company's own history, guidance, hedge words, Q&A quality, cautious quotes,
+  key numbers): `earnings/engine/latest.py` + `dashboard.py`.
 - **Executive changes** with before/after tests, **market reaction** vs the local index (yfinance).
 - **Output:** `output/by_ticker/<TICKER>_earnings_calls.xlsx` + CSV zip; `--snapshot` saves `data/earnings_cache/<TICKER>_<n>.json`
   (aggregates only, no transcript text) for the website.

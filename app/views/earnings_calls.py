@@ -115,7 +115,7 @@ def _page(r):
     roles = r.meta.get("roles", "")
     st.subheader(f"{r.company} · {r.meta['first']} – {r.meta['last']} · {len(c)} calls")
     st.caption(f"Source: {r.meta['source']} · speaker roles: {roles} · quarters as labelled by the company "
-               f"(fiscal quarters for e.g. Microsoft, Oracle, Workday) · engine {r.meta['version']}")
+               f"(fiscal quarters for e.g. Microsoft, Oracle, Workday) · {r.meta["version"]}")
 
     last, prev = c.iloc[-1], c.iloc[:-1]
     with st.container(horizontal=True):
@@ -126,7 +126,19 @@ def _page(r):
         st.metric("Live Q&A answers", f"{last.net_qa:.2f}", _fmt_pct(last.net_qa - prev.net_qa.mean()), border=True)
         st.metric("Analyst questions", f"{last.net_analysts:.2f}", _fmt_pct(last.net_analysts - prev.net_analysts.mean()), border=True)
 
-    tabs = st.tabs(["Overview", "Tone: CEO vs CFO", "Topics", "Analyst questions", "Themes", "Market", "Data & downloads"])
+    tabs = st.tabs(["Latest call", "Overview", "Tone: CEO vs CFO", "Topics", "Analyst questions", "Themes", "Market",
+                    "Data & downloads"])
+    with tabs[0]:
+        if r.latest:
+            from earnings.engine.dashboard import render as dash
+            page = dash(r.latest, r.ticker, theme="light")
+            import streamlit.components.v1 as components
+            components.html(page, height=3600, scrolling=True)
+            st.download_button("Download this page (HTML)", page, file_name=f"{r.ticker}_{r.latest['quarter']}_call_signals.html",
+                               mime="text/html", icon=":material/download:")
+        else:
+            st.info("This snapshot predates the latest-call page: choose **Fetch latest calls** to build it.")
+    tabs = tabs[1:]
     rules = pd.DataFrame([dict(call=e.first_call, label=e.change) for e in
                           r.exec_changes.drop_duplicates("change").itertuples()]) if len(r.exec_changes) else None
 
