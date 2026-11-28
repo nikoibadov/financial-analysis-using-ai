@@ -1,0 +1,279 @@
+{
+ "ticker": "MC.PA",
+ "info": {
+  "longName": "LVMH Mo\u00ebt Hennessy - Louis Vuitton, Soci\u00e9t\u00e9 Europ\u00e9enne",
+  "shortName": "LVMH",
+  "currency": "EUR",
+  "financialCurrency": "EUR",
+  "sector": "Consumer Cyclical",
+  "industry": "Luxury Goods",
+  "country": "France",
+  "longBusinessSummary": "LVMH Mo\u00ebt Hennessy - Louis Vuitton, Soci\u00e9t\u00e9 Europ\u00e9enne, together with its subsidiaries, operates as a luxury goods company worldwide. It offers wine and spirit products under the Ao Yun, Ardbeg, Armand de Brignac, Belvedere, Bodega Numanthia, Chandon, Cheval des Andes, Ch\u00e2teau Cheval Blanc, Ch\u00e2teau Galoupet, Ch\u00e2teau d'Yquem, Ch\u00e2teau d'Esclans, Cloudy Bay, Colgin Cellars, Dom P\u00e9rignon, Domaine des Lambrays, Eminente, Glenmorangie, Hennessy, Joseph Phelps, Krug, Mercier, Minuty, Mo\u00ebt & Chandon, Newton Vineyard, Ruinart, SirDavis, Terrazas de los Andes, Veuve Clicquot, Volcan de mi Tierra, and Woodinville brands; fashion and leather products under Barton Perreira,Berluti, Celine, Christian Dior, Fendi, Givenchy, Kenzo, Loewe, Loro Piana, Louis Vuitton, Marc Jacobs, Moynat, Patou, Pucci, Rimowa, and Vuarnet brands; and perfumes and cosmetics products under the Acqua di Parma, Benefit Cosmetics, Fenty Beauty by Rihanna, Fresh, Givenchy Parfums, Guerlain, Kenzo Parfums, Loewe Perfumes, Maison Francis Kurkdjian, Make Up For Ever, OLEHENRIKSEN, Officine Universelle Buly, and Parfums Christian Dior brands. The company also provides watches and jewelry under the Bvlgari, Chaumet, DANIEL ROTH, Fred, G\u00e9rald Genta, Hublot, L'Ep\u00e9e 1839, Repossi, TAG Heuer, Tiffany & Co., and Zenith brands; and selective retailing under the 24S, DFS, La Grande \u00c9picerie de Paris, Le Bon March\u00e9 Rive Gauche, Samaritaine, and Sephora brands. In addition, it offers french business and cultural publications under the Les Echos group brand; custom-designed yachts under the Feadship brand; hotels under the Cheval Blanc and Belmond brands; and other activities under the Connaissance des Arts, Cova, Investir, Jardin d'Acclimatation, Le Parisien, Paris Match, and Radio Classique brands. LVMH Mo\u00ebt Hennessy - Louis Vuitton, Soci\u00e9t\u00e9 Europ\u00e9enne was founded in 1365 and is headquartered in Paris, France.",
+  "currentPrice": 395.3,
+  "regularMarketPrice": 395.3,
+  "sharesOutstanding": 490630174,
+  "impliedSharesOutstanding": 490630174,
+  "marketCap": 193946107904,
+  "enterpriseValue": 225748090880,
+  "totalRevenue": 79641001984,
+  "ebitda": 20053999616,
+  "operatingMargins": 0.21823,
+  "grossMargins": 0.66365,
+  "revenueGrowth": -0.029,
+  "totalCash": 12213999616,
+  "totalDebt": 37150998528,
+  "trailingPE": 18.017319,
+  "forwardPE": 16.536476,
+  "enterpriseToRevenue": 2.835,
+  "enterpriseToEbitda": 11.257,
+  "fiftyTwoWeekHigh": 654.3,
+  "fiftyTwoWeekLow": 375.65,
+  "targetMeanPrice": 491.35556,
+  "targetMedianPrice": 490.0,
+  "targetHighPrice": 590.0,
+  "targetLowPrice": 415.0,
+  "numberOfAnalystOpinions": 27,
+  "recommendationMean": 2.0,
+  "lastFiscalYearEnd": 1767139200,
+  "nextFiscalYearEnd": 1798675200,
+  "mostRecentQuarter": 1782777600,
+  "dividendRate": 13.0,
+  "trailingAnnualDividendRate": 13.0,
+  "payoutRatio": 0.5925,
+  "exchange": "PAR",
+  "fullExchangeName": "Paris"
+ },
+ "q": {
+  "cash_sti": {
+   "2026-06-30": 12202000000.0,
+   "2025-12-31": 13502000000.0,
+   "2025-06-30": 12333000000.0
+  },
+  "lt_inv": {
+   "2026-06-30": 1967000000.0,
+   "2025-12-31": 1891000000.0,
+   "2025-06-30": 1640000000.0
+  },
+  "debt": {
+   "2026-06-30": 37111000000.0,
+   "2025-12-31": 36731000000.0,
+   "2025-06-30": 39640000000.0
+  },
+  "nci": {
+   "2026-06-30": 1599000000.0,
+   "2025-12-31": 1477000000.0,
+   "2025-06-30": 1580000000.0
+  },
+  "pref": {}
+ },
+ "ttm": {},
+ "rev_est": {
+  "0q": 23299333330.0,
+  "+1q": 0.0,
+  "0y": 80489968310.0,
+  "+1y": 84031674150.0
+ },
+ "eps_est": {
+  "0q": NaN,
+  "+1q": NaN,
+  "0y": 22.19624,
+  "+1y": 23.90473
+ },
+ "beta_raw": 1.383410100396395,
+ "beta_r2": 0.5567464197443514,
+ "beta_index": "^FCHI",
+ "beta_n": 262,
+ "price_date": "2026-11-17",
+ "vdate": "2026-11-17",
+ "price_v": null,
+ "hi_v": null,
+ "lo_v": null,
+ "fetched": "2026-11-17",
+ "revenue": {
+  "2025-12-31": 80807000000.0,
+  "2024-12-31": 84682000000.0,
+  "2023-12-31": 86153000000.0,
+  "2022-12-31": 79183000000.0,
+  "2021-12-31": null
+ },
+ "gross_profit": {
+  "2025-12-31": 53528000000.0,
+  "2024-12-31": 56764000000.0,
+  "2023-12-31": 59277000000.0,
+  "2022-12-31": 54195000000.0,
+  "2021-12-31": null
+ },
+ "rnd": {},
+ "ebit": {
+  "2025-12-31": 17668000000.0,
+  "2024-12-31": 19577000000.0,
+  "2023-12-31": 22781000000.0,
+  "2022-12-31": 21014000000.0,
+  "2021-12-31": null
+ },
+ "pretax": {
+  "2025-12-31": 16698000000.0,
+  "2024-12-31": 18112000000.0,
+  "2023-12-31": 21626000000.0,
+  "2022-12-31": 20113000000.0,
+  "2021-12-31": null
+ },
+ "tax_provision": {
+  "2025-12-31": 5476000000.0,
+  "2024-12-31": 5157000000.0,
+  "2023-12-31": 5673000000.0,
+  "2022-12-31": 5362000000.0,
+  "2021-12-31": null
+ },
+ "net_income": {
+  "2025-12-31": 10878000000.0,
+  "2024-12-31": 12550000000.0,
+  "2023-12-31": 15174000000.0,
+  "2022-12-31": 14084000000.0,
+  "2021-12-31": null
+ },
+ "eps_dil": {
+  "2025-12-31": 21.85,
+  "2024-12-31": 25.12,
+  "2023-12-31": 30.33,
+  "2022-12-31": 28.03,
+  "2021-12-31": null
+ },
+ "shares_dil": {
+  "2025-12-31": 497976118.0,
+  "2024-12-31": 499681046.0,
+  "2023-12-31": 500304316.0,
+  "2022-12-31": 502480100.0,
+  "2021-12-31": null
+ },
+ "tax_rate": {
+  "2025-12-31": 0.328,
+  "2024-12-31": 0.285,
+  "2023-12-31": 0.262323,
+  "2022-12-31": 0.267,
+  "2021-12-31": null
+ },
+ "interest": {
+  "2025-12-31": 1151000000.0,
+  "2024-12-31": 1186000000.0,
+  "2023-12-31": 973000000.0,
+  "2022-12-31": 382000000.0,
+  "2021-12-31": null
+ },
+ "da": {
+  "2025-12-31": 8001000000.0,
+  "2024-12-31": 7796000000.0,
+  "2023-12-31": 7177000000.0,
+  "2022-12-31": 6226000000.0,
+  "2021-12-31": null
+ },
+ "capex": {
+  "2025-12-31": -4670000000.0,
+  "2024-12-31": -5552000000.0,
+  "2023-12-31": -7807000000.0,
+  "2022-12-31": -5082000000.0,
+  "2021-12-31": null
+ },
+ "dwc": {
+  "2025-12-31": -575000000.0,
+  "2024-12-31": -1924000000.0,
+  "2023-12-31": -4574000000.0,
+  "2022-12-31": -3017000000.0,
+  "2021-12-31": null
+ },
+ "sbc": {},
+ "ocf": {
+  "2025-12-31": 18875000000.0,
+  "2024-12-31": 18925000000.0,
+  "2023-12-31": 18403000000.0,
+  "2022-12-31": 17835000000.0,
+  "2021-12-31": null
+ },
+ "fcf": {
+  "2025-12-31": 14205000000.0,
+  "2024-12-31": 13373000000.0,
+  "2023-12-31": 10596000000.0,
+  "2022-12-31": 12753000000.0,
+  "2021-12-31": null
+ },
+ "dividends": {
+  "2025-12-31": -6465000000.0,
+  "2024-12-31": -6492000000.0,
+  "2023-12-31": -6251000000.0,
+  "2022-12-31": -6025000000.0,
+  "2021-12-31": null
+ },
+ "buybacks": {
+  "2025-12-31": -1640000000.0,
+  "2024-12-31": -312000000.0,
+  "2023-12-31": -1584000000.0,
+  "2022-12-31": -1616000000.0,
+  "2021-12-31": null
+ },
+ "cash_taxes": {},
+ "cash_sti": {
+  "2025-12-31": 13502000000.0,
+  "2024-12-31": 13587000000.0,
+  "2023-12-31": 11264000000.0,
+  "2022-12-31": 7300000000.0,
+  "2021-12-31": null
+ },
+ "lt_inv": {
+  "2025-12-31": 1891000000.0,
+  "2024-12-31": 1632000000.0,
+  "2023-12-31": 1363000000.0,
+  "2022-12-31": 1109000000.0,
+  "2021-12-31": null
+ },
+ "debt": {
+  "2025-12-31": 36731000000.0,
+  "2024-12-31": 41203000000.0,
+  "2023-12-31": 38876000000.0,
+  "2022-12-31": 35147000000.0,
+  "2021-12-31": null
+ },
+ "equity": {
+  "2025-12-31": 67472000000.0,
+  "2024-12-31": 67517000000.0,
+  "2023-12-31": 61017000000.0,
+  "2022-12-31": 55111000000.0,
+  "2021-12-31": null
+ },
+ "nci": {
+  "2025-12-31": 1477000000.0,
+  "2024-12-31": 1770000000.0,
+  "2023-12-31": 1684000000.0,
+  "2022-12-31": 1493000000.0,
+  "2021-12-31": null
+ },
+ "pref": {},
+ "receivables": {
+  "2025-12-31": 4332000000.0,
+  "2024-12-31": 4731000000.0,
+  "2023-12-31": 4728000000.0,
+  "2022-12-31": 4258000000.0,
+  "2021-12-31": null
+ },
+ "inventory": {
+  "2025-12-31": 22659000000.0,
+  "2024-12-31": 23669000000.0,
+  "2023-12-31": 22952000000.0,
+  "2022-12-31": 20319000000.0,
+  "2021-12-31": null
+ },
+ "payables": {
+  "2025-12-31": 8223000000.0,
+  "2024-12-31": 8630000000.0,
+  "2023-12-31": 9049000000.0,
+  "2022-12-31": 8788000000.0,
+  "2021-12-31": null
+ },
+ "deferred_rev": {},
+ "ppe": {
+  "2025-12-31": 44018000000.0,
+  "2024-12-31": 46506000000.0,
+  "2023-12-31": 42695000000.0,
+  "2022-12-31": 37670000000.0,
+  "2021-12-31": null
+ }
+}

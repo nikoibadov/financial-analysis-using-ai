@@ -1,11 +1,18 @@
 [project]
-name = "eqr"
-version = "0.1.0"
+name = "financial-analysis-using-ai"
+version = "0.2.0"
+description = "Financial Analysis using AI - AIFA Group 5: equity report, company valuation, earnings-call analysis"
 requires-python = ">=3.11"
 dependencies = [
-  "yfinance", "pandas", "numpy", "pyarrow", "duckdb", "matplotlib", "jinja2",
-  "weasyprint", "streamlit", "anthropic", "pydantic", "openpyxl", "pdfplumber", "pytest",
+  "yfinance", "pandas", "numpy", "pyarrow", "matplotlib", "jinja2", "weasyprint", "streamlit", "anthropic",
+  "openpyxl", "requests", "lxml", "beautifulsoup4", "pyyaml", "scipy", "scikit-learn",
 ]
 
 [tool.setuptools.packages.find]
-where = ["src"]
+where = ["common", "projects/01_equity_report", "projects/02_company_valuation", "projects/03_earnings_calls"]
+include = ["fa_common*", "eqr*", "valuation*", "earnings*"]
+
+[tool.pytest.ini_options]
+pythonpath = ["common", "projects/01_equity_report", "projects/02_company_valuation", "projects/03_earnings_calls"]
+testpaths = ["projects/01_equity_report/tests", "projects/02_company_valuation/tests", "projects/03_earnings_calls/tests"]
+addopts = "--import-mode=importlib"

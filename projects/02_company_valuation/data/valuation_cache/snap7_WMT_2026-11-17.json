@@ -1,0 +1,294 @@
+{
+ "ticker": "WMT",
+ "info": {
+  "longName": "Walmart Inc.",
+  "shortName": "Walmart Inc.",
+  "currency": "USD",
+  "financialCurrency": "USD",
+  "sector": "Consumer Defensive",
+  "industry": "Discount Stores",
+  "country": "United States",
+  "longBusinessSummary": "Walmart Inc. engages in the operation of retail and wholesale stores and clubs, ecommerce websites, and mobile applications worldwide. The company operates through three segments: Walmart U.S., Walmart International, and Sam's Club U.S. It operates supercenters, supermarkets, warehouse clubs, cash and carry stores, and discount stores under Walmart and Walmart Neighborhood Market brands; membership-only warehouse clubs; and ecommerce websites, such as walmart.com.mx, walmart.ca, flipkart.com, PhonePe and other sites. It offers grocery items, including dry grocery, snacks, dairy, meat, produce, deli and bakery, frozen foods, alcoholic and nonalcoholic beverages, as well as consumables, such as health and beauty aids, pet supplies, household chemicals, paper goods, and baby products; and fuel and other categories. In addition, it is involved in the provision of health and wellness products covering pharmacy, optical and hearing services, over-the-counter drugs, and protein and nutrition products; and home, hardlines, and seasonal items, including home improvement, outdoor living, gardening, furniture, apparel, jewelry, tools and power equipment, housewares, toys, and mattresses. Further, the company offers consumer electronics and accessories, software, video games, office supplies, appliances, and third-party gift cards. Additionally, it operates digital payment platforms; offers financial services and related products, including money transfers, bill payments, money orders, check cashing, prepaid access, co-branded credit cards, installment lending, and earned wage access; and markets lines of merchandise under private and licensed brands. The company was formerly known as Wal-Mart Stores, Inc. and changed its name to Walmart Inc. in February 2018. Walmart Inc. was founded in 1945 and is based in Bentonville, Arkansas.",
+  "currentPrice": 128.59,
+  "regularMarketPrice": 128.59,
+  "sharesOutstanding": 7933746241,
+  "impliedSharesOutstanding": 7933746241,
+  "marketCap": 1020200419328,
+  "enterpriseValue": 1088896368640,
+  "totalRevenue": 735839977472,
+  "ebitda": 44073000960,
+  "operatingMargins": 0.03938,
+  "grossMargins": 0.24836999,
+  "revenueGrowth": 0.059,
+  "totalCash": 11528999936,
+  "totalDebt": 75092000768,
+  "trailingPE": 46.59058,
+  "forwardPE": 39.853218,
+  "enterpriseToRevenue": 1.48,
+  "enterpriseToEbitda": 24.707,
+  "fiftyTwoWeekHigh": 135.16,
+  "fiftyTwoWeekLow": 99.68,
+  "targetMeanPrice": 131.575,
+  "targetMedianPrice": 132.0,
+  "targetHighPrice": 155.0,
+  "targetLowPrice": 81.0,
+  "numberOfAnalystOpinions": 40,
+  "recommendationMean": 1.51163,
+  "lastFiscalYearEnd": 1769817600,
+  "nextFiscalYearEnd": 1801353600,
+  "mostRecentQuarter": 1785456000,
+  "dividendRate": 0.99,
+  "trailingAnnualDividendRate": 0.965,
+  "payoutRatio": 0.3496,
+  "exchange": "NMS",
+  "fullExchangeName": "NasdaqGS"
+ },
+ "q": {
+  "cash_sti": {
+   "2026-07-31": 11529000000.0,
+   "2026-04-30": 10729000000.0,
+   "2026-01-31": 10727000000.0,
+   "2025-10-31": 10582000000.0,
+   "2025-07-31": 9431000000.0,
+   "2025-04-30": null
+  },
+  "lt_inv": {},
+  "debt": {
+   "2026-07-31": 73755000000.0,
+   "2026-04-30": 74179000000.0,
+   "2026-01-31": 67095000000.0,
+   "2025-10-31": 68424000000.0,
+   "2025-07-31": 65014000000.0,
+   "2025-04-30": null
+  },
+  "nci": {
+   "2026-07-31": 6561000000.0,
+   "2026-04-30": 6645000000.0,
+   "2026-01-31": 6563000000.0,
+   "2025-10-31": 6418000000.0,
+   "2025-07-31": 6747000000.0,
+   "2025-04-30": null
+  },
+  "pref": {}
+ },
+ "ttm": {
+  "rev": 735840000000.0,
+  "ebit": 32280000000.0,
+  "end": "2026-07-31"
+ },
+ "rev_est": {
+  "0q": 187254355980.0,
+  "+1q": 200287442720.0,
+  "0y": 752832704580.0,
+  "+1y": 784895767330.0
+ },
+ "eps_est": {
+  "0q": 0.63531,
+  "+1q": 0.78522,
+  "0y": 2.88492,
+  "+1y": 3.22659
+ },
+ "beta_raw": 0.5701319106163535,
+ "beta_r2": 0.15915235168847594,
+ "beta_index": "^GSPC",
+ "beta_n": 262,
+ "price_date": "2026-11-17",
+ "vdate": "2026-11-17",
+ "price_v": null,
+ "hi_v": null,
+ "lo_v": null,
+ "fetched": "2026-11-17",
+ "revenue": {
+  "2026-01-31": 713163000000.0,
+  "2025-01-31": 680985000000.0,
+  "2024-01-31": 648125000000.0,
+  "2023-01-31": 611289000000.0,
+  "2022-01-31": null
+ },
+ "gross_profit": {
+  "2026-01-31": 177768000000.0,
+  "2025-01-31": 169232000000.0,
+  "2024-01-31": 157983000000.0,
+  "2023-01-31": 147568000000.0,
+  "2022-01-31": null
+ },
+ "rnd": {},
+ "ebit": {
+  "2026-01-31": 29825000000.0,
+  "2025-01-31": 29348000000.0,
+  "2024-01-31": 27012000000.0,
+  "2023-01-31": 20428000000.0,
+  "2022-01-31": null
+ },
+ "pretax": {
+  "2026-01-31": 29469000000.0,
+  "2025-01-31": 26309000000.0,
+  "2024-01-31": 21848000000.0,
+  "2023-01-31": 17016000000.0,
+  "2022-01-31": null
+ },
+ "tax_provision": {
+  "2026-01-31": 7199000000.0,
+  "2025-01-31": 6152000000.0,
+  "2024-01-31": 5578000000.0,
+  "2023-01-31": 5724000000.0,
+  "2022-01-31": null
+ },
+ "net_income": {
+  "2026-01-31": 21893000000.0,
+  "2025-01-31": 19436000000.0,
+  "2024-01-31": 15511000000.0,
+  "2023-01-31": 11680000000.0,
+  "2022-01-31": null
+ },
+ "eps_dil": {
+  "2026-01-31": 2.73,
+  "2025-01-31": 2.41,
+  "2024-01-31": 1.913333,
+  "2023-01-31": 1.423333,
+  "2022-01-31": null
+ },
+ "shares_dil": {
+  "2026-01-31": 8022000000.0,
+  "2025-01-31": 8081000000.0,
+  "2024-01-31": 8109000000.0,
+  "2023-01-31": 8202000000.0,
+  "2022-01-31": null
+ },
+ "tax_rate": {
+  "2026-01-31": 0.244291,
+  "2025-01-31": 0.233836,
+  "2024-01-31": 0.255,
+  "2023-01-31": 0.336,
+  "2022-01-31": null
+ },
+ "interest": {
+  "2026-01-31": 2799000000.0,
+  "2025-01-31": 2728000000.0,
+  "2024-01-31": 2683000000.0,
+  "2023-01-31": 2128000000.0,
+  "2022-01-31": null
+ },
+ "da": {
+  "2026-01-31": 14203000000.0,
+  "2025-01-31": 12973000000.0,
+  "2024-01-31": 11853000000.0,
+  "2023-01-31": 10945000000.0,
+  "2022-01-31": null
+ },
+ "capex": {
+  "2026-01-31": -26642000000.0,
+  "2025-01-31": -23783000000.0,
+  "2024-01-31": -20606000000.0,
+  "2023-01-31": -16857000000.0,
+  "2022-01-31": null
+ },
+ "dwc": {
+  "2026-01-31": 752000000.0,
+  "2025-01-31": 181000000.0,
+  "2024-01-31": 1943000000.0,
+  "2023-01-31": 2553000000.0,
+  "2022-01-31": null
+ },
+ "sbc": {},
+ "ocf": {
+  "2026-01-31": 41565000000.0,
+  "2025-01-31": 36443000000.0,
+  "2024-01-31": 35726000000.0,
+  "2023-01-31": 28841000000.0,
+  "2022-01-31": null
+ },
+ "fcf": {
+  "2026-01-31": 14923000000.0,
+  "2025-01-31": 12660000000.0,
+  "2024-01-31": 15120000000.0,
+  "2023-01-31": 11984000000.0,
+  "2022-01-31": null
+ },
+ "dividends": {
+  "2026-01-31": -7507000000.0,
+  "2025-01-31": -6688000000.0,
+  "2024-01-31": -6140000000.0,
+  "2023-01-31": -6114000000.0,
+  "2022-01-31": null
+ },
+ "buybacks": {
+  "2026-01-31": -8088000000.0,
+  "2025-01-31": -4494000000.0,
+  "2024-01-31": -2779000000.0,
+  "2023-01-31": -9920000000.0,
+  "2022-01-31": null
+ },
+ "cash_taxes": {
+  "2026-01-31": 5364000000.0,
+  "2025-01-31": 5884000000.0,
+  "2024-01-31": 5879000000.0,
+  "2023-01-31": 3310000000.0,
+  "2022-01-31": null
+ },
+ "cash_sti": {
+  "2026-01-31": 10727000000.0,
+  "2025-01-31": 9037000000.0,
+  "2024-01-31": 9867000000.0,
+  "2023-01-31": 8625000000.0,
+  "2022-01-31": null
+ },
+ "lt_inv": {},
+ "debt": {
+  "2026-01-31": 67095000000.0,
+  "2025-01-31": 60114000000.0,
+  "2024-01-31": 61321000000.0,
+  "2023-01-31": 58923000000.0,
+  "2022-01-31": null
+ },
+ "equity": {
+  "2026-01-31": 99617000000.0,
+  "2025-01-31": 91013000000.0,
+  "2024-01-31": 83861000000.0,
+  "2023-01-31": 76693000000.0,
+  "2022-01-31": null
+ },
+ "nci": {
+  "2026-01-31": 6563000000.0,
+  "2025-01-31": 6679000000.0,
+  "2024-01-31": 6710000000.0,
+  "2023-01-31": 7298000000.0,
+  "2022-01-31": null
+ },
+ "pref": {},
+ "receivables": {
+  "2026-01-31": 11172000000.0,
+  "2025-01-31": 9975000000.0,
+  "2024-01-31": 8796000000.0,
+  "2023-01-31": 7933000000.0,
+  "2022-01-31": null
+ },
+ "inventory": {
+  "2026-01-31": 58851000000.0,
+  "2025-01-31": 56435000000.0,
+  "2024-01-31": 54892000000.0,
+  "2023-01-31": 56576000000.0,
+  "2022-01-31": null
+ },
+ "payables": {
+  "2026-01-31": 63061000000.0,
+  "2025-01-31": 58666000000.0,
+  "2024-01-31": 56812000000.0,
+  "2023-01-31": 53742000000.0,
+  "2022-01-31": null
+ },
+ "deferred_rev": {
+  "2026-01-31": 2941000000.0,
+  "2025-01-31": 2755000000.0,
+  "2024-01-31": 2664000000.0,
+  "2023-01-31": 2488000000.0,
+  "2022-01-31": null
+ },
+ "ppe": {
+  "2026-01-31": 156956000000.0,
+  "2025-01-31": 139704000000.0,
+  "2024-01-31": 130338000000.0,
+  "2023-01-31": 119234000000.0,
+  "2022-01-31": null
+ }
+}

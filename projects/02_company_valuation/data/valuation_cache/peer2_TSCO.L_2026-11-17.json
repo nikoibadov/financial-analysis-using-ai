@@ -1,0 +1,13 @@
+{
+ "ticker": "TSCO.L",
+ "name": "Tesco PLC",
+ "country": "United Kingdom",
+ "industry": "Grocery Stores",
+ "mcap_eur": 41565982216.89635,
+ "ev_sales_ntm": 0.5986459239213173,
+ "ev_ebit_ntm": 13.909059570662578,
+ "pe_ntm": 16.60583136312447,
+ "g_ntm": 1.7295826572843342,
+ "ebit_margin": 4.304,
+ "rule40": 6.0335826572843345
+}

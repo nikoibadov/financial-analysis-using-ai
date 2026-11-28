@@ -1,0 +1,43 @@
+# Tone rubric — FROZEN before any scoring (v1). Scale: integers -2..+2 for all dimensions (mapped to [-1,+1] by /2).
+# Score ONLY the passage text. Never use outside knowledge about SAP's later results, share price or events.
+scale: {min: -2, max: 2, rescale_to: [-1, 1]}
+dimensions:
+  sentiment:
+    question: "How positively or negatively does the speaker frame results, business momentum and outlook?"
+    anchors:
+      "-2": "Explicit deterioration/bad news framed negatively: 'We are disappointed; cloud growth came in well below what we wanted.'"
+      "-1": "Mildly negative or concerned: 'FX and a softer macro are weighing on our margin this quarter.'"
+      "0":  "Neutral/factual or balanced positive and negative: 'Cloud revenue grew 24%; license revenue declined as expected.'"
+      "1":  "Moderately positive: 'We are pleased with the momentum in cloud and confident about the pipeline.'"
+      "2":  "Strongly positive/enthusiastic: 'Record quarter, fastest backlog growth ever, we are exceptionally strong across the board.'"
+  confidence:
+    question: "How committed and certain versus hedged/conditional is the language?"
+    anchors:
+      "-2": "Heavy hedging, conditionality, refusal to commit: 'It is too early to say; it depends on many factors and we cannot give any visibility.'"
+      "-1": "Some hedging: 'We expect, subject to macro, to land around the lower end, but there is uncertainty.'"
+      "0":  "Mixed or plain statements without clear commitment or hedge."
+      "1":  "Committed statements: 'We will deliver double-digit operating profit growth.'"
+      "2":  "Categorical certainty, strong commitments with specifics: 'We are absolutely certain; this is clearly on track and will be achieved.'"
+  forward_looking:
+    question: "Share of the passage about the future (guidance, plans, expectations) versus reporting the past/present."
+    anchors:
+      "-2": "Purely backward-looking reporting of reported numbers and events."
+      "-1": "Mostly reporting with a brief forward reference."
+      "0":  "Roughly equal mix of past/present and future."
+      "1":  "Mostly forward-looking (plans, guidance, expectations) with some grounding in current facts."
+      "2":  "Almost entirely about the future: outlook, targets, strategy, expected trajectory."
+  defensiveness:
+    applies_to: "management ANSWERS in Q&A only (the preceding analyst question is supplied). Leave null for prepared remarks."
+    question: "Does the answer address the question directly with specifics/numbers, or deflect, reframe or refuse?"
+    anchors:
+      "-2": "Very direct: answers exactly what was asked with concrete numbers or an explicit yes/no."
+      "-1": "Mostly direct, some qualitative framing."
+      "0":  "Partly answers, partly general commentary."
+      "1":  "Evasive: reframes the question, gives only generalities, pivots to other topics."
+      "2":  "Refuses/deflects explicitly: 'We do not comment on that', 'I won't go into detail', answers a different question."
+    note: "Higher = MORE defensive/evasive (sign convention: +2 evasive). Reported and plotted as 'Evasiveness'."
+instructions_for_scorer:
+  - "Score each dimension independently per passage."
+  - "Judge the language of the passage, not whether the underlying numbers are objectively good or bad for SAP."
+  - "Do not infer the date or outcome; ignore any memory of how SAP's story developed."
+  - "If a passage is purely procedural (greetings, thanks), set all scores to 0 and topic to the procedural topic."

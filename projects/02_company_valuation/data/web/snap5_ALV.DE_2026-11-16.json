@@ -1,0 +1,283 @@
+{
+ "ticker": "ALV.DE",
+ "info": {
+  "longName": "Allianz SE",
+  "shortName": "Allianz SE                    v",
+  "currency": "EUR",
+  "financialCurrency": "EUR",
+  "sector": "Financial Services",
+  "industry": "Insurance - Diversified",
+  "country": "Germany",
+  "longBusinessSummary": "Allianz SE, together with its subsidiaries, provides property-casualty insurance, life/health insurance, and asset management products and services worldwide. The company's Property-Casualty segment offers various insurance products, including motor liability, accident, fire and property, general liability, credit, and travel, and assistance services to private and corporate customers. Its Life/Health segment provides a range of life and health insurance products on an individual and a group basis, such as annuities, endowment and term insurance, and unit-linked and investment-oriented products, as well as private and supplemental health, and long-term care insurance products. The company's Asset Management segment offers institutional and retail asset management products and services to third-party investors comprising equity and fixed income funds, cash, and multi-assets; and alternative investment products that include real estate, infrastructure debt/equity, real assets, liquid alternatives, and solutions business. In addition, it provides banking services for retail clients; and digital investment services. Allianz SE was founded in 1890 and is headquartered in Munich, Germany.",
+  "currentPrice": 475.2,
+  "regularMarketPrice": 475.2,
+  "sharesOutstanding": 373994237,
+  "impliedSharesOutstanding": 373994237,
+  "marketCap": 177722064896,
+  "enterpriseValue": 156498051072,
+  "totalRevenue": 119581999104,
+  "ebitda": 19975249920,
+  "operatingMargins": 0.16047001,
+  "grossMargins": 0.23733999,
+  "revenueGrowth": 0.082,
+  "totalCash": 25653999616,
+  "totalDebt": 0,
+  "trailingPE": 15.570118,
+  "forwardPE": 13.990808,
+  "enterpriseToRevenue": 1.309,
+  "enterpriseToEbitda": 7.835,
+  "fiftyTwoWeekHigh": 479.1,
+  "fiftyTwoWeekLow": 338.8,
+  "targetMeanPrice": 450.95544,
+  "targetMedianPrice": 443.3,
+  "targetHighPrice": 684.0,
+  "targetLowPrice": 351.0,
+  "numberOfAnalystOpinions": 17,
+  "recommendationMean": 2.88235,
+  "lastFiscalYearEnd": 1767139200,
+  "nextFiscalYearEnd": 1798675200,
+  "mostRecentQuarter": 1790726400,
+  "dividendRate": 17.1,
+  "trailingAnnualDividendRate": 0.0,
+  "payoutRatio": 0.5603,
+  "exchange": "GER",
+  "fullExchangeName": "XETRA"
+ },
+ "q": {
+  "cash_sti": {
+   "2026-09-30": 25654000000.0,
+   "2026-06-30": 617896000000.0,
+   "2026-03-31": 27518000000.0,
+   "2025-12-31": 600102000000.0,
+   "2025-09-30": 32079000000.0,
+   "2025-06-30": null,
+   "2025-03-31": null
+  },
+  "lt_inv": {
+   "2026-09-30": 772680000000.0,
+   "2026-06-30": 154445000000.0,
+   "2026-03-31": 758426000000.0,
+   "2025-12-31": 138798000000.0,
+   "2025-09-30": 748021000000.0,
+   "2025-06-30": null,
+   "2025-03-31": null
+  },
+  "debt": {
+   "2026-09-30": null,
+   "2026-06-30": 33706000000.0,
+   "2026-03-31": null,
+   "2025-12-31": 35275000000.0,
+   "2025-09-30": null,
+   "2025-06-30": 36881000000.0,
+   "2025-03-31": null
+  },
+  "nci": {
+   "2026-09-30": 3682000000.0,
+   "2026-06-30": 3685000000.0,
+   "2026-03-31": 3624000000.0,
+   "2025-12-31": 3627000000.0,
+   "2025-09-30": 3495000000.0,
+   "2025-06-30": null,
+   "2025-03-31": null
+  },
+  "pref": {}
+ },
+ "ttm": {},
+ "rev_est": {
+  "0q": 0.0,
+  "+1q": 0.0,
+  "0y": 176263500000.0,
+  "+1y": 188354235000.0
+ },
+ "eps_est": {
+  "0q": 8.34826,
+  "+1q": NaN,
+  "0y": 31.86282,
+  "+1y": 33.89496
+ },
+ "beta_raw": 0.8783200123232322,
+ "beta_r2": 0.5244361328656065,
+ "beta_index": "^GDAXI",
+ "beta_n": 261,
+ "price_date": "2026-11-16",
+ "vdate": "2026-11-16",
+ "price_v": null,
+ "hi_v": null,
+ "lo_v": null,
+ "fetched": "2026-11-16",
+ "revenue": {
+  "2025-12-31": 137450000000.0,
+  "2024-12-31": 139947000000.0,
+  "2023-12-31": 119667000000.0,
+  "2022-12-31": 79860000000.0,
+  "2021-12-31": null
+ },
+ "gross_profit": {},
+ "rnd": {},
+ "ebit": {
+  "2025-12-31": 16218000000.0,
+  "2024-12-31": 14778000000.0,
+  "2023-12-31": 12213000000.0,
+  "2022-12-31": 11087000000.0,
+  "2021-12-31": null
+ },
+ "pretax": {
+  "2025-12-31": 15460000000.0,
+  "2024-12-31": 14016000000.0,
+  "2023-12-31": 11582000000.0,
+  "2022-12-31": 9664000000.0,
+  "2021-12-31": null
+ },
+ "tax_provision": {
+  "2025-12-31": 4030000000.0,
+  "2024-12-31": 3476000000.0,
+  "2023-12-31": 2550000000.0,
+  "2022-12-31": 2808000000.0,
+  "2021-12-31": null
+ },
+ "net_income": {
+  "2025-12-31": 10603000000.0,
+  "2024-12-31": 9788000000.0,
+  "2023-12-31": 8399000000.0,
+  "2022-12-31": 6302000000.0,
+  "2021-12-31": null
+ },
+ "eps_dil": {
+  "2025-12-31": 27.67,
+  "2024-12-31": 25.18,
+  "2023-12-31": 21.18,
+  "2022-12-31": 15.48,
+  "2021-12-31": null
+ },
+ "shares_dil": {
+  "2025-12-31": 382958691.0,
+  "2024-12-31": 388583250.0,
+  "2023-12-31": 396315983.0,
+  "2022-12-31": 406260704.0,
+  "2021-12-31": null
+ },
+ "tax_rate": {
+  "2025-12-31": 0.261,
+  "2024-12-31": 0.248,
+  "2023-12-31": 0.22,
+  "2022-12-31": 0.291,
+  "2021-12-31": null
+ },
+ "interest": {
+  "2025-12-31": 758000000.0,
+  "2024-12-31": 762000000.0,
+  "2023-12-31": 631000000.0,
+  "2022-12-31": 1438000000.0,
+  "2021-12-31": null
+ },
+ "da": {
+  "2025-12-31": 2178000000.0,
+  "2024-12-31": 2154000000.0,
+  "2023-12-31": 2272000000.0,
+  "2022-12-31": 2179000000.0,
+  "2021-12-31": null
+ },
+ "capex": {
+  "2025-12-31": -2265000000.0,
+  "2024-12-31": -1915000000.0,
+  "2023-12-31": -2140000000.0,
+  "2022-12-31": -1618000000.0,
+  "2021-12-31": null
+ },
+ "dwc": {
+  "2025-12-31": 15359000000.0,
+  "2024-12-31": 16799000000.0,
+  "2023-12-31": 4360000000.0,
+  "2022-12-31": -6800000000.0,
+  "2021-12-31": null
+ },
+ "sbc": {},
+ "ocf": {
+  "2025-12-31": 33209000000.0,
+  "2024-12-31": 31903000000.0,
+  "2023-12-31": 24462000000.0,
+  "2022-12-31": 17952000000.0,
+  "2021-12-31": null
+ },
+ "fcf": {
+  "2025-12-31": 30944000000.0,
+  "2024-12-31": 29988000000.0,
+  "2023-12-31": 22322000000.0,
+  "2022-12-31": 16334000000.0,
+  "2021-12-31": null
+ },
+ "dividends": {
+  "2025-12-31": -6387000000.0,
+  "2024-12-31": -5751000000.0,
+  "2023-12-31": -4931000000.0,
+  "2022-12-31": -4870000000.0,
+  "2021-12-31": null
+ },
+ "buybacks": {
+  "2025-12-31": -3062000000.0,
+  "2024-12-31": -1500000000.0,
+  "2023-12-31": -2202000000.0,
+  "2022-12-31": -1311000000.0,
+  "2021-12-31": null
+ },
+ "cash_taxes": {},
+ "cash_sti": {
+  "2025-12-31": 600102000000.0,
+  "2024-12-31": 606519000000.0,
+  "2023-12-31": 589942000000.0,
+  "2022-12-31": 567788000000.0,
+  "2021-12-31": null
+ },
+ "lt_inv": {
+  "2025-12-31": 138798000000.0,
+  "2024-12-31": 130221000000.0,
+  "2023-12-31": 113105000000.0,
+  "2022-12-31": 95368000000.0,
+  "2021-12-31": null
+ },
+ "debt": {
+  "2025-12-31": 35275000000.0,
+  "2024-12-31": 34839000000.0,
+  "2023-12-31": 29983000000.0,
+  "2022-12-31": 29498000000.0,
+  "2021-12-31": null
+ },
+ "equity": {
+  "2025-12-31": 62722000000.0,
+  "2024-12-31": 60287000000.0,
+  "2023-12-31": 58239000000.0,
+  "2022-12-31": 54415000000.0,
+  "2021-12-31": null
+ },
+ "nci": {
+  "2025-12-31": 3627000000.0,
+  "2024-12-31": 3789000000.0,
+  "2023-12-31": 3321000000.0,
+  "2022-12-31": 4320000000.0,
+  "2021-12-31": null
+ },
+ "pref": {},
+ "receivables": {
+  "2025-12-31": 7956000000.0,
+  "2024-12-31": 8076000000.0,
+  "2023-12-31": 7943000000.0,
+  "2022-12-31": 7098000000.0,
+  "2021-12-31": null
+ },
+ "inventory": {},
+ "payables": {
+  "2025-12-31": null,
+  "2024-12-31": null,
+  "2023-12-31": null,
+  "2022-12-31": 11825000000.0,
+  "2021-12-31": 12540000000.0
+ },
+ "deferred_rev": {},
+ "ppe": {
+  "2025-12-31": 13792000000.0,
+  "2024-12-31": 13181000000.0,
+  "2023-12-31": 13070000000.0,
+  "2022-12-31": 12787000000.0,
+  "2021-12-31": null
+ }
+}

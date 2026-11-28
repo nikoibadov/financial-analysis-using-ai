@@ -1,0 +1,17 @@
+<section id="method" class="alt">
+<p class="eyebrow">Data and method</p>
+<h2>One transcript source, a frozen taxonomy, and every AI step checked twice</h2>
+<div class="nums">
+<div class="num" style="--i:0"><p class="big">23</p><p class="lbl">analyst calls, Q1 2021 – Q3 2026</p></div>
+<div class="num" style="--i:1"><p class="big">872</p><p class="lbl">management passages scored blind</p></div>
+<div class="num" style="--i:2"><p class="big">14</p><p class="lbl">topics derived from the calls, frozen once</p></div>
+<div class="num" style="--i:3"><p class="big">0.84</p><p class="lbl">weighted kappa, repeat AI scoring (avg of 4 dimensions)</p></div>
+</div>
+<div class="lanes">
+<div class="lane det" style="--i:4"><h3>Deterministic (Python)</h3><p>Fetch 23 transcripts · split speaker turns · tag CEO / CFO / analyst and prepared vs Q&amp;A · completeness checks · aggregation · statistics · prices · charts</p></div>
+<div class="lane ai" style="--i:5"><h3>AI (Claude, in-session)</h3><p>Open coding → 14-topic taxonomy · topic and tone scoring on a −2…+2 rubric · KPI extraction from prepared remarks · analyst question topics and scepticism</p></div>
+<div class="lane det" style="--i:6"><h3>Checks from the literature</h3><p>Loughran–McDonald dictionary tone · LDA with 14 topics · look-ahead dating probe · call-window returns vs DAX and US software</p></div>
+</div>
+<p class="src">Source: StockAnalysis.com (Quartr transcripts); Yahoo Finance prices. Human hand-labels for Cohen’s kappa still to come.</p>
+<aside>Q4 2020 is excluded: only the annual press conference exists on the source. Q1 2025 had the CFO’s remarks merged into the CEO’s turn; split by rule. Speaker turns are read from the page structure; nine missed speaker headers (2021Q3, 2023Q2, 2024Q2) were fixed and those passages re-scored on 26 Nov. Kappa here is AI vs AI on 80 repeated passages: sentiment 0.87, confidence 0.83, forward-looking 0.87, evasiveness 0.79.</aside>
+</section>

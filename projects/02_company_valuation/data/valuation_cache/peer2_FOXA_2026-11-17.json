@@ -1,0 +1,13 @@
+{
+ "ticker": "FOXA",
+ "name": "Fox Corporation",
+ "country": "United States",
+ "industry": "Entertainment",
+ "mcap_eur": 34417750092.609406,
+ "ev_sales_ntm": 1.3599009037806928,
+ "ev_ebit_ntm": 6.09957794922939,
+ "pe_ntm": 12.71743811251321,
+ "g_ntm": 30.59775128191329,
+ "ebit_margin": 22.295,
+ "rule40": 52.89275128191329
+}

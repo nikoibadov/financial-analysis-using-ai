@@ -1,0 +1,13 @@
+{
+ "ticker": "IBM",
+ "name": "International Business Machines Corporation",
+ "country": "United States",
+ "industry": "Information Technology Services",
+ "mcap_eur": 204483848599.96368,
+ "ev_sales_ntm": 3.921885791596223,
+ "ev_ebit_ntm": 21.334307738651052,
+ "pe_ntm": 18.134605694947016,
+ "g_ntm": 4.363059443761452,
+ "ebit_margin": 18.383,
+ "rule40": 22.746059443761453
+}

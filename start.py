@@ -104,7 +104,7 @@ def venv_ok() -> bool:
     py = venv_python()
     if not py.exists() or not STAMP.exists() or STAMP.read_text().strip() != req_hash():
         return False
-    return subprocess.run([str(py), "-c", "import streamlit, yfinance, pandas, matplotlib, jinja2"], capture_output=True).returncode == 0
+    return subprocess.run([str(py), "-c", "import streamlit, yfinance, pandas, matplotlib, jinja2, sklearn, scipy, bs4"], capture_output=True).returncode == 0
 
 
 def ensure_venv(py_cmd: list[str], force: bool) -> None:
@@ -163,7 +163,7 @@ def main() -> None:
         die(f"Python {MIN_PY[0]}.{MIN_PY[1]} or newer was not found (you have {sys.version.split()[0]})",
             GUIDES["python"].get(SYSTEM, GUIDES["python"]["Linux"]) + "\n\nThen run:  python start.py")
     if not REQ.exists():
-        die("requirements.txt is missing", "Run this file from inside the unzipped equity_report folder.")
+        die("requirements.txt is missing", "Run this file from inside the repository folder (financial-analysis-using-ai).")
     ensure_venv(py_cmd, "--reinstall" in args)
     ensure_optional()
     check_pdf_engine()

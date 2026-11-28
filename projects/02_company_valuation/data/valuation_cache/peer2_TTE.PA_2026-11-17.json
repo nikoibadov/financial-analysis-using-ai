@@ -1,0 +1,13 @@
+{
+ "ticker": "TTE.PA",
+ "name": "TotalEnergies SE",
+ "country": "France",
+ "industry": "Oil & Gas Integrated",
+ "mcap_eur": 180403585024.0,
+ "ev_sales_ntm": 1.0539127358454083,
+ "ev_ebit_ntm": 6.200945727497108,
+ "pe_ntm": 7.708511109543481,
+ "g_ntm": -0.8369847810274389,
+ "ebit_margin": 16.996,
+ "rule40": 16.15901521897256
+}

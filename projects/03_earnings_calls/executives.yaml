@@ -1,0 +1,11 @@
+# Executive roster (CEO/CFO) built from transcripts + SAP releases. interim = False for all (no interim CEO/CFO in sample).
+executives:
+  - {name: Christian Klein, role: CEO, start: "2019-10-11", end: "2020-04-30", status: permanent, note: "Co-CEO with Jennifer Morgan", source: "https://techcrunch.com/2020/04/21/and-then-there-was-one-co-ceo-jennifer-morgan-to-depart-sap"}
+  - {name: Christian Klein, role: CEO, start: "2020-04-30", end: "", status: permanent, note: "Sole CEO after co-CEO Jennifer Morgan left (announced 2020-04-21)", source: "https://news.sap.com/africa/2020/04/sap-co-chief-executive-officer-christian-klein-continues-as-ceo-jennifer-morgan-departs/"}
+  - {name: Luka Mucic, role: CFO, start: "2014-01-01", end: "2023-03-06", status: permanent, note: "Announced departure; remained Executive Board member until 2023-03-31; last call as CFO = Q4 2022 (2023-01-26). Start date approximate (join of Board 2014).", source: "https://news.sap.com/latinamerica/2022/09/sap-anuncia-que-dominik-asam-sera-su-nuevo-director-financiero/"}
+  - {name: Dominik Asam, role: CFO, start: "2023-03-07", end: "", status: permanent, note: "Ex-Airbus CFO; first call as CFO = Q1 2023 (2023-04-21)", source: "https://www.zawya.com/en/press-release/people-in-the-news/sap-announces-dominik-asam-as-new-cfo-yxagxbip"}
+other_speakers:
+  - {name: Anthony Coletta, role: "Chief Investor Relations Officer", calls: "2021Q3-2024Q1 (also 2022-2023)"}
+  - {name: Alexandra Steiger, role: "Head of Investor Relations", calls: "2024Q2-2026Q3"}
+  - {name: Scott Russell, role: "Head of Customer Success (Executive Board)", calls: "2021Q1-2023Q4"}
+  - {name: Oliver Roll, role: "Communications (press conference host)", calls: "excluded"}

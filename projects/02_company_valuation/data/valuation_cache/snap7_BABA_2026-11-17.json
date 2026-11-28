@@ -1,0 +1,308 @@
+{
+ "ticker": "BABA",
+ "info": {
+  "longName": "Alibaba Group Holding Limited",
+  "shortName": "Alibaba Group Holding Limited",
+  "currency": "USD",
+  "financialCurrency": "CNY",
+  "sector": "Consumer Cyclical",
+  "industry": "Internet Retail",
+  "country": "China",
+  "longBusinessSummary": "Alibaba Group Holding Limited, through its subsidiaries, provides technology infrastructure and marketing reach to help merchants, brands, retailers, and other businesses in the People's Republic of China and internationally. It operates through the Alibaba China E-Commerce Group, Alibaba International Digital Commerce Group, Cloud Intelligence Group, and All Others segments. The Alibaba China E-commerce Group segment operates Taobao and Tmall, which are digital retail platforms; Taobao Instant Commerce, a local services and on-demand delivery platform; 1688.com, a domestic wholesale marketplace; and Xianyu, a consumer-to-consumer community and marketplace for idle goods. Its Alibaba International Digital Commerce Group segment includes AliExpress, a global e-commerce platform; Trendyol, an e-commerce platform in Turkey; Lazada, an e-commerce platform in Southeast Asia; Daraz, an e-commerce platform in South Asia, primarily in Pakistan and Bangladesh; and Alibaba.com, an integrated international online wholesale marketplace. The Cloud Intelligence Group segment offers a suite of cloud services based on infrastructure-as-a-service, platform-as-a-service, and model-as-a-service. Its All Others segment comprises Amap, a provider of mobile digital maps, navigation, and real-time traffic information in China; Cainiao, which provides logistics solutions; Youku, an online long-form video platform in China; Freshippo, a retail platform for groceries and fresh goods; and Alibaba Health, a pharmaceutical and healthcare services platform. Alibaba Group Holding Limited was incorporated in 1999 and is based in Hangzhou, China.",
+  "currentPrice": 88.325,
+  "regularMarketPrice": 88.325,
+  "sharesOutstanding": 2487744939,
+  "impliedSharesOutstanding": 2487744939,
+  "marketCap": 219730067456,
+  "enterpriseValue": 157184753664,
+  "totalRevenue": 1044970995712,
+  "ebitda": 99512999936,
+  "operatingMargins": 0.045560002,
+  "grossMargins": 0.38199002,
+  "revenueGrowth": 0.086,
+  "totalCash": 385696989184,
+  "totalDebt": 266529996800,
+  "trailingPE": 21.386198,
+  "forwardPE": 9.567455,
+  "enterpriseToRevenue": 0.15,
+  "enterpriseToEbitda": 1.58,
+  "fiftyTwoWeekHigh": 181.1,
+  "fiftyTwoWeekLow": 87.65,
+  "targetMeanPrice": 184.89114,
+  "targetMedianPrice": 189.06805,
+  "targetHighPrice": 222.46494,
+  "targetLowPrice": 95.985115,
+  "numberOfAnalystOpinions": 40,
+  "recommendationMean": 1.31707,
+  "lastFiscalYearEnd": 1774915200,
+  "nextFiscalYearEnd": 1806451200,
+  "mostRecentQuarter": 1782777600,
+  "dividendRate": 1.05,
+  "trailingAnnualDividendRate": 7.242,
+  "payoutRatio": 0.2544,
+  "exchange": "NYQ",
+  "fullExchangeName": "NYSE"
+ },
+ "q": {
+  "cash_sti": {
+   "2026-06-30": 385697000000.0,
+   "2026-03-31": 316894000000.0,
+   "2025-12-31": 338110000000.0,
+   "2025-09-30": 373572000000.0,
+   "2025-06-30": 416415000000.0,
+   "2025-03-31": null
+  },
+  "lt_inv": {
+   "2026-06-30": 343018000000.0,
+   "2026-03-31": 449942000000.0,
+   "2025-12-31": 440384000000.0,
+   "2025-09-30": 411953000000.0,
+   "2025-06-30": 365251000000.0,
+   "2025-03-31": null
+  },
+  "debt": {
+   "2026-06-30": 266530000000.0,
+   "2026-03-31": 281722000000.0,
+   "2025-12-31": 262740000000.0,
+   "2025-09-30": 281594000000.0,
+   "2025-06-30": 232098000000.0,
+   "2025-03-31": null
+  },
+  "nci": {
+   "2026-06-30": 64856000000.0,
+   "2026-03-31": 65384000000.0,
+   "2025-12-31": 66273000000.0,
+   "2025-09-30": 79290000000.0,
+   "2025-06-30": 79647000000.0,
+   "2025-03-31": null
+  },
+  "pref": {}
+ },
+ "ttm": {
+  "rev": 1044971000000.0,
+  "ebit": 44296000000.0,
+  "end": "2026-06-30"
+ },
+ "rev_est": {
+  "0q": 269849229899.0,
+  "+1q": 308859067510.0,
+  "0y": 1120194003220.0,
+  "+1y": 1262899617420.0
+ },
+ "eps_est": {
+  "0q": 11.02539,
+  "+1q": 15.00749,
+  "0y": 44.24924,
+  "+1y": 61.6519
+ },
+ "beta_raw": 0.8898097604361865,
+ "beta_r2": 0.0858551677310447,
+ "beta_index": "^GSPC",
+ "beta_n": 262,
+ "price_date": "2026-11-17",
+ "vdate": "2026-11-17",
+ "price_v": null,
+ "hi_v": null,
+ "lo_v": null,
+ "fetched": "2026-11-17",
+ "revenue": {
+  "2026-03-31": 1023670000000.0,
+  "2025-03-31": 996347000000.0,
+  "2024-03-31": 941168000000.0,
+  "2023-03-31": 868687000000.0
+ },
+ "gross_profit": {
+  "2026-03-31": 407534000000.0,
+  "2025-03-31": 398062000000.0,
+  "2024-03-31": 354845000000.0,
+  "2023-03-31": 318992000000.0
+ },
+ "rnd": {
+  "2026-03-31": 66533000000.0,
+  "2025-03-31": 57151000000.0,
+  "2024-03-31": 52256000000.0,
+  "2023-03-31": 56744000000.0
+ },
+ "ebit": {
+  "2026-03-31": 59665000000.0,
+  "2025-03-31": 147076000000.0,
+  "2024-03-31": 123871000000.0,
+  "2023-03-31": 103065000000.0
+ },
+ "pretax": {
+  "2026-03-31": 129387000000.0,
+  "2025-03-31": 155455000000.0,
+  "2024-03-31": 101596000000.0,
+  "2023-03-31": 89185000000.0
+ },
+ "tax_provision": {
+  "2026-03-31": 30045000000.0,
+  "2025-03-31": 35445000000.0,
+  "2024-03-31": 22529000000.0,
+  "2023-03-31": 15549000000.0
+ },
+ "net_income": {
+  "2026-03-31": 105904000000.0,
+  "2025-03-31": 129470000000.0,
+  "2024-03-31": 79741000000.0,
+  "2023-03-31": 72509000000.0
+ },
+ "eps_dil": {
+  "2026-03-31": 44.0,
+  "2025-03-31": 53.6,
+  "2024-03-31": 31.28,
+  "2023-03-31": 27.44
+ },
+ "shares_dil": {
+  "2026-03-31": 2404375000.0,
+  "2025-03-31": 2414750000.0,
+  "2024-03-31": 2544875000.0,
+  "2023-03-31": 2639250000.0
+ },
+ "tax_rate": {
+  "2026-03-31": 0.23221,
+  "2025-03-31": 0.228008,
+  "2024-03-31": 0.221751,
+  "2023-03-31": 0.174345
+ },
+ "interest": {
+  "2026-03-31": 9793000000.0,
+  "2025-03-31": 9596000000.0,
+  "2024-03-31": 17911000000.0,
+  "2023-03-31": 16989000000.0
+ },
+ "da": {
+  "2026-03-31": 47118000000.0,
+  "2025-03-31": 42459000000.0,
+  "2024-03-31": 44504000000.0,
+  "2023-03-31": 46938000000.0,
+  "2022-03-31": null
+ },
+ "capex": {
+  "2026-03-31": -126937000000.0,
+  "2025-03-31": -85972000000.0,
+  "2024-03-31": -32929000000.0,
+  "2023-03-31": -34352000000.0,
+  "2022-03-31": null
+ },
+ "dwc": {
+  "2026-03-31": -22547000000.0,
+  "2025-03-31": -23988000000.0,
+  "2024-03-31": -13749000000.0,
+  "2023-03-31": 13482000000.0,
+  "2022-03-31": null
+ },
+ "sbc": {
+  "2026-03-31": 11180000000.0,
+  "2025-03-31": 13970000000.0,
+  "2024-03-31": 18546000000.0,
+  "2023-03-31": 30831000000.0,
+  "2022-03-31": null
+ },
+ "ocf": {
+  "2026-03-31": 76213000000.0,
+  "2025-03-31": 163509000000.0,
+  "2024-03-31": 182593000000.0,
+  "2023-03-31": 199752000000.0,
+  "2022-03-31": null
+ },
+ "fcf": {
+  "2026-03-31": -50724000000.0,
+  "2025-03-31": 77537000000.0,
+  "2024-03-31": 149664000000.0,
+  "2023-03-31": 165400000000.0,
+  "2022-03-31": null
+ },
+ "dividends": {
+  "2026-03-31": -33732000000.0,
+  "2025-03-31": -29077000000.0,
+  "2024-03-31": -17946000000.0,
+  "2023-03-31": 0.0,
+  "2022-03-31": null
+ },
+ "buybacks": {
+  "2026-03-31": -7638000000.0,
+  "2025-03-31": -86662000000.0,
+  "2024-03-31": -88745000000.0,
+  "2023-03-31": -74746000000.0,
+  "2022-03-31": null
+ },
+ "cash_taxes": {
+  "2026-03-31": null,
+  "2025-03-31": 33409000000.0,
+  "2024-03-31": 32486000000.0,
+  "2023-03-31": 26476000000.0,
+  "2022-03-31": 21474000000.0
+ },
+ "cash_sti": {
+  "2026-03-31": 316894000000.0,
+  "2025-03-31": 428093000000.0,
+  "2024-03-31": 571029000000.0,
+  "2023-03-31": 524470000000.0,
+  "2022-03-31": null
+ },
+ "lt_inv": {
+  "2026-03-31": 449942000000.0,
+  "2025-03-31": 356818000000.0,
+  "2024-03-31": 220942000000.0,
+  "2023-03-31": 245737000000.0,
+  "2022-03-31": null
+ },
+ "debt": {
+  "2026-03-31": 281722000000.0,
+  "2025-03-31": 248110000000.0,
+  "2024-03-31": 205614000000.0,
+  "2023-03-31": 195569000000.0,
+  "2022-03-31": null
+ },
+ "equity": {
+  "2026-03-31": 1060886000000.0,
+  "2025-03-31": 1009858000000.0,
+  "2024-03-31": 986544000000.0,
+  "2023-03-31": 989657000000.0,
+  "2022-03-31": null
+ },
+ "nci": {
+  "2026-03-31": 65384000000.0,
+  "2025-03-31": 80248000000.0,
+  "2024-03-31": 126055000000.0,
+  "2023-03-31": 133264000000.0,
+  "2022-03-31": null
+ },
+ "pref": {},
+ "receivables": {
+  "2026-03-31": 36020000000.0,
+  "2025-03-31": 31172000000.0,
+  "2024-03-31": 30686000000.0,
+  "2023-03-31": 32134000000.0,
+  "2022-03-31": null
+ },
+ "inventory": {
+  "2026-03-31": 18909000000.0,
+  "2025-03-31": 18887000000.0,
+  "2024-03-31": 25460000000.0,
+  "2023-03-31": 28547000000.0,
+  "2022-03-31": null
+ },
+ "payables": {
+  "2026-03-31": null,
+  "2025-03-31": null,
+  "2024-03-31": null,
+  "2023-03-31": 103369000000.0,
+  "2022-03-31": 107205000000.0
+ },
+ "deferred_rev": {
+  "2026-03-31": 77651000000.0,
+  "2025-03-31": 68609000000.0,
+  "2024-03-31": 85555000000.0,
+  "2023-03-31": 84592000000.0,
+  "2022-03-31": null
+ },
+ "ppe": {
+  "2026-03-31": 332010000000.0,
+  "2025-03-31": 249349000000.0,
+  "2024-03-31": 273433000000.0,
+  "2023-03-31": 257435000000.0,
+  "2022-03-31": null
+ }
+}

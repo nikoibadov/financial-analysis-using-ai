@@ -1,0 +1,44 @@
+# "Mirada style" topic dictionary: company-agnostic earnings-call topics, each a list of regex stems (lower-case text).
+# A sentence goes to the topic with the most matches (ties: the first topic listed); no match -> T00 Other / procedural.
+# Built from the frozen SAP taxonomy (topic_taxonomy.yaml) and its glossary (glossary_rules.yaml), generalised so that
+# it works for any company. Topic shares per call are word-weighted and sum to 100%.
+topics:
+  - id: G01
+    name: Revenue, growth & backlog
+    rx: ["revenue", "\\bsales\\b", "top[- ]line", "\\bgrowth\\b", "\\bgrew\\b", "organic", "constant currency", "backlog", "bookings?", "order (entry|intake|book)", "\\brpo\\b", "\\barr\\b"]
+  - id: G02
+    name: Cloud, subscriptions & recurring revenue
+    rx: ["cloud", "subscription", "\\bsaas\\b", "recurring", "\\bazure\\b", "\\baws\\b", "renewal", "\\brise\\b", "s/?4 ?hana", "migrat", "consumption"]
+  - id: G03
+    name: AI & agents
+    rx: ["\\bai\\b", "artificial intelligence", "generative", "\\bgen ?ai\\b", "copilot", "\\bagents?\\b", "agentic", "\\bllms?\\b", "machine learning", "joule", "inference", "\\bgpus?\\b"]
+  - id: G04
+    name: Products, platform & data
+    rx: ["product", "platform", "launch", "innovation", "roadmap", "portfolio", "\\bdata\\b", "\\bbtp\\b", "database", "software", "application", "suite"]
+  - id: G05
+    name: Customers, demand & pipeline
+    rx: ["customer", "client", "demand", "pipeline", "\\bdeals?\\b", "\\bwins?\\b", "adoption", "churn", "retention", "go-to-market", "sales cycle", "large deal"]
+  - id: G06
+    name: Margins & profitability
+    rx: ["margin", "profitab", "operating (profit|income)", "\\bebitd?a?\\b", "earnings per share", "\\beps\\b", "operating leverage", "gross profit", "net income"]
+  - id: G07
+    name: Costs, efficiency & workforce
+    rx: ["\\bcosts?\\b", "expense", "efficien", "restructur", "headcount", "hiring", "employees", "workforce", "productivity", "savings", "\\bopex\\b", "transformation program"]
+  - id: G08
+    name: Cash flow & capital allocation
+    rx: ["cash flow", "free cash", "\\bfcf\\b", "capex", "capital expenditure", "buy ?back", "repurchase", "dividend", "balance sheet", "\\bdebt\\b", "working capital", "share-based", "stock-based", "\\bsbc\\b"]
+  - id: G09
+    name: Guidance & outlook
+    rx: ["guidance", "outlook", "\\bguide\\b", "forecast", "ambition", "full[- ]year", "next year", "mid-?term", "long-?term", "\\btargets?\\b", "reiterat", "\\bexpect"]
+  - id: G10
+    name: Macro, FX & geopolitics
+    rx: ["macro", "econom", "inflation", "interest rate", "currenc", "\\bfx\\b", "exchange rate", "tariff", "geopolit", "\\bwar\\b", "recession", "uncertain"]
+  - id: G11
+    name: Competition & market position
+    rx: ["compet", "market share", "share gain", "differentiat", "market leader", "leadership position", "\\brivals?\\b", "best-of-breed"]
+  - id: G12
+    name: M&A & partnerships
+    rx: ["acqui", "merger", "divest", "\\bm&a\\b", "partner", "alliance", "hyperscaler", "ecosystem"]
+  - id: G13
+    name: Regulation, ESG & legal
+    rx: ["regulat", "compliance", "antitrust", "lawsuit", "litigation", "\\blegal\\b", "sustainab", "\\besg\\b", "carbon", "sovereign"]

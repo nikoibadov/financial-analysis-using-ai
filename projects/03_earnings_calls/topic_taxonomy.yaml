@@ -1,0 +1,62 @@
+# FROZEN topic taxonomy v1 — derived once from LLM open coding of 161 time-stratified passages (356 distinct free-text codes,
+# ai_io/open_coding/out_{A,B,C}.jsonl), consolidated by clustering codes that recur across periods. 14 substantive topics + 1 procedural bucket (=15).
+# Why 14: fewer (<10) merged distinct SAP value drivers (e.g. AI vs data platform vs cloud ERP migration); more (>15) produced topics with <2% share or
+# overlapping boundaries. Each topic appears in >=2 of the 3 time slices or is a clear emerging theme (AI, Business Data Cloud) — see METHOD.md.
+topics:
+  - id: T01
+    name: Cloud backlog & cloud revenue growth
+    definition: "Current/total cloud backlog (CCB), cloud revenue growth, order entry, regional cloud performance, transactional vs subscription cloud revenue, deal ramps/TCV, cloud-growth bridge."
+    include: "Quantification and drivers of backlog and cloud revenue growth; deceleration/acceleration discussion."
+    exclude: "Margins (T05), guidance wording (T08) unless the passage is mainly about the backlog/revenue numbers."
+  - id: T02
+    name: S/4HANA, RISE & installed-base cloud migration
+    definition: "RISE with SAP / GROW with SAP, S/4HANA Cloud, migration of the on-premise ECC base, clean core, maintenance end-of-life 2027, conversion pricing, migration tooling."
+    include: "Customer migration journey, RISE contract/attach, ERP modernisation business case."
+    exclude: "AI-driven migration tooling goes here only if the focus is migration; AI as product goes to T03."
+  - id: T03
+    name: Business AI, Joule & agents
+    definition: "Generative AI, Joule copilot/agents, AI in deals, AI consumption pricing, LLM partners/hyperscalers, AI differentiation, AI productivity inside SAP's products."
+    include: "AI product strategy, adoption, monetisation and competition."
+    exclude: "Internal AI-driven cost savings -> T06; data foundations for AI -> T04."
+  - id: T04
+    name: Business Data Cloud, BTP & data platform
+    definition: "SAP Business Technology Platform (BTP), Datasphere, Business Data Cloud, semantic/ontology/knowledge-graph layers, non-SAP data access, platform extensibility."
+    include: "Data and application platform strategy and growth."
+    exclude: "Acquisitions as transactions -> T10."
+  - id: T05
+    name: Cloud margins & operating profitability
+    definition: "Cloud gross margin, non-IFRS operating profit/margin, operating leverage, cost of cloud infrastructure/TCO, hardware cost, efficiency programs' margin effect."
+    include: "Margin levels, drivers and trajectory."
+    exclude: "The restructuring programme itself -> T06; cash flow -> T07."
+  - id: T06
+    name: Restructuring, transformation programme & workforce
+    definition: "Restructuring/transformation programmes, voluntary leaver programmes, headcount and hiring, restructuring cost/accrual/cash-out, AI-driven efficiency, go-to-market reorganisation."
+    include: "Programme scope, timing, cost and benefits; headcount decisions."
+  - id: T07
+    name: Cash flow, capital allocation & share-based compensation
+    definition: "Free cash flow, working capital/receivables factoring, tax effects, capex, buybacks/dividends, share-based compensation and non-IFRS definition changes, Sapphire Ventures gains."
+    exclude: "Guidance statements about FCF belong here only when about cash-flow mechanics; generic outlook -> T08."
+  - id: T08
+    name: Guidance, outlook & mid-term ambition
+    definition: "Full-year outlook (raise/narrow/cut), mid-term ambitions (2025/2027), guidance conservatism and accuracy, predictability, recurring revenue share, confidence in H2/Q4 delivery."
+  - id: T09
+    name: Macro, geopolitics & FX
+    definition: "Macro uncertainty, COVID recovery, Russia/Ukraine war, Middle East conflict, tariffs/trade war, interest rates/oil, FX sensitivity and hedging, demand environment, deal-cycle lengthening due to external shocks."
+  - id: T10
+    name: Portfolio, M&A & divestitures
+    definition: "Acquisitions, divestitures and stake sales (e.g. Qualtrics, Taulia, Litmos, WalkMe, SmartRecruiters, Reltio, Dremio), integration, portfolio simplification, partnership-vs-buy decisions."
+  - id: T11
+    name: Business Network, spend & line-of-business solutions
+    definition: "Ariba/Business Network, Concur, Fieldglass, SuccessFactors/HR, CX and other lines of business and industry clouds; cross-sell across solutions; supply-chain demand."
+  - id: T12
+    name: Go-to-market, customers, partners & pricing
+    definition: "Sales coverage, mid-market/volume business, partner and hyperscaler channels, large-deal mix, customer wins/retention, subscription pricing and ramps, public sector sales, competition/market share."
+  - id: T13
+    name: Legacy revenue lines (licence, support & services)
+    definition: "Software licence decline, support/maintenance revenue and cannibalisation by cloud conversion, services revenue decline and mix."
+  - id: T14
+    name: Sustainability, sovereignty, regulation & compliance
+    definition: "Carbon/net-zero and sustainability solutions, sovereign cloud and data-sovereignty demand, regulatory/legal matters (e.g. DOJ civil investigative demand, EU agreements)."
+  - id: T00
+    name: Procedural / other
+    definition: "Greetings, thanks, call logistics, safe-harbour, hand-offs, and content that fits none of the above."

@@ -1,0 +1,297 @@
+{
+ "ticker": "KO",
+ "info": {
+  "longName": "The Coca-Cola Company",
+  "shortName": "Coca-Cola Company (The)",
+  "currency": "USD",
+  "financialCurrency": "USD",
+  "sector": "Consumer Defensive",
+  "industry": "Beverages - Non-Alcoholic",
+  "country": "United States",
+  "longBusinessSummary": "The Coca-Cola Company, a beverage company, manufactures and sells various nonalcoholic beverages in the United States and internationally. The company provides Trademark Coca-Cola, sparkling soft drinks and flavors; water, sports, coffee, and tea; juice, value-added dairy, and plant-based beverages; and emerging beverages. It also offers beverage concentrates and syrups, as well as fountain syrups to fountain retailers comprising restaurants and convenience stores. The company sells its products under the Coca-Cola, Diet Coke/Coca-Cola Light, Coca-Cola Zero Sugar, caffeine free Diet Coke, Cherry Coke, Fanta, Sprite, Simply, Fanta Orange, Fanta Zero Orange, Fanta Zero Sugar, Fanta Apple, Sprite Zero Sugar, Simply Orange, Simply Apple, Simply Grapefruit, Fresca, Schweppes, Thums Up, Aquarius, Ayataka, BODYARMOR, Ciel, Costa, Crystal, Dasani, Fuze Tea, Georgia, glac\u00e9au smartwater, glac\u00e9au vitaminwater, Gold Peak, I LOHAS, Powerade, Topo Chico, Core Power, Del Valle, fairlife, innocent, Maaza, Minute Maid, Minute Maid Pulpy, Santa Clara, and dogadan brands. It operates through a network of independent bottling partners, distributors, wholesalers, and retailers, as well as through bottling and distribution operators. The Coca-Cola Company was founded in 1886 and is headquartered in Atlanta, Georgia.",
+  "currentPrice": 99.2,
+  "regularMarketPrice": 99.2,
+  "sharesOutstanding": 4301902335,
+  "impliedSharesOutstanding": 4301902335,
+  "marketCap": 426748706816,
+  "enterpriseValue": 455997259776,
+  "totalRevenue": 51053998080,
+  "ebitda": 17443999744,
+  "operatingMargins": 0.32172,
+  "grossMargins": 0.62318003,
+  "revenueGrowth": 0.074,
+  "totalCash": 16595000320,
+  "totalDebt": 42477998080,
+  "trailingPE": 29.262535,
+  "forwardPE": 28.119587,
+  "enterpriseToRevenue": 8.932,
+  "enterpriseToEbitda": 26.141,
+  "fiftyTwoWeekHigh": 100.56,
+  "fiftyTwoWeekLow": 67.27,
+  "targetMeanPrice": 98.45833,
+  "targetMedianPrice": 100.0,
+  "targetHighPrice": 106.0,
+  "targetLowPrice": 80.0,
+  "numberOfAnalystOpinions": 24,
+  "recommendationMean": 1.72,
+  "lastFiscalYearEnd": 1767139200,
+  "nextFiscalYearEnd": 1798675200,
+  "mostRecentQuarter": 1790899200,
+  "dividendRate": 2.12,
+  "trailingAnnualDividendRate": 2.1,
+  "payoutRatio": 0.6195,
+  "exchange": "NYQ",
+  "fullExchangeName": "NYSE"
+ },
+ "q": {
+  "cash_sti": {
+   "2026-09-30": 16595000000.0,
+   "2026-06-30": 16371000000.0,
+   "2026-03-31": 13820000000.0,
+   "2025-12-31": 15806000000.0,
+   "2025-09-30": 15781000000.0,
+   "2025-06-30": null,
+   "2025-03-31": null
+  },
+  "lt_inv": {
+   "2026-09-30": 20710000000.0,
+   "2026-06-30": 20782000000.0,
+   "2026-03-31": 20403000000.0,
+   "2025-12-31": 20235000000.0,
+   "2025-09-30": 20323000000.0,
+   "2025-06-30": null,
+   "2025-03-31": null
+  },
+  "debt": {
+   "2026-09-30": 41619000000.0,
+   "2026-06-30": 43543000000.0,
+   "2026-03-31": 43890000000.0,
+   "2025-12-31": 45492000000.0,
+   "2025-09-30": 47416000000.0,
+   "2025-06-30": null,
+   "2025-03-31": null
+  },
+  "nci": {
+   "2026-09-30": 2161000000.0,
+   "2026-06-30": 2165000000.0,
+   "2026-03-31": 2101000000.0,
+   "2025-12-31": 2106000000.0,
+   "2025-09-30": 2020000000.0,
+   "2025-06-30": null,
+   "2025-03-31": null
+  },
+  "pref": {}
+ },
+ "ttm": {
+  "rev": 51054000000.0,
+  "ebit": 16394000000.0,
+  "end": "2026-09-30"
+ },
+ "rev_est": {
+  "0q": 11300274920.0,
+  "+1q": 11804763840.0,
+  "0y": 50443627200.0,
+  "+1y": 48896565050.0
+ },
+ "eps_est": {
+  "0q": 0.60091,
+  "+1q": 0.89071,
+  "0y": 3.34076,
+  "+1y": 3.52939
+ },
+ "beta_raw": 0.3315092969202613,
+ "beta_r2": 0.1040303657561971,
+ "beta_index": "^GSPC",
+ "beta_n": 262,
+ "price_date": "2026-11-17",
+ "vdate": "2026-11-17",
+ "price_v": null,
+ "hi_v": null,
+ "lo_v": null,
+ "fetched": "2026-11-17",
+ "revenue": {
+  "2025-12-31": 47941000000.0,
+  "2024-12-31": 47061000000.0,
+  "2023-12-31": 45754000000.0,
+  "2022-12-31": 43004000000.0,
+  "2021-12-31": null
+ },
+ "gross_profit": {
+  "2025-12-31": 29544000000.0,
+  "2024-12-31": 28737000000.0,
+  "2023-12-31": 27234000000.0,
+  "2022-12-31": 25004000000.0,
+  "2021-12-31": null
+ },
+ "rnd": {},
+ "ebit": {
+  "2025-12-31": 14911000000.0,
+  "2024-12-31": 14022000000.0,
+  "2023-12-31": 13098000000.0,
+  "2022-12-31": 12042000000.0,
+  "2021-12-31": null
+ },
+ "pretax": {
+  "2025-12-31": 15998000000.0,
+  "2024-12-31": 13086000000.0,
+  "2023-12-31": 12952000000.0,
+  "2022-12-31": 11686000000.0,
+  "2021-12-31": null
+ },
+ "tax_provision": {
+  "2025-12-31": 2861000000.0,
+  "2024-12-31": 2437000000.0,
+  "2023-12-31": 2249000000.0,
+  "2022-12-31": 2115000000.0,
+  "2021-12-31": null
+ },
+ "net_income": {
+  "2025-12-31": 13107000000.0,
+  "2024-12-31": 10631000000.0,
+  "2023-12-31": 10714000000.0,
+  "2022-12-31": 9542000000.0,
+  "2021-12-31": null
+ },
+ "eps_dil": {
+  "2025-12-31": 3.04,
+  "2024-12-31": 2.46,
+  "2023-12-31": 2.47,
+  "2022-12-31": 2.19,
+  "2021-12-31": null
+ },
+ "shares_dil": {
+  "2025-12-31": 4313000000.0,
+  "2024-12-31": 4320000000.0,
+  "2023-12-31": 4339000000.0,
+  "2022-12-31": 4350000000.0,
+  "2021-12-31": null
+ },
+ "tax_rate": {
+  "2025-12-31": 0.178835,
+  "2024-12-31": 0.18623,
+  "2023-12-31": 0.174,
+  "2022-12-31": 0.181,
+  "2021-12-31": null
+ },
+ "interest": {
+  "2025-12-31": 1654000000.0,
+  "2024-12-31": 1656000000.0,
+  "2023-12-31": 1527000000.0,
+  "2022-12-31": 882000000.0,
+  "2021-12-31": null
+ },
+ "da": {
+  "2025-12-31": 1050000000.0,
+  "2024-12-31": 1075000000.0,
+  "2023-12-31": 1128000000.0,
+  "2022-12-31": 1260000000.0
+ },
+ "capex": {
+  "2025-12-31": -2112000000.0,
+  "2024-12-31": -2064000000.0,
+  "2023-12-31": -1852000000.0,
+  "2022-12-31": -1484000000.0
+ },
+ "dwc": {
+  "2025-12-31": -7208000000.0,
+  "2024-12-31": -6234000000.0,
+  "2023-12-31": -846000000.0,
+  "2022-12-31": -605000000.0
+ },
+ "sbc": {
+  "2025-12-31": 279000000.0,
+  "2024-12-31": 286000000.0,
+  "2023-12-31": 254000000.0,
+  "2022-12-31": 356000000.0
+ },
+ "ocf": {
+  "2025-12-31": 7408000000.0,
+  "2024-12-31": 6805000000.0,
+  "2023-12-31": 11599000000.0,
+  "2022-12-31": 11018000000.0
+ },
+ "fcf": {
+  "2025-12-31": 5296000000.0,
+  "2024-12-31": 4741000000.0,
+  "2023-12-31": 9747000000.0,
+  "2022-12-31": 9534000000.0
+ },
+ "dividends": {
+  "2025-12-31": -8779000000.0,
+  "2024-12-31": -8359000000.0,
+  "2023-12-31": -7952000000.0,
+  "2022-12-31": -7616000000.0
+ },
+ "buybacks": {
+  "2025-12-31": -746000000.0,
+  "2024-12-31": -1795000000.0,
+  "2023-12-31": -2289000000.0,
+  "2022-12-31": -1418000000.0
+ },
+ "cash_taxes": {},
+ "cash_sti": {
+  "2025-12-31": 15806000000.0,
+  "2024-12-31": 14571000000.0,
+  "2023-12-31": 13663000000.0,
+  "2022-12-31": 11631000000.0,
+  "2021-12-31": null
+ },
+ "lt_inv": {
+  "2025-12-31": 20235000000.0,
+  "2024-12-31": 18087000000.0,
+  "2023-12-31": 19671000000.0,
+  "2022-12-31": 18765000000.0,
+  "2021-12-31": null
+ },
+ "debt": {
+  "2025-12-31": 45492000000.0,
+  "2024-12-31": 44522000000.0,
+  "2023-12-31": 42064000000.0,
+  "2022-12-31": 39149000000.0,
+  "2021-12-31": null
+ },
+ "equity": {
+  "2025-12-31": 32169000000.0,
+  "2024-12-31": 24856000000.0,
+  "2023-12-31": 25941000000.0,
+  "2022-12-31": 24105000000.0,
+  "2021-12-31": null
+ },
+ "nci": {
+  "2025-12-31": 2106000000.0,
+  "2024-12-31": 1516000000.0,
+  "2023-12-31": 1539000000.0,
+  "2022-12-31": 1721000000.0,
+  "2021-12-31": null
+ },
+ "pref": {},
+ "receivables": {
+  "2025-12-31": 3038000000.0,
+  "2024-12-31": 3569000000.0,
+  "2023-12-31": 3410000000.0,
+  "2022-12-31": 3487000000.0,
+  "2021-12-31": null
+ },
+ "inventory": {
+  "2025-12-31": 4425000000.0,
+  "2024-12-31": 4728000000.0,
+  "2023-12-31": 4424000000.0,
+  "2022-12-31": 4233000000.0,
+  "2021-12-31": null
+ },
+ "payables": {
+  "2025-12-31": 5649000000.0,
+  "2024-12-31": 5468000000.0,
+  "2023-12-31": 5590000000.0,
+  "2022-12-31": 5307000000.0,
+  "2021-12-31": null
+ },
+ "deferred_rev": {},
+ "ppe": {
+  "2025-12-31": 9613000000.0,
+  "2024-12-31": 10303000000.0,
+  "2023-12-31": 9236000000.0,
+  "2022-12-31": 9841000000.0,
+  "2021-12-31": null
+ }
+}

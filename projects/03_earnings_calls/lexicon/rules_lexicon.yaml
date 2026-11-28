@@ -1,0 +1,132 @@
+# Rule-based sentiment (PART A) - lexicon additions and context-rule word lists.
+# Base lexicon: Loughran-McDonald Master Dictionary (Positive / Negative columns), file LM.csv shipped
+# with pysentiment2 0.1.1. Everything below is an explicit, documented update to it for earnings calls.
+
+# Words the LM lists score but that carry no polarity in an earnings call (removed from the base lexicon)
+lm_remove:
+  question: "an analyst's question, not 'doubt'"
+  questions: "an analyst's question, not 'doubt'"
+  questioned: "used for 'you questioned / asked'"
+  late: "time reference ('late last year', 'late in the quarter')"
+  closing: "deal closing / closing remarks"
+  closed: "deals closed / acquisition closed"
+  despite: "a connective (handled by rule 3d), not praise"
+  against: "comparison preposition ('against our targets', 'against the backdrop of')"
+  critical: "means 'important' in calls ('critical for our customers', 'mission-critical')"
+  crucial: "means 'important'"
+  recall: "'as you recall' / 'recall that'"
+  bridge: "'EPS bridge', 'bridge the gap'"
+  break: "'break down the numbers', 'break out', 'break-even'"
+  divestiture: "a corporate transaction (e.g. Qualtrics), no polarity on its own"
+  opposed: "only used in 'as opposed to'"
+  disclosed: "'as disclosed' - reporting, not bad news"
+  force: "'workforce', 'sales force'"
+
+# Additions the LM lists lack (earnings-call vocabulary; base score given)
+add_positive: [record, records, tailwind, tailwinds, outperformance, outperformed, outperform, momentum,
+               resilient, resilience, robust, accelerating, healthy, solid]
+add_negative: [headwind, headwinds, fear, feared, fears, slowdown, softness, shortfall, uncertain, churn]
+
+# Neutral business / finance terms (base 0). direction = how the term reacts to a change word (rule 3b):
+#   up_good: higher/rising = good (higher margin -> +1, weaker demand -> -1)
+#   up_bad:  higher/rising = bad  (higher costs -> -1, lower expenses -> +1)
+#   none:    no polarity even when it changes (guidance, quarter, pricing ...)
+neutral:
+  up_good: [revenue, revenues, margin, margins, demand, growth, profit, profits, profitability, income,
+            earnings, eps, bookings, backlog, ccb, sales, cash flow, free cash flow, operating profit,
+            operating margin, gross margin, adoption, pipeline, market share, share gains, renewal rate,
+            renewal rates, retention, win rate, win rates, productivity, efficiency, dividend, dividends,
+            buyback, customer base, consumption, utilization, deal sizes, deal size]
+  up_bad: [cost, costs, expense, expenses, opex, inflation, tax rate, capex, headcount costs, severance,
+           discounts, discounting, attrition, interest rate, interest rates]
+  none: [guidance, outlook, quarter, quarters, pricing, price, prices, forecast, forecasts, target, targets,
+         ambition, ambitions, expectations, consensus, plan, cloud, s/4hana, rise with sap, grow with sap, migration, migrations,
+         transformation, investment, investments, acquisition, acquisitions, contract, contracts, deal, deals,
+         customers, customer, partners, ecosystem, portfolio, license, licenses, licence, subscription,
+         subscriptions, maintenance, support, services, segment, segments, currency, currencies, fx,
+         liability, liabilities, tax, taxes, debt, capital, liquidity, balance sheet, provision, provisions,
+         restructuring program, workforce, employees, headcount, ai, business ai, valuation, share price,
+         ifrs, non-ifrs, year-over-year, constant currency, run rate, mix, cohort, deferred revenue]
+
+# Rule 3a - negators (scope = rest of the clause after the negator)
+negators: ["not", "no", "never", "none", "nobody", "nothing", "neither", "nor", "without", "hardly", "barely", "cannot"]
+negator_phrases: ["no longer", "lack of", "absence of", "free of"]     # two-word negators
+not_negators: ["not only", "not just", "not least", "no matter", "not necessarily"]   # 'not necessarily' handled as Review
+
+# Rule 3a - idioms where the negation strengthens the positive (doubt/question/mistake word -> 0, negator consumed)
+idioms:
+  - "no doubt"
+  - "without (a |any )?doubt"
+  - "(like|as) no other"
+  - "second to none"
+  - "without question"
+  - "no question"
+  - "make no mistake"
+  - "never been (stronger|better|healthier|more (confident|excited|optimistic))"
+  - "(couldn't|could not|can't|cannot) be (happier|better|prouder|more (pleased|excited|confident|proud))"
+  - "nothing (short|less) (of|than)"
+
+# Rule 3b - change words. pre = may stand before the noun ('lower margin', 'reduction in costs');
+# post = may follow the noun in the same clause ('losses narrowed', 'headwinds have eased', 'revenue grew')
+up_words:
+  pre: [higher, increased, increasing, rising, growing, more, larger, bigger, expanding, accelerating, increase, rise,
+        expansion, acceleration, stronger]
+  post: [increase, increased, increases, increasing, rise, rises, rose, rising, risen, grow, grows, grew, growing,
+         grown, expand, expanded, expanding, expands, accelerate, accelerated, accelerates, accelerating, up,
+         surged, jumped, climbed]
+down_words:
+  pre: [lower, reduced, reducing, decreasing, declining, fewer, less, smaller, weaker, softer, slower, narrower,
+        reduce, reduction, decrease, decline, slowdown, deceleration, compression, eliminate, eliminating,
+        mitigate, mitigating, overcome, overcoming, resolve, resolving, cut, cutting]
+  post: [decrease, decreased, decreases, decreasing, decline, declined, declines, declining, reduce, reduced,
+         reduces, reducing, lower, lowered, weaken, weakened, weakening, soften, softened, softening, slowed,
+         slowing, slow, decelerate, decelerated, decelerating, dropped, drop, drops, fell, fall, falls, falling,
+         shrank, shrink, shrinking, eased, ease, easing, eases, narrowed, narrow, narrowing, narrows,
+         mitigated, resolved, overcome, eliminated, compressed, down, dipped, moderated, moderating, normalized,
+         normalizing, abated, disappeared, faded, cut]
+
+# Rule 3b - nouns a change word can act on (besides the neutral up_good / up_bad terms above)
+negative_targets: [loss, losses, risk, risks, headwind, headwinds, uncertainty, uncertainties, churn, default,
+                   defaults, impairment, impairments, pressure, pressures, volatility, deterioration, weakness,
+                   disruption, disruptions, delays, delay, problems, problem, challenges, challenge, decline,
+                   declines, slowdown, burden, exposure, shortfall, concerns, concern, worries, fears, friction,
+                   termination, terminations, layoffs, deficit]
+positive_targets: [strength, momentum, gains, gain, profitability, improvement, improvements, efficiency,
+                   tailwind, tailwinds, opportunity, opportunities, success, confidence]
+
+# Rule 3c - comparison with expectations
+expectation_words: "(?:expectations?|expected|anticipated|guidance|guided|plan|planned|targets?|consensus|forecast|feared|thought|budget|budgeted|last year|the prior year|a year ago)"
+
+# Rule 3d - contrast / concession connectives
+contrast_mid: [but, however, nevertheless, nonetheless, ", yet"]     # conceded = clause BEFORE the word
+concession_lead: [despite, although, though, "even though", "even if", "in spite of", notwithstanding]   # conceded = clause AFTER the word; also "While"/"Whilst" opening a sentence
+
+# Rule 3e - reported views (management naming someone else's view)
+reported_subjects: "(?:investors?|analysts?|people|the market|markets|observers|others|critics|s[ck]eptics|the press|the media|some of you|many of you|a lot of you|some people|you guys|you)"
+reported_verbs: "(?:were|are|was|is|have been|has been|had been|got|get|became|become|seem|seemed|remain|remained|may be|might be|might have been|could be)?\\s*(?:concerned|worried|nervous|fearful|afraid|skeptical|sceptical|anxious|cautious|worry|worries|fear|fears|feared|doubt|doubted|doubts|think|thought|believe|believed|feel|felt|said|say|says|asked|ask|asking|wondered|wonder|wondering|speculate|speculated|claim|claimed|mentioned|raised|pointed out|suggested|suggest)"
+hypothetical: ["if", "unless", "assuming", "in case", "in the event", "were to", "should there be"]
+
+# Rule 3f - courtesy phrases (ignored completely) and accounting line items (0 unless they change, rule 3b)
+courtesy: ["(great|good|fair|excellent|interesting|very good|terrific|two good|two great|great set of|good set of) questions?",
+           "good (morning|afternoon|evening|day)", "thanks?(?: you)?(?: (very|so) much)?",
+           "(happy|pleased|glad|delighted) to (answer|take|address|follow up|welcome|have you|hand|see you|talk|speak|join|be here)",
+           "(great|good|nice|wonderful) to (see|hear|have|speak|talk|be|welcome)",
+           "(all|wish you) the best", "best regards", "good luck", "(warm|warmly) welcome", "welcome to the (sap )?family",
+           "appreciate (it|that|the question|your question|you)", "my pleasure", "(have a|enjoy the|enjoy your) (good|great|nice) (day|evening|weekend)",
+           "(congratulations|congrats)( on [a-z ]+)?", "you're welcome", "sounds good",
+           "^(?:okay|ok|yeah|yes|so|alright|all right|perfect|excellent)?,?\\s*(?:great|perfect|excellent|wonderful|fantastic|good|very good|super|brilliant|very clear|clear)[.!]*$"]
+accounting_items: ["restructuring (?:charges?|costs?|expenses?|programs?|provisions?|program)",
+                   "impairment (?:charges?|losses?|tests?|testing)", "bad debt (?:expenses?|provisions?)",
+                   "(?:credit |loan )?loss provisions?", "loss allowances?", "profit and loss", "p&l",
+                   "gains? (?:and|or) loss(?:es)?", "litigation (?:provisions?|expenses?)", "severance (?:payments?|costs?)",
+                   "effective tax rates?", "systems? of record", "(?:returns )?claims management",
+                   "(?:a |the )?restructuring"]
+
+# Rule 3g - a paragraph frames a problem as past and resolved
+resolved_phrases: ["behind us", "is over", "are over", "has been resolved", "have been resolved", "now resolved",
+                   "fully resolved", "we have overcome", "we overcame", "a thing of the past", "has normalized",
+                   "have normalized", "is fixed", "has been fixed", "we fixed", "no longer an issue", "no longer a concern"]
+
+# Disclaimer paragraphs (IR host) excluded in step 0
+disclaimer: ["forward-looking statements", "safe harbor", "differ materially", "risk factors", "substitute for or superior",
+             "non-ifrs financial measures", "form 20-f", "undue reliance"]

@@ -1,0 +1,15 @@
+lda_topic,top_words,n_passages,matched_llm_topic,dominant_llm_topic,purity
+0,"customers, cost, productivity, people, transformation, scale, don, sales, development, work",62,T06,T06,0.20967741935483872
+1,"data, agents, customers, joule, use, customer, business data, layer, build, work",71,T03,T03,0.5352112676056338
+2,"cash, eur, ifrs, flow, billion, cash flow, eur billion, non, operating, non ifrs",61,T07,T07,0.4918032786885246
+3,"customers, rise, new, customer, solutions, transformation, end, offering, company, grow",61,T12,T02,0.39344262295081966
+4,"supply, chain, supply chain, customers, sustainability, chains, supply chains, market, network, portfolio",56,T09,T09,0.26785714285714285
+5,"new, new cloud, cloud bookings, tco, talent, bookings, guidance, programs, conditions, means",15,T11,T06,0.2
+6,"customers, rise, platform, new, base, erp, core, large, transformation, net",90,T02,T02,0.5777777777777777
+7,"use, based, cases, use cases, stock, end, stock based, cost, share, price",51,T10,T03,0.29411764705882354
+8,"half, seen, impact, terms, revenues, expect, growth, guidance, significant, quite",136,T13,T01,0.3088235294117647
+9,"growth, revenues, ccb, transactional, currency, revenue, numbers, point, effect, constant",23,T08,T01,0.4782608695652174
+10,"revenue, growth, margin, cloud revenue, gross, performance, points, strong, percentage, profit",65,T05,T05,0.4461538461538462
+11,"pipeline, data, deals, sector, market, customers, definitely, public, world, public sector",34,T14,T09,0.23529411764705882
+12,"step, customers, time, certainly, end, offering, rise, seen, existing, increases",6,T04,T03,0.3333333333333333
+13,"growth, revenue, strong, backlog, cloud backlog, eur, billion, current, eur billion, cloud revenue",132,T01,T01,0.38636363636363635

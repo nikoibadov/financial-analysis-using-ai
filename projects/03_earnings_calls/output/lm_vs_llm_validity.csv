@@ -1,0 +1,8 @@
+level,llm,lm,expected_sign,spearman,p,n
+passage,sentiment,lm_net_tone,1,0.3809700882697664,1.6710849343608238e-31,872
+passage,confidence,lm_uncertainty_pct,-1,-0.15268831519507958,5.927885388027498e-06,872
+passage,confidence,lm_weak_modal_pct,-1,-0.09376250637866047,0.005590016116817923,872
+passage,confidence,lm_strong_modal_pct,1,0.07512167663340327,0.02653645974415,872
+call x role,sentiment,lm_net_tone,1,0.7010175763182238,5.7878933084616275e-08,46
+call x role,confidence,lm_uncertainty_pct,-1,-0.706691335183472,4.055625635708634e-08,46
+call x role,confidence,lm_weak_modal_pct,-1,-0.47863089731729874,0.0007661833702577722,46
