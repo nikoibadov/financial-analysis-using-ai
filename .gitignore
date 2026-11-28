@@ -38,8 +38,8 @@ projects/03_earnings_calls/output/hand_label_template.xlsx
 projects/03_earnings_calls/ai_io/**/in_*.jsonl
 projects/03_earnings_calls/ai_io/**/in.jsonl
 projects/03_earnings_calls/ai_io/rejected/
-projects/03_earnings_calls/data/mirada_cache/
+projects/03_earnings_calls/data/calls_cache/
 
 # local tooling
 .claude/
-projects/03_earnings_calls/output/mirada/
+projects/03_earnings_calls/output/by_ticker/

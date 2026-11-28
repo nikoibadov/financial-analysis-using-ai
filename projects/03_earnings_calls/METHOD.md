@@ -70,35 +70,28 @@ A separate, fully deterministic tone measure built from a fresh brief (no AI lab
   ratios and a chart), Method, Step0_excluded, Ignored_courtesy. Flat copies: `output/rule_sentiment_rows.csv`, `output/rule_sentiment_summary.csv`.
 - **Limits:** clause detection is rule-based (no parser), so long spoken sentences can be mis-scoped; such rows are flagged REVIEW, not guessed.
 
-## AI-style wording check (added 27 Nov 2026)
-`earnings/ai_text_markers.py` counts ~50 style words that LLM-assisted text over-uses (excess-vocabulary method after Kobak et al. 2024
-and Liang et al. 2024; 'tapestry' dropped because it is a customer's name here) in management's prepared remarks (scripted) and Q&A
-answers (live, the control), per call, against the pre-ChatGPT baseline (calls before 30 Nov 2022). Output: output/ai_markers_per_call.csv,
-output/ai_markers_words.csv, output/figures_rules/r9_ai_markers.png. An indicator only: it cannot prove AI drafting, the text is
-transcribed speech, and some marker words (leverage, unlock, empower) are also ordinary software-marketing language.
-
-
-## Mirada style (deterministic version for any company)
+## Any-company engine (deterministic version for any company)
 Built after the submission so the analysis can run on the website for any ticker without AI calls (cost and
-reproducibility). Code: `earnings/mirada/`; tests: `tests/test_mirada.py`.
+reproducibility). Code: `earnings/engine/`; tests: `tests/test_engine.py`.
 
 - **Sample:** the latest *n* investor calls listed on StockAnalysis ("Earnings Call: Qn YYYY"). Media/press versions
   of a quarter are dropped by slug, and a call with no sell-side analyst questions is treated as a press conference
   and skipped (e.g. SAP Q4 2020). Quarters are as labelled by the company (fiscal for Microsoft, Oracle, Workday).
 - **Roles:** SAP keeps the hand-checked roster (`speakers.yaml`). Others are tagged from speaker titles: the company's
-  own name is read from its CEO/CFO titles; CEO/CFO/IR by title; everyone else is an analyst. On three SAP calls these
+  own name is read from its CEO/CFO titles; CEO/CFO/IR by title; everyone else is an analyst (one company CFO per call, see below). On three SAP calls these
   rules give the same roles as the roster (test).
 - **Tone:** identical to PART A (same lexicon and rules 3a–3i; LM list vendored in `lexicon/LM.csv`).
-- **Topics:** 13 company-agnostic topics in `lexicon/mirada_topics.yaml`, generalised from the frozen SAP taxonomy and
+- **Topics:** 13 company-agnostic topics in `lexicon/topics_any_company.yaml`, generalised from the frozen SAP taxonomy and
   glossary. A sentence goes to the topic with the most keyword matches (ties: listed order); none → Other / procedural.
   Word-weighted shares per call and side sum to 100%. This is cruder than the AI classification: about a quarter
   to a third of management words land in Other.
 - **Themes:** NMF (6 components, fixed seed) on TF-IDF of CEO/CFO/management paragraphs ≥ 25 words, with disclaimers,
   speaker names and filler words removed; each paragraph is assigned to its strongest theme.
 - **Analyst phrases:** 2–3 word n-grams from analyst questions in at least two calls, ranked by the number of calls.
-- **AI-style wording:** as in "AI-style wording check" above. Baseline = pre-ChatGPT calls when the sample has at least
-  three per section; otherwise the earliest quarter of the sample (stated on the page).
-- **Executive change:** a CEO/CFO name that changes between consecutive calls (co-CEOs compared as sets); mean tone
-  before vs after for both executives (the other one is the control), permutation test with 4,000 draws.
+- **Executive change:** first, one company CEO/CFO per call: when several speakers carry a CFO title (a divisional
+  CFO next to the group CFO) the one who speaks most is the CFO, the others count as management (CEOs are not merged: co-CEOs are common).
+  Name variants are folded (Steve/Steven Day). A change is reported only when the new person takes over, stays for at
+  least two calls (or to the end of the sample) and the previous one does not return, so a one-call stand-in is not a
+  change. Mean tone before vs after for both executives (the other one is the control), permutation test, 4,000 draws.
 - **Market:** close on the trading day before the call to the day after, minus the local index (DAX for .DE,
   S&P 500 for US listings, ...), plus 20-day drift; Spearman correlation with management tone.

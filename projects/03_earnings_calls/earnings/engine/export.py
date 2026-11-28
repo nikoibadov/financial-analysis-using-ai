@@ -1,4 +1,4 @@
-"""Mirada outputs as files: one Excel workbook (formatted like the PART A workbook) and a zip of CSVs."""
+"""Engine outputs as files: one Excel workbook (formatted like the PART A workbook) and a zip of CSVs."""
 from __future__ import annotations
 
 import io
@@ -9,26 +9,24 @@ from openpyxl.formatting.rule import FormulaRule
 from openpyxl.styles import Alignment, Font, PatternFill
 from openpyxl.utils import get_column_letter
 
-from earnings.mirada.analyse import TOPIC_NAME, Result
+from earnings.engine.analyse import TOPIC_NAME, Result
 
 HEAD = PatternFill("solid", fgColor="DDE6F0")
 GREEN = PatternFill("solid", fgColor="E2F0D9")
 RED = PatternFill("solid", fgColor="F8D7DA")
 
 METHOD = [
-    ("What", "Mirada style earnings-call analysis: deterministic, no AI model is called, so every number is reproducible."),
+    ("What", "Earnings-call analysis for any listed company: deterministic, no AI model is called, so every number is reproducible."),
     ("Transcripts", "StockAnalysis.com (transcripts by Quartr). Latest investor calls; media/press versions skipped."),
     ("Speaker roles", "SAP: hand-checked roster (speakers.yaml). Other companies: rules on the speaker titles "
                       "(CEO / CFO / Investor Relations / other management of the company; everyone else = analyst)."),
     ("Tone", "PART A rules: Loughran-McDonald dictionary (+ documented updates in lexicon/rules_lexicon.yaml) with context "
              "rules 3a-3i (negation, change words, comparisons, concession, reported view/question, courtesy, ...). "
              "Net ratio = (Positive - Negative) / (Positive + Negative) over scored words. Positive if > 0.05."),
-    ("Topics", "Each sentence goes to the topic in lexicon/mirada_topics.yaml with the most keyword matches "
+    ("Topics", "Each sentence goes to the topic in lexicon/topics_any_company.yaml with the most keyword matches "
                "(none = Other / procedural). Shares are word-weighted and sum to 100% per call and side."),
     ("Themes", "NMF on TF-IDF of management paragraphs (6 themes, fixed seed): company-specific themes the dictionary may miss."),
     ("Analyst phrases", "2-3 word phrases in analyst questions, ranked by the number of calls they appear in."),
-    ("AI-style wording", "Excess-vocabulary method (Kobak et al. 2024; Liang et al. 2024): ~50 words LLMs over-use, per "
-                         "1,000 management words; prepared remarks (scripted) vs Q&A answers (live control). Indicator, not proof."),
     ("Executive change", "A new CEO/CFO name between calls; before/after mean tone with a permutation test (4,000 draws)."),
     ("Market", "Abnormal call-day return = stock minus local index, close before the call to close after; 20-day drift after."),
     ("Limits", "Dictionary tone is not an analyst's judgement; topics are keyword-based; roles from titles can mislabel; "
@@ -62,8 +60,6 @@ def to_excel(r: Result) -> bytes:
         "Themes": r.themes.pivot_table(index="quarter", columns="theme", values="share").fillna(0).reset_index() if len(r.themes) else r.themes,
         "Theme words": r.theme_words,
         "Analyst phrases": r.phrases,
-        "AI-style wording": r.ai_wording,
-        "AI marker words": r.ai_words,
         "Executive change": r.exec_changes,
         "Market reaction": r.market,
         "Example sentences": r.examples,

@@ -1,13 +1,12 @@
-"""Mirada style: the latest Assignment 3 analysis for any company, fully deterministic (no AI tokens per run).
+"""Assignment 3 earnings-call analysis for any listed company, fully deterministic (no AI tokens per run).
 
     run("SAP.DE", n=12) -> Result     # fetch the latest n earnings calls and analyse them
 
-Pieces (all rule-based, documented in METHOD.md "Mirada style"):
+Pieces (all rule-based, documented in METHOD.md "Any-company engine"):
   tone        PART A context-aware Loughran-McDonald sentiment (rules 3a-3i), per call and per CEO/CFO x prepared/Q&A
-  topics      keyword-dictionary topics (lexicon/mirada_topics.yaml) for management and for analyst questions
+  topics      keyword-dictionary topics (lexicon/topics_any_company.yaml) for management and for analyst questions
   themes      NMF themes fitted on this company's own management paragraphs (what the dictionary may miss)
   phrases     most-asked analyst phrases (2-3 word n-grams across calls)
-  ai_wording  LLM-style marker words per 1,000 words (excess-vocabulary method), prepared vs Q&A
   exec        CEO/CFO changes between calls and a before/after permutation test of their tone
   market      call-day reaction vs the local index (yfinance)
 """
@@ -24,13 +23,12 @@ import numpy as np
 import pandas as pd
 import yaml
 
-from earnings.ai_text_markers import CHATGPT, MRX, WRX
-from earnings.mirada import fetch, roles
+from earnings.engine import fetch, roles
 from earnings.rule_sentiment import lexicon, score_sentence, sentences
 
-VERSION = "mirada-1.0"
+VERSION = "engine-1.1"
 PROJECT = pathlib.Path(__file__).resolve().parents[2]
-TOPICS = yaml.safe_load(open(PROJECT / "lexicon" / "mirada_topics.yaml"))["topics"]
+TOPICS = yaml.safe_load(open(PROJECT / "lexicon" / "topics_any_company.yaml"))["topics"]
 TOPIC_RX = [(t["id"], t["name"], re.compile("|".join(t["rx"]))) for t in TOPICS]
 TOPIC_NAME = {i: n for i, n, _ in TOPIC_RX} | {"G00": "Other / procedural"}
 MGMT = ("CEO", "CFO", "ir_host", "other_mgmt")
@@ -51,14 +49,12 @@ class Result:
     themes: pd.DataFrame         # quarter x theme -> share %
     theme_words: pd.DataFrame    # theme -> top words
     phrases: pd.DataFrame        # analyst phrase -> calls, mentions, per-call counts
-    ai_wording: pd.DataFrame     # quarter x section -> markers per 1k, paragraph share, excess share
-    ai_words: pd.DataFrame       # marker word -> early vs late rate
     exec_changes: pd.DataFrame   # detected changes + before/after tests
     market: pd.DataFrame         # quarter -> stock, index, abnormal reaction, 20-day drift
     examples: pd.DataFrame       # most positive / negative management sentences
     rows: pd.DataFrame | None = None   # every scored word (kept out of snapshots: full transcript text)
 
-    TABLES = ("calls", "speakers", "topics", "themes", "theme_words", "phrases", "ai_wording", "ai_words",
+    TABLES = ("calls", "speakers", "topics", "themes", "theme_words", "phrases",
               "exec_changes", "market", "examples")
 
     def to_json(self) -> str:
@@ -116,7 +112,9 @@ def collect(ticker: str, n: int = 12, progress=lambda m: None, cache=fetch.CACHE
             progress(f"Skipped {c['label']}: press/media call (no sell-side analyst Q&A)")
             continue
         out.append(dict(c, title=title, date=date, turns=turns, qa_start=qa, company=company))
-    return sorted(out, key=lambda c: c["date"])
+    out = sorted(out, key=lambda c: c["date"])
+    roles.unify_names(out)
+    return out
 
 
 # ------------------------------------------------------------------ scoring
@@ -277,52 +275,6 @@ def phrase_table(calls: list[dict], top: int = 25) -> pd.DataFrame:
     return out[["phrase", "calls", "mentions"] + [c["quarter"] for c in calls]]
 
 
-# ------------------------------------------------------------------ AI-style wording
-def ai_tables(calls: list[dict]):
-    rows = []
-    for c in calls:
-        for i, t in enumerate(c["turns"]):
-            if t["role"] not in MGMT:
-                continue
-            for p in t["text"].split("\n"):
-                n = len(WRX.findall(p))
-                if n < 25:
-                    continue
-                hits = [m.group(0).lower() for m in MRX.finditer(p)]
-                rows.append(dict(quarter=c["quarter"], date=pd.Timestamp(c["date"]),
-                                 section="Q&A" if i >= c["qa_start"] else "Prepared remarks", words=n,
-                                 markers=len(hits), has=bool(hits), hits=" ".join(hits)))
-    P = pd.DataFrame(rows)
-    if P.empty:
-        return pd.DataFrame(), pd.DataFrame(), "no paragraphs"
-    g = P.groupby(["quarter", "date", "section"]).agg(words=("words", "sum"), markers=("markers", "sum"),
-                                                      paras=("words", "size"), marker_paras=("has", "sum")).reset_index()
-    g["per_1k"] = 1000 * g.markers / g.words
-    g["para_share"] = g.marker_paras / g.paras
-    pre = g.date < CHATGPT
-    if pre.groupby(g.section).sum().min() >= 3:
-        base_mask, label = pre, "calls before ChatGPT (30 Nov 2022)"
-    else:                                               # short window: the earliest quarter of the sample is the baseline
-        cut = sorted(g.date.unique())[max(2, len(g.date.unique()) // 4) - 1]
-        base_mask, label = g.date <= cut, f"earliest calls (to {pd.Timestamp(cut).date()}); no pre-ChatGPT calls in the sample"
-    base = g[base_mask].groupby("section").apply(lambda h: h.marker_paras.sum() / h.paras.sum(), include_groups=False)
-    g["baseline_share"] = g.section.map(base)
-    g["excess_share"] = 100 * (g.para_share - g.baseline_share) / (1 - g.baseline_share)
-    g["baseline"] = base_mask.values
-    # per-word rates, baseline vs rest (prepared remarks)
-    h = P[P.section == "Prepared remarks"].merge(g[["quarter", "section", "baseline"]], on=["quarter", "section"])
-    words = []
-    for flag, k in ((True, "baseline_per_10k"), (False, "later_per_10k")):
-        part = h[h.baseline == flag]
-        tot = part.words.sum() or 1
-        cnt = part.hits.str.split().explode().dropna().map(lambda x: re.sub(r"[^a-z-]", "", x)).value_counts()
-        words.append((1e4 * cnt / tot).rename(k))
-    wt = pd.concat(words, axis=1).fillna(0.0)
-    wt["change"] = wt.later_per_10k - wt.baseline_per_10k
-    wt = wt.sort_values("change", ascending=False).head(12).rename_axis("word").reset_index()
-    return g.drop(columns=["date"]), wt, label
-
-
 # ------------------------------------------------------------------ executive changes
 def _perm_p(a, b, n=4000, seed=0):
     a, b = np.asarray(a, float), np.asarray(b, float)
@@ -335,22 +287,48 @@ def _perm_p(a, b, n=4000, seed=0):
     return (hits + 1) / (n + 1)
 
 
+def _changes(names: list[str], min_stay: int = 2) -> list[int]:
+    """Indices k where a new CEO/CFO takes over and stays: the new set of names shares nobody with the old one, holds
+    for at least `min_stay` calls (or to the end of the sample), and the old person does not come back later.
+    A one-call stand-in (a divisional CFO presenting once) is not a change."""
+    sets = [set(n.split(", ")) if n and n != "-" else set() for n in names]
+    out, cur = [], None
+    for k, s in enumerate(sets):
+        if not s:
+            continue
+        if cur is None:
+            cur = s
+            continue
+        if s & cur:
+            cur = s                                       # same team, possibly smaller (co-CEO -> sole CEO)
+            continue
+        stay = sets[k:k + min_stay]
+        holds = all(x and (x & s) for x in stay) and (len(stay) == min_stay or k + len(stay) == len(sets))
+        back = any(x & cur for x in sets[k:])
+        if holds and not back:
+            out.append(k)
+            cur = s
+    return out
+
+
 def exec_table(per: pd.DataFrame, spk: pd.DataFrame) -> pd.DataFrame:
     out = []
     for role, col in (("CEO", "ceo"), ("CFO", "cfo")):
         names = per[col].tolist()
-        for k in range(1, len(names)):
-            if names[k] != names[k - 1] and "-" not in (names[k], names[k - 1]) and not set(names[k].split(", ")) & set(names[k - 1].split(", ")):
-                before, after = per.quarter[:k].tolist(), per.quarter[k:].tolist()
-                for who in ("CEO", "CFO"):
-                    for sec in ("Prepared remarks", "Q&A"):
-                        s = spk[(spk.role == who) & (spk.section == sec)].set_index("quarter").net
-                        a, b = s.reindex(before), s.reindex(after)
-                        out.append(dict(change=f"{role}: {names[k - 1]} -> {names[k]}", first_call=per.quarter[k],
-                                        measure=f"{who} tone, {sec}", calls_before=int(a.notna().sum()),
-                                        calls_after=int(b.notna().sum()), before=a.mean(), after=b.mean(),
-                                        diff=b.mean() - a.mean(), p_value=_perm_p(a, b),
-                                        control=who != role))
+        prev_k = 0
+        for k in _changes(names):
+            old_name = next(n for n in reversed(names[prev_k:k]) if n and n != "-")
+            before, after = per.quarter[:k].tolist(), per.quarter[k:].tolist()
+            for who in ("CEO", "CFO"):
+                for sec in ("Prepared remarks", "Q&A"):
+                    s = spk[(spk.role == who) & (spk.section == sec)].set_index("quarter").net
+                    a, b = s.reindex(before), s.reindex(after)
+                    out.append(dict(change=f"{role}: {old_name} -> {names[k]}", first_call=per.quarter[k],
+                                    measure=f"{who} tone, {sec}", calls_before=int(a.notna().sum()),
+                                    calls_after=int(b.notna().sum()), before=a.mean(), after=b.mean(),
+                                    diff=b.mean() - a.mean(), p_value=_perm_p(a, b),
+                                    control=who != role))
+            prev_k = k
     return pd.DataFrame(out)
 
 
@@ -399,18 +377,16 @@ def analyse(ticker: str, calls: list[dict], progress=lambda m: None) -> Result:
     topics = topic_tables(calls)
     themes, theme_words = theme_tables(calls)
     phrases = phrase_table(calls)
-    progress("AI-style wording")
-    ai, ai_words, base_label = ai_tables(calls)
     ex = exec_table(per, spk)
     progress("Market reaction (Yahoo Finance)")
     mk = market_table(ticker, per)
     company = calls[-1]["company"] or ticker
     meta = dict(version=VERSION, source="StockAnalysis.com (transcripts by Quartr)", benchmark=fetch.benchmark(ticker),
                 n_calls=len(calls), first=calls[0]["quarter"], last=calls[-1]["quarter"],
-                built=dt.date.today().isoformat(), ai_baseline=base_label,
+                built=dt.date.today().isoformat(),
                 roles="speakers.yaml roster (hand-checked)" if ticker.upper() in SAP_TICKERS else "generic title rules")
     return Result(ticker=ticker.upper(), company=company, meta=meta, calls=per, speakers=spk, topics=topics,
-                  themes=themes, theme_words=theme_words, phrases=phrases, ai_wording=ai, ai_words=ai_words,
+                  themes=themes, theme_words=theme_words, phrases=phrases,
                   exec_changes=ex, market=mk, examples=example_table(rows), rows=rows)
 
 

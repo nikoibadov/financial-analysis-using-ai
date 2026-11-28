@@ -1,7 +1,7 @@
 const pptxgen = require("./node_modules/pptxgenjs");
 const { applyTheme } = require("/Users/nihadibadov/Library/Application Support/Claude/local-agent-mode-sessions/skills-plugin/81ec1043-8a53-4673-9936-6e075b0aed7e/1a894e09-c05a-4853-864f-b17f551a0a3e/skills/pptx/scripts/apply_theme.js");
 
-const ROOT = "/Users/nihadibadov/Downloads/SAP_EarningsCalls/output/";
+const ROOT = (process.env.DECK_OUT || require("path").resolve(__dirname, "../output")) + "/";
 const OUT = ROOT + "SAP_EarningsCalls_RuleBased_Deck.pptx";
 const THEME = {
   name: "SAP Calls Ink", headFontFace: "Arial", bodyFontFace: "Arial",
@@ -47,7 +47,7 @@ const IMG = {
   r1: ["figures_rules/r1_rule_vs_ai.png", 1820, 672], r2: ["figures_rules/r2_agreement_bars.png", 1190, 588],
   r4: ["figures_rules/r4_cfo_switch.png", 1540, 644], r5: ["figures_rules/r5_monitor.png", 1515, 1109],
   r6: ["figures_rules/r6_market.png", 1680, 616], r7: ["figures_rules/r7_narrative.png", 1820, 588],
-  r8: ["figures_rules/r8_context_rules.png", 1820, 616], f7: ["figures/fig7_topic_heatmap.png", 1820, 868], r9: ["figures_rules/r9_ai_markers.png", 1651, 1132],
+  r8: ["figures_rules/r8_context_rules.png", 1820, 616], f7: ["figures/fig7_topic_heatmap.png", 1820, 868],
   f8: ["figures/fig8_talk_vs_ask.png", 1400, 910], f9: ["figures/fig9_question_answer_alignment.png", 1470, 1120],
 };
 function fig(slide, key, x, y, w, h, alt) {          // fit inside the box, keep aspect, centre
@@ -198,20 +198,6 @@ cards(s, [["834", "change-word re-scores ('costs down')"], ["211", "negations: '
           ["0.78", "rule-based vs the plain LM tone we used as a check before"], ["Zero", "look-ahead risk: a dictionary cannot know outcomes", true]], M, 1.8, W - 2 * M, 1.15);
 fig(s, "r8", M, 3.1, W - 2 * M, 3.7, "Bar chart of rule changes and line chart of dictionary-only vs final tone");
 s.addNotes("The context rules lift the score most in calls full of reassurance and falling-cost language (Q2 2022, Q1 2025, Q4 2025). The first approach could date 62% of blind passages, a look-ahead risk; a fixed dictionary has none, which is the main advantage of PART A.");
-
-s = pres.addSlide({ masterName: "Content", sectionTitle: "Robustness, the storyline and the limits" });
-head(s, "Did the speeches become more AI-written?", "Scripted remarks drifted toward ChatGPT-style wording; live answers didn’t",
-  "Figure: figures_rules/r9_ai_markers.png · excess-vocabulary method (Kobak et al. 2024; Liang et al. 2024) · ~50 marker words · baseline = calls before 30 Nov 2022");
-fig(s, "r9", M, 1.8, 7.4, 4.95, "Line charts of LLM-style marker words per 1,000 words in prepared remarks and Q&A, and the biggest rising words");
-cards(s, [["2.5 → 3.2", "marker words per 1,000, prepared remarks (p 0.09)", true]], M + 7.7, 1.8, W - 2 * M - 7.7, 1.05);
-cards(s, [["1.4 → 1.5", "live Q&A answers, the control: flat"]], M + 7.7, 3.0, W - 2 * M - 7.7, 1.05);
-points(s, [
-  [{ text: "≈10% ", b: true }, { text: "of prepared-remark paragraphs above the pre-ChatGPT baseline; ≈1% in Q&A." }],
-  [{ text: "Peak in 2024 ", b: true }, { text: "(3.8 per 1,000), not a steady rise; Q2–Q3 2026 high again." }],
-  [{ text: "Risers: ", b: true }, { text: "leverage, embark, game-changing, pivotal, unlock, harness, empower." }],
-  [{ text: "Indicator, not proof: ", b: true }, { text: "weak evidence, and some words are also SAP’s own AI-marketing language." }],
-], M + 7.7, 4.3, W - 2 * M - 7.7, 2.5, 12);
-s.addNotes("No detector can give a reliable 'percent AI-written' for transcribed speech. We count words that LLM-assisted text over-uses and compare scripted remarks with live Q&A answers: if transcription or SAP's general style had changed, both would move. Only the scripted part moved, which fits AI-assisted drafting but cannot prove it. 'Tapestry' was dropped from the list because Tapestry Inc. is a customer.");
 
 s = pres.addSlide({ masterName: "Dark", sectionTitle: "Robustness, the storyline and the limits" });
 head(s, "The storyline", "Topics, tone and the stock in three acts", "Rule-based net ratios: management = CEO, CFO and IR; built from figures r3, r5 and fig7");

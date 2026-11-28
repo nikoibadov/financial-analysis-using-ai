@@ -24,7 +24,7 @@ EXCH = {"DE": "etr", "F": "fra", "PA": "epa", "AS": "ams", "L": "lon", "MI": "bi
 INDEX = {"DE": "^GDAXI", "F": "^GDAXI", "PA": "^FCHI", "AS": "^AEX", "L": "^FTSE", "MI": "FTSEMIB.MI", "MC": "^IBEX",
          "SW": "^SSMI", "ST": "^OMX", "T": "^N225", "HK": "^HSI", "AX": "^AXJO", "TO": "^GSPTSE", "KS": "^KS11"}
 SKIP = re.compile(r"media|press|preliminary|pre-close|dept", re.I)
-CACHE = pathlib.Path(__file__).resolve().parents[2] / "data" / "mirada_cache"
+CACHE = pathlib.Path(__file__).resolve().parents[2] / "data" / "calls_cache"
 
 
 def split(ticker: str) -> tuple[str, str]:

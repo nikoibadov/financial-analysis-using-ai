@@ -1,4 +1,4 @@
-# "Mirada style" topic dictionary: company-agnostic earnings-call topics, each a list of regex stems (lower-case text).
+# Any-company topic dictionary: company-agnostic earnings-call topics, each a list of regex stems (lower-case text).
 # A sentence goes to the topic with the most matches (ties: the first topic listed); no match -> T00 Other / procedural.
 # Built from the frozen SAP taxonomy (topic_taxonomy.yaml) and its glossary (glossary_rules.yaml), generalised so that
 # it works for any company. Topic shares per call are word-weighted and sum to 100%.

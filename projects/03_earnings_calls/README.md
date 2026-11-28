@@ -2,24 +2,23 @@
 
 Analysis package + glossary. Method and findings: `METHOD.md`. Gaps: `output/gaps_log.md`. AI usage and issues: `AI_USAGE_LOG.md`.
 
-## Mirada style (latest version, any company, no AI tokens)
+## Any-company engine (latest version, no AI tokens)
 The newest version of the analysis is fully rule-based, so it runs for any listed company in seconds and costs nothing
 per run. It is the **Earnings Calls** mode of the website (`app/views/earnings_calls.py`).
 
 ```bash
-cd ../.. && PYTHONPATH=common:projects/03_earnings_calls .venv/bin/python -m earnings.mirada SAP.DE --n 12   # or MSFT, ORCL, DSY.PA ...
+cd ../.. && PYTHONPATH=common:projects/03_earnings_calls .venv/bin/python -m earnings.engine SAP.DE --n 12   # or MSFT, ORCL, DSY.PA ...
 ```
-- **Pulls** the latest *n* earnings calls (12 / 16 / 24) from StockAnalysis (Quartr transcripts): `earnings/mirada/fetch.py`.
+- **Pulls** the latest *n* earnings calls (12 / 16 / 24) from StockAnalysis (Quartr transcripts): `earnings/engine/fetch.py`.
 - **Tone:** PART A rule-based sentiment (rules 3a–3i) per CEO / CFO × prepared remarks / Q&A. For SAP it reproduces
   `output/rule_sentiment_summary.csv` exactly.
-- **Topics:** keyword dictionary `lexicon/mirada_topics.yaml` (shares sum to 100%), for management and analysts, plus an
+- **Topics:** keyword dictionary `lexicon/topics_any_company.yaml` (shares sum to 100%), for management and analysts, plus an
   attention gap. **Themes:** NMF on the company's own words. **Analyst phrases:** most-asked 2–3 word phrases.
-- **AI-style wording** (excess-vocabulary method), **executive changes** with before/after tests, **market reaction** vs
-  the local index (yfinance).
-- **Output:** `output/mirada/<TICKER>_mirada.xlsx` + CSV zip; `--snapshot` saves `data/earnings_cache/<TICKER>_<n>.json`
+- **Executive changes** with before/after tests, **market reaction** vs the local index (yfinance).
+- **Output:** `output/by_ticker/<TICKER>_earnings_calls.xlsx` + CSV zip; `--snapshot` saves `data/earnings_cache/<TICKER>_<n>.json`
   (aggregates only, no transcript text) for the website.
 
-What Mirada replaces from the original AI pipeline: AI tone rubric → PART A dictionary rules; AI topic classification
+What the engine replaces from the original AI pipeline: AI tone rubric → PART A dictionary rules; AI topic classification
 → keyword dictionary + NMF themes; AI glossary curation → n-gram phrases; AI KPI extraction → dropped.
 
 ## Original pipeline (Assignment 3 submission)

@@ -50,7 +50,53 @@ def tag(turns: list[dict]) -> tuple[list[dict], str]:
             t["firm"] = firm or "Company"
         else:
             t["role"], t["firm"] = "analyst", firm
+    _one_per_call(turns, "CFO")
     return turns, company_firm(turns)
+
+
+def _one_per_call(turns: list[dict], role: str, keep_all: re.Pattern | None = None) -> None:
+    """Several speakers titled CFO (a divisional 'DX CFO' next to the group CFO): the one who speaks most is the
+    company's CFO, the others become other management. Co-CEOs are both kept."""
+    words = collections.Counter()
+    for t in turns:
+        if t["role"] == role:
+            words[t["speaker"]] += len(t.get("text", "").split())
+    if len(words) < 2:
+        return
+    main = words.most_common(1)[0][0]
+    for t in turns:
+        if t["role"] == role and t["speaker"] != main and not (keep_all and keep_all.search(t["title_raw"])):
+            t["role"] = "other_mgmt"
+
+
+NICK = {"steve": "steven", "stephen": "steven", "dan": "daniel", "mike": "michael", "bob": "robert", "rob": "robert",
+        "bill": "william", "will": "william", "jim": "james", "jamie": "james", "tom": "thomas", "chris": "christopher",
+        "matt": "matthew", "andy": "andrew", "drew": "andrew", "alex": "alexander", "joe": "joseph", "dave": "david",
+        "rick": "richard", "rich": "richard", "dick": "richard", "tony": "anthony", "ben": "benjamin", "sam": "samuel",
+        "nick": "nicholas", "ed": "edward", "greg": "gregory", "jeff": "jeffrey", "ken": "kenneth", "pat": "patrick",
+        "kate": "katherine", "kathy": "katherine", "liz": "elizabeth", "beth": "elizabeth", "jen": "jennifer",
+        "charlie": "charles", "chuck": "charles", "fred": "frederick", "frank": "francis", "larry": "lawrence",
+        "ron": "ronald", "don": "donald", "doug": "douglas", "phil": "philip", "tim": "timothy", "jon": "jonathan"}
+
+
+def person_key(name: str) -> str:
+    """'Steve Day' and 'Steven Day' -> 'steven day' (first-name variants folded, middle initials dropped)."""
+    parts = [p for p in re.findall(r"[a-zà-ÿ'-]+", name.lower()) if len(p) > 1]
+    if len(parts) < 2:
+        return name.lower()
+    return f"{NICK.get(parts[0], parts[0])} {parts[-1]}"
+
+
+def unify_names(calls: list[dict]) -> None:
+    """One spelling per person across all calls (the most frequent one)."""
+    seen = collections.defaultdict(collections.Counter)
+    for c in calls:
+        for t in c["turns"]:
+            seen[person_key(t["speaker"])][t["speaker"]] += 1
+    best = {k: v.most_common(1)[0][0] for k, v in seen.items()}
+    for c in calls:
+        for t in c["turns"]:
+            t["speaker"] = best[person_key(t["speaker"])]
 
 
 def qa_start(turns: list[dict]) -> int:

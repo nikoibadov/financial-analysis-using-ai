@@ -1,6 +1,6 @@
-"""Assignment 3 - Earnings Calls mode: "Mirada style" analysis of the latest earnings calls of any listed company.
+"""Assignment 3 - Earnings Calls mode: analysis of the latest earnings calls of any listed company.
 
-Deterministic (rule-based tone, keyword topics, NMF themes, excess-vocabulary AI check), so a run costs no AI tokens.
+Deterministic (rule-based tone, keyword topics, NMF themes), so a run costs no AI tokens.
 Saved snapshots (aggregates only) load instantly and keep the page working if StockAnalysis blocks the server."""
 from __future__ import annotations
 
@@ -26,13 +26,13 @@ def _snapshots() -> dict[tuple[str, int], str]:
 
 @st.cache_data(show_spinner=False)
 def _load_snapshot(path: str, version: str):
-    from earnings.mirada import Result
+    from earnings.engine import Result
     return Result.from_json(open(path).read())
 
 
 @st.cache_data(show_spinner=False, ttl=24 * 3600, max_entries=12)
 def _live(ticker: str, n: int, version: str):
-    from earnings.mirada import run
+    from earnings.engine import run
     msgs = []
     r = run(ticker, n, progress=msgs.append)
     return r, msgs
@@ -40,7 +40,7 @@ def _live(ticker: str, n: int, version: str):
 
 @st.cache_data(show_spinner=False)
 def _files(_r, key: str):
-    from earnings.mirada import export
+    from earnings.engine import export
     return export.to_excel(_r), export.to_csv_zip(_r)
 
 
@@ -62,9 +62,9 @@ def _fmt_pct(v):
 
 
 def render():
-    from earnings.mirada import VERSION
+    from earnings.engine import VERSION
     st.title("Earnings calls")
-    st.caption("Assignment 3 · what management talks about and how they say it · Mirada style: rule-based, "
+    st.caption("Assignment 3 · what management talks about and how they say it · rule-based, "
                "reproducible, no AI tokens per run · AIFA Group 5 (academic project, not investment advice)")
     snaps = _snapshots()
     with st.sidebar:
@@ -126,8 +126,7 @@ def _page(r):
         st.metric("Live Q&A answers", f"{last.net_qa:.2f}", _fmt_pct(last.net_qa - prev.net_qa.mean()), border=True)
         st.metric("Analyst questions", f"{last.net_analysts:.2f}", _fmt_pct(last.net_analysts - prev.net_analysts.mean()), border=True)
 
-    tabs = st.tabs(["Overview", "Tone: CEO vs CFO", "Topics", "Analyst questions", "Themes", "AI-style wording",
-                    "Market", "Data & downloads"])
+    tabs = st.tabs(["Overview", "Tone: CEO vs CFO", "Topics", "Analyst questions", "Themes", "Market", "Data & downloads"])
     rules = pd.DataFrame([dict(call=e.first_call, label=e.change) for e in
                           r.exec_changes.drop_duplicates("change").itertuples()]) if len(r.exec_changes) else None
 
@@ -190,7 +189,7 @@ def _page(r):
             tooltip=["topic:N", alt.Tooltip("Analysts:Q", format=".1f"), alt.Tooltip("Management:Q", format=".1f"),
                      alt.Tooltip("gap:Q", format="+.1f")]).properties(height=330, title="Attention gap: what analysts ask about more (orange) or less (teal)")
         st.altair_chart(bars, use_container_width=True)
-        st.caption("Each sentence goes to the topic with the most keyword matches (lexicon/mirada_topics.yaml); no match = Other.")
+        st.caption("Each sentence goes to the topic with the most keyword matches (lexicon/topics_any_company.yaml); no match = Other.")
 
     with tabs[3]:
         ph = r.phrases.copy()
@@ -216,27 +215,6 @@ def _page(r):
             st.info("Too little management text for themes.")
 
     with tabs[5]:
-        a = r.ai_wording.copy()
-        if len(a):
-            st.altair_chart(_line(a, "quarter", "per_1k", "section", "LLM-style marker words per 1,000 management words",
-                                  "Markers per 1,000 words"), use_container_width=True)
-            pr = a[a.section == "Prepared remarks"]
-            qa = a[a.section == "Q&A"]
-            later = ~pr.baseline.astype(bool)
-            st.markdown(f"Baseline: **{r.meta.get('ai_baseline')}**. Prepared remarks: "
-                        f"**{pr[~later].per_1k.mean():.2f} → {pr[later].per_1k.mean():.2f}** per 1,000 words; "
-                        f"live Q&A: **{qa[qa.baseline.astype(bool)].per_1k.mean():.2f} → {qa[~qa.baseline.astype(bool)].per_1k.mean():.2f}**. "
-                        "If only the scripted part rises, that fits AI-assisted drafting; if both rise, it is more likely "
-                        "a change of topic or transcription.")
-            st.dataframe(r.ai_words, hide_index=True, column_config={
-                "baseline_per_10k": st.column_config.NumberColumn("Baseline, per 10k words", format="%.2f"),
-                "later_per_10k": st.column_config.NumberColumn("Later calls, per 10k", format="%.2f"),
-                "change": st.column_config.NumberColumn("Change", format="%+.2f")})
-            st.warning("An indicator, not a detector: no tool can prove a text was AI-written, these are transcribed "
-                       "speeches, and some marker words (leverage, unlock) are also ordinary marketing language.",
-                       icon=":material/info:")
-
-    with tabs[6]:
         m = r.market.copy()
         if len(m):
             m = m.merge(c[["quarter", "net_mgmt", "net_cfo"]], on="quarter")
@@ -255,12 +233,12 @@ def _page(r):
         else:
             st.info("Prices could not be downloaded from Yahoo Finance just now.")
 
-    with tabs[7]:
+    with tabs[6]:
         xlsx, zp = _files(r, f"{r.ticker}_{len(c)}_{r.meta.get('built')}_{r.rows is not None}")
         with st.container(horizontal=True):
-            st.download_button("Excel workbook", xlsx, file_name=f"{r.ticker}_earnings_calls_mirada.xlsx",
+            st.download_button("Excel workbook", xlsx, file_name=f"{r.ticker}_earnings_calls.xlsx",
                                mime="application/vnd.openxmlformats-officedocument.spreadsheetml.sheet", icon=":material/table:")
-            st.download_button("All tables (CSV zip)", zp, file_name=f"{r.ticker}_earnings_calls_mirada.zip",
+            st.download_button("All tables (CSV zip)", zp, file_name=f"{r.ticker}_earnings_calls.zip",
                                mime="application/zip", icon=":material/folder_zip:")
         if r.rows is None:
             st.caption("Snapshots carry no transcript text, so the workbook has no sentence-level sheet: "
@@ -274,5 +252,5 @@ def _page(r):
         st.markdown("**Most positive and most negative management sentences**")
         st.dataframe(r.examples[["kind", "quarter", "Speaker", "Sentence", "score"]], hide_index=True)
         with st.expander("Method", icon=":material/menu_book:"):
-            from earnings.mirada.export import METHOD
+            from earnings.engine.export import METHOD
             st.markdown("\n".join(f"- **{k}:** {v}" for k, v in METHOD))

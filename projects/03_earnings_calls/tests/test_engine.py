@@ -1,12 +1,12 @@
-"""Mirada style engine: offline checks (no network)."""
+"""Any-company earnings-call engine: offline checks (no network)."""
 import json
 import pathlib
 
 import pandas as pd
 import pytest
 
-from earnings.mirada import analyse as A
-from earnings.mirada import fetch, roles
+from earnings.engine import analyse as A
+from earnings.engine import fetch, roles
 
 FIX = pathlib.Path(__file__).parent / "fixtures"
 
@@ -80,3 +80,27 @@ def test_snapshots_load_and_match_part_a(n):
     assert len(c) >= min(n, 12)
     for a, b in (("mgmt", "net_mgmt"), ("cfo", "net_cfo"), ("qa", "net_qa")):
         assert (s.loc[c.index, a] - c[b]).abs().max() < 1e-3      # same as the PART A workbook
+
+
+def test_name_variants_and_stable_changes():
+    assert roles.person_key("Steve Day") == roles.person_key("Steven Day") == "steven day"
+    calls = [dict(turns=[dict(speaker="Steve Day")]), dict(turns=[dict(speaker="Steven Day")]), dict(turns=[dict(speaker="Steven Day")])]
+    roles.unify_names(calls)
+    assert {t["speaker"] for c in calls for t in c["turns"]} == {"Steven Day"}
+    # Adobe-like: a divisional CFO stands in once (index 5), the group CFO returns, then a real handover at index 9
+    names = ["Dan Durn"] * 5 + ["Steve Day"] + ["Dan Durn"] * 3 + ["Steve Day"] * 3
+    assert A._changes(names) == [9]
+    assert A._changes(["Luka Mucic"] * 8 + ["Dominik Asam"] * 15) == [8]
+    assert A._changes(["A, B", "B, A", "A, B"]) == []                  # co-CEOs listed in a different order
+    assert A._changes(["B, E", "E", "E", "E", "B", "B"]) == [4]         # co-CEOs -> sole CEO -> new sole CEO (Workday)
+
+
+def test_one_cfo_per_call():
+    turns = [dict(speaker_raw="Operator", title_raw="Operator", text="Welcome."),
+             dict(speaker_raw="Pat Lee", title_raw="Chair and CEO, Acme", text="word " * 300),
+             dict(speaker_raw="Dan Durn", title_raw="EVP and CFO, Acme", text="word " * 400),
+             dict(speaker_raw="Steve Day", title_raw="SVP, DX CFO, Acme", text="word " * 50),
+             dict(speaker_raw="Kim Ray", title_raw="Analyst, UBS", text="Question?")]
+    turns, _ = roles.tag(turns)
+    role = {t["speaker"]: t["role"] for t in turns}
+    assert role["Dan Durn"] == "CFO" and role["Steve Day"] == "other_mgmt" and role["Pat Lee"] == "CEO"
