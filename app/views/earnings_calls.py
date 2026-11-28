@@ -4,6 +4,8 @@ Deterministic (rule-based tone, keyword topics, NMF themes), so a run costs no A
 Saved snapshots (aggregates only) load instantly and keep the page working if StockAnalysis blocks the server."""
 from __future__ import annotations
 
+import pathlib
+
 import altair as alt
 import numpy as np
 import pandas as pd
@@ -25,7 +27,7 @@ def _snapshots() -> dict[tuple[str, int], str]:
 
 
 @st.cache_data(show_spinner=False)
-def _load_snapshot(path: str, version: str):
+def _load_snapshot(path: str, version: str, mtime: float = 0.0):   # mtime in the key: a new snapshot is never served stale
     from earnings.engine import Result
     return Result.from_json(open(path).read())
 
@@ -88,7 +90,7 @@ def render():
 
     r, note = None, None
     if source == "Saved snapshot" and has_snap:
-        r = _load_snapshot(snaps[(ticker, n)], VERSION)
+        r = _load_snapshot(snaps[(ticker, n)], VERSION, pathlib.Path(snaps[(ticker, n)]).stat().st_mtime)
         note = f"Saved snapshot built {r.meta.get('built')} (aggregates only; fetch the latest calls for sentence-level data)."
     else:
         try:
@@ -102,7 +104,7 @@ def render():
             st.error(f"{type(e).__name__}: {e}", title=f"Could not fetch calls for {ticker}")
             if not fallback:
                 return
-            r = _load_snapshot(snaps[max(fallback, key=lambda k: k[1])], VERSION)
+            r = _load_snapshot(snaps[max(fallback, key=lambda k: k[1])], VERSION, pathlib.Path(snaps[max(fallback, key=lambda k: k[1])]).stat().st_mtime)
             note = "Showing the saved snapshot instead."
     if note:
         st.caption(note)
