@@ -1,7 +1,7 @@
 # Financial Analysis using AI
 
 AIFA Group 5 · Goethe University Frankfurt · academic project, not investment advice.
-Three assignments, one Streamlit app: **https://equity-report-niko.streamlit.app**
+Three assignments, one Streamlit app: **https://financial-analysis-using-ai.streamlit.app**
 
 | Mode in the app | Assignment | What it does | Project folder |
 |---|---|---|---|
