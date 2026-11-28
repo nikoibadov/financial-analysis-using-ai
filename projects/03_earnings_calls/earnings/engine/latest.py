@@ -194,7 +194,8 @@ def qa_scorecard(call) -> dict:
             i += 1
             continue
         j, ans = i + 1, []
-        while j < len(turns) and turns[j]["role"] == "operator" and len(turns[j]["text"].split()) < 15:
+        while j < len(turns) and turns[j]["role"] == "operator" and \
+                not re.search(r"\b(question|line|next)\b", turns[j]["text"], re.I):   # an interruption, not the next question
             j += 1
         while j < len(turns) and turns[j]["role"] in MGMT:
             ans.append(turns[j])
