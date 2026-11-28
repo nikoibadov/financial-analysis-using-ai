@@ -1,0 +1,4 @@
+-r requirements.txt
+pytest
+formulas==1.3.4      # Assignment 2: recomputes the Excel formulas in tests
+pdfplumber           # Assignment 1: PDF benchmark checks

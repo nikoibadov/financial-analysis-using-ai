@@ -1,0 +1,13 @@
+{
+ "ticker": "TGT",
+ "name": "Target Corporation",
+ "country": "United States",
+ "industry": "Discount Stores",
+ "mcap_eur": 65792656386.41729,
+ "ev_sales_ntm": 0.7649738851231077,
+ "ev_ebit_ntm": 15.20218372661184,
+ "pe_ntm": 16.268405278319822,
+ "g_ntm": 5.101627079807014,
+ "ebit_margin": 5.032,
+ "rule40": 10.133627079807013
+}

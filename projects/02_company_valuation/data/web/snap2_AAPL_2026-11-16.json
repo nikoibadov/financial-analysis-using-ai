@@ -1,0 +1,117 @@
+{
+ "ticker": "AAPL",
+ "info": {
+  "longName": "Apple Inc.",
+  "shortName": "Apple Inc.",
+  "currency": "USD",
+  "financialCurrency": "USD",
+  "sector": "Technology",
+  "industry": "Consumer Electronics",
+  "country": "United States",
+  "longBusinessSummary": "Apple Inc. designs, manufactures, and markets smartphones, personal computers, tablets, wearables, and accessories. The company offers iPhone, a line of smartphones; Mac, a line of personal computers; iPad, a line of multi-purpose tablets; and wearables, home, and accessories, including Apple Watch, AirPods, Beats products, Apple Vision Pro, Apple TV 4K, HomePod, and Apple HomeView, as well as Apple branded and third-party accessories. It also provides advertising services comprising third-party licensing arrangements and own advertising platforms; AppleCare and cloud services; and payment services, including Apple Card and Apple Pay. In addition, the company operates App Store that allow customers to discover and download applications and digital content, such as books, music, video, games, and podcasts. Further, it provides digital content through subscription-based services, including Apple Arcade, a game service; Apple Fitness+, a personalized fitness service; Apple Music, which offers users a curated listening experience; Apple News+, a news and magazine service; and Apple TV, which offers original content and live sports. The company sells its products and resells third-party products through its retail and online stores, and direct sales force; its services through its various service platforms; and third-party cellular network carriers and other resellers. It serves consumer, small and mid-sized business, education, enterprise, and government markets. The company operates in North and South America, European countries, India, the Middle East, Africa, China mainland, Hong Kong, Taiwan, Japan, Australia, New Zealand, and rest of Asia. The company was formerly known as Apple Computer, Inc. and changed its name to Apple Inc. in January 2007. Apple Inc. was founded in 1976 and is headquartered in Cupertino, California.",
+  "currentPrice": 353.615,
+  "regularMarketPrice": 353.62,
+  "sharesOutstanding": 14532182000,
+  "marketCap": 5138870173696,
+  "enterpriseValue": 5215137300480,
+  "totalRevenue": 478833999872,
+  "ebitda": 171486003200,
+  "operatingMargins": 0.33009997,
+  "grossMargins": 0.48786,
+  "revenueGrowth": 0.117,
+  "totalCash": 56722001920,
+  "totalDebt": 94478999552,
+  "trailingPE": 39.37862,
+  "forwardPE": 33.450253,
+  "enterpriseToRevenue": 10.891,
+  "enterpriseToEbitda": 30.411,
+  "fiftyTwoWeekHigh": 360.83,
+  "fiftyTwoWeekLow": 243.42,
+  "targetMeanPrice": 345.6313,
+  "targetMedianPrice": 355.0,
+  "targetHighPrice": 425.0,
+  "targetLowPrice": 250.0,
+  "numberOfAnalystOpinions": 39,
+  "recommendationMean": 2.17778,
+  "lastFiscalYearEnd": 1790380800,
+  "nextFiscalYearEnd": 1821916800
+ },
+ "revenue": {
+  "2026-09-30": 478834000000.0,
+  "2025-09-30": 416161000000.0,
+  "2024-09-30": 391035000000.0,
+  "2023-09-30": 383285000000.0,
+  "2022-09-30": null
+ },
+ "ebit": {
+  "2026-09-30": 158063000000.0,
+  "2025-09-30": 133050000000.0,
+  "2024-09-30": 123216000000.0,
+  "2023-09-30": 114301000000.0,
+  "2022-09-30": null
+ },
+ "tax_rate": {
+  "2026-09-30": 0.17,
+  "2025-09-30": 0.156,
+  "2024-09-30": 0.241,
+  "2023-09-30": 0.147,
+  "2022-09-30": null
+ },
+ "interest": {
+  "2026-09-30": null,
+  "2025-09-30": null,
+  "2024-09-30": null,
+  "2023-09-30": 3933000000.0,
+  "2022-09-30": 2931000000.0
+ },
+ "da": {
+  "2026-09-30": 13423000000.0,
+  "2025-09-30": 11698000000.0,
+  "2024-09-30": 11445000000.0,
+  "2023-09-30": 11519000000.0,
+  "2022-09-30": null
+ },
+ "capex": {
+  "2026-09-30": -9041000000.0,
+  "2025-09-30": -12715000000.0,
+  "2024-09-30": -9447000000.0,
+  "2023-09-30": -10959000000.0,
+  "2022-09-30": null
+ },
+ "dwc": {
+  "2026-09-30": -14858000000.0,
+  "2025-09-30": -25000000000.0,
+  "2024-09-30": 3651000000.0,
+  "2023-09-30": -6577000000.0,
+  "2022-09-30": null
+ },
+ "sbc": {
+  "2026-09-30": 13789000000.0,
+  "2025-09-30": 12863000000.0,
+  "2024-09-30": 11688000000.0,
+  "2023-09-30": 10833000000.0,
+  "2022-09-30": null
+ },
+ "nci": {},
+ "rev_est": {
+  "0q": 156429989490.0,
+  "+1q": 124000418700.0,
+  "0y": 528252559340.0,
+  "+1y": 571042817750.0
+ },
+ "eps_est": {
+  "0q": 2.91173,
+  "+1q": 2.15037,
+  "0y": 9.42944,
+  "+1y": 10.59799
+ },
+ "beta_raw": 1.1374113453403243,
+ "beta_index": "^GSPC",
+ "beta_n": 262,
+ "price_date": "2026-11-16",
+ "vdate": "2026-11-16",
+ "price_v": null,
+ "hi_v": null,
+ "lo_v": null,
+ "fetched": "2026-11-16"
+}

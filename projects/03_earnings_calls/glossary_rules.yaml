@@ -1,0 +1,39 @@
+# Glossary normalisation rules. Mentions are counted in ANALYST questions only (Q&A, turns >= 25 words), case-insensitive regex on the lower-cased text.
+# canonical term -> {topic, regex}. Variants/acronyms are folded into the canonical term (e.g. CCB -> current cloud backlog). Counts are per 1,000 analyst words per call.
+# Candidate selection: (1) deterministic n-gram frequency over analyst questions (earnings/glossary.py: candidates), (2) AI curation of terms that help anticipate questions, (3) regex fixed here.
+terms:
+  - {term: current cloud backlog (CCB), topic: T01, rx: "current cloud backlog|\\bccb\\b"}
+  - {term: total cloud backlog, topic: T01, rx: "total cloud backlog|cloud order entry|order entry"}
+  - {term: cloud revenue growth / acceleration, topic: T01, rx: "cloud revenue|cloud growth|cloud acceleration"}
+  - {term: RISE / GROW with SAP, topic: T02, rx: "\\brise\\b|grow with sap"}
+  - {term: S/4HANA, topic: T02, rx: "s/?4 ?hana|s4"}
+  - {term: migration / conversion of installed base, topic: T02, rx: "migrat|conversion|installed base|clean core|ecc"}
+  - {term: AI (generative / Business AI), topic: T03, rx: "\\bai\\b|generative|gen ?ai|\\bllm"}
+  - {term: Joule / agents, topic: T03, rx: "joule|\\bagent"}
+  - {term: Business Data Cloud / data platform, topic: T04, rx: "business data cloud|\\bbdc\\b|datasphere|data fabric|semantic|ontology|knowledge graph"}
+  - {term: BTP, topic: T04, rx: "\\bbtp\\b|business technology platform"}
+  - {term: cloud gross margin, topic: T05, rx: "gross margin|cloud margin"}
+  - {term: operating profit / margin, topic: T05, rx: "operating profit|operating margin|\\bebit\\b|operating leverage|margin"}
+  - {term: restructuring / transformation programme, topic: T06, rx: "restructur|transformation program|voluntary"}
+  - {term: headcount / hiring, topic: T06, rx: "headcount|hiring|employees|workforce"}
+  - {term: free cash flow, topic: T07, rx: "free cash flow|\\bfcf\\b|cash flow"}
+  - {term: share-based compensation, topic: T07, rx: "share-based|stock-based|\\bsbc\\b"}
+  - {term: buyback / capital return, topic: T07, rx: "buy ?back|repurchase|dividend"}
+  - {term: guidance / outlook, topic: T08, rx: "guidance|outlook|guide\\b"}
+  - {term: mid-term ambition (2025 / 2027), topic: T08, rx: "mid-?term|2025 ambition|2027|ambition"}
+  - {term: visibility / confidence / conservatism, topic: T08, rx: "visibility|conservati|confidence|de-?risk|cushion"}
+  - {term: macro / demand environment, topic: T09, rx: "macro|demand environment|uncertaint|recession"}
+  - {term: FX / constant currency, topic: T09, rx: "\\bfx\\b|forex|currenc|dollar|hedg"}
+  - {term: tariffs / trade, topic: T09, rx: "tariff|trade war|trade polic"}
+  - {term: war / geopolitics (Russia, Ukraine, Middle East), topic: T09, rx: "ukraine|russia|war\\b|middle east|geopolit"}
+  - {term: M&A / acquisition, topic: T10, rx: "acquisition|acquire|\\bm&a\\b|divest"}
+  - {term: Qualtrics, topic: T10, rx: "qualtrics"}
+  - {term: Business Network / Ariba / Concur, topic: T11, rx: "business network|ariba|concur|fieldglass|successfactors"}
+  - {term: pricing / ramp / contract terms, topic: T12, rx: "pricing|price increase|\\bramp|tcv|contract (length|duration)"}
+  - {term: large deals / deal cycles / pipeline, topic: T12, rx: "large deal|deal cycle|slippage|pipeline|booking"}
+  - {term: partners / hyperscalers / mid-market, topic: T12, rx: "partner|hyperscaler|mid-?market|channel"}
+  - {term: competition / market share, topic: T12, rx: "competit|market share|oracle|workday|microsoft|salesforce|best-of-breed"}
+  - {term: maintenance / support revenue, topic: T13, rx: "maintenance|support revenue|2027"}
+  - {term: licence / services revenue, topic: T13, rx: "licen[sc]e|services revenue|services"}
+  - {term: sovereign cloud / sovereignty, topic: T14, rx: "sovereign"}
+  - {term: sustainability / regulation, topic: T14, rx: "sustainab|carbon|regulat|doj|compliance"}

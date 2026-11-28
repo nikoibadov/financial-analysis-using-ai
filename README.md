@@ -1,69 +1,44 @@
-# AIFA Group 5 · Equity Scorecard
+# Financial Analysis using AI
 
-Ticker in, 12-page PDF out, page-for-page comparable with the LSEG Stock Reports Plus "Detailed Stock Report".
-Scores re-implement the LSEG methodology on an S&P 500 universe; every block in the PDF names its data source.
+AIFA Group 5 · Goethe University Frankfurt · academic project, not investment advice.
+Three assignments, one Streamlit app: **https://equity-report-niko.streamlit.app**
 
-## Data cut-off
-By default every report is built as of **2026-10-15** (data through the 14 Oct close), matching the LSEG benchmark. Prices, dividends, statements (60-day reporting lag), earnings dates, broker actions and insider trades are truncated; multiples and market cap are re-priced. Yahoo only serves the latest analyst estimates, price targets, recommendation counts and holders, so those are not rewound. Use `EQR_AS_OF=live` (or the checkbox in the app) for current data, or `EQR_AS_OF=YYYY-MM-DD` for another date.
+| Mode in the app | Assignment | What it does | Project folder |
+|---|---|---|---|
+| **Equity Report** | 1 | Ticker in, LSEG-style 12-page PDF scorecard out (scores on an S&P 500 universe, every block cites its source) | [`projects/01_equity_report`](projects/01_equity_report) |
+| **Company Valuation** | 2 | SAP segment model (FCFF DCF + comps + precedents, Web edition) and a generic DCF with a global peer universe for any ticker | [`projects/02_company_valuation`](projects/02_company_valuation) |
+| **Earnings Calls** | 3 | What management talks about and how: tone (CEO/CFO, scripted vs live), topics, analyst questions, AI-style wording, executive changes, market reaction | [`projects/03_earnings_calls`](projects/03_earnings_calls) |
 
-## Data sources
-| Source | What it adds | Setup (put keys in `.env`, never in chat or git) |
-|---|---|---|
-| Yahoo Finance (yfinance) | prices, statements, estimates, broker actions | none (default) |
-| SEC EDGAR | Form 4 insider trades and holdings (incl. indirect), XBRL fundamentals as filed | `SEC_USER_AGENT="Name email"` |
-| Finnhub | monthly recommendation trends (point-in-time), basic financials | free key at finnhub.io → `FINNHUB_API_KEY=` |
-| Financial Modeling Prep | grades consensus, price-target consensus, TTM ratios | free key at financialmodelingprep.com → `FMP_API_KEY=` |
-| LSEG Workspace | point-in-time I/B/E/S consensus, price targets, forward P/E history, TRBC industry | Workspace → App Key Generator → `LSEG_APP_KEY=`; keep Workspace running |
-| WRDS | point-in-time I/B/E/S history (consensus, recommendations), forward P/E history | `WRDS_USERNAME=` then run `python scripts/wrds_login.py` once in Terminal (you type the password there) |
-
-`python start.py` installs `lseg-data` / `wrds` automatically when their key is in `.env`. In the app, pick the analyst
-and insider source in the sidebar; the "Source cross-check" tab and page 12 of the PDF compare the same figures across
-every configured source. On Streamlit Cloud, put the keys in the app's Secrets instead of `.env`.
-
-Market-wide data (rebuild with internet, both resumable): `scripts/build_universe_history.py` (10 years of S&P 500
-prices: 3-year score history, seasonality) and `scripts/build_market_events.py` (EPS surprises, broker actions and
-insider trades for every S&P 500 stock: Earnings / Insider sector and index averages).
-
-Peers: every S&P 500 company is scored on five similarity signals (business description with the most weight, 10-K
-revenue mix from SEC XBRL, financial profile, size, GICS/SIC industry code), blended in `src/eqr/quant/similarity.py`.
-`scripts/build_peer_features.py` refreshes the descriptions and 10-K revenue lines (~25 min, resumable);
-`scripts/evaluate_peers.py` measures overlap with LSEG's published peer lists for HON (2 of 8 reachable, previously 1)
-and AMZN (4 of 5, previously 0).
-
-## Quick start (macOS / Windows / Linux)
+## Layout
 ```
-python start.py
+app/                      Streamlit app: streamlit_app.py (mode switch) + views/ (one page per assignment)
+common/fa_common/         shared code: paths, peer-similarity maths
+common/data/              shared data (S&P 500 constituents)
+projects/01_equity_report/      eqr/ package, scripts/, tests/, data/, output/
+projects/02_company_valuation/  valuation/ package, run_valuation.py, tests/, data/, output/
+projects/03_earnings_calls/     earnings/ package (incl. mirada/), lexicon/, prompts/, ai_io/, run_pipeline.py, tests/, output/
 ```
-(on Windows: `py start.py`, or double-click `start.py`). The first run creates `.venv`, installs the requirements
-and opens the app in the browser; later runs start in seconds. If something is missing (Python 3.11+, the Pango
-library for the PDF engine, internet) the launcher stops and prints exactly what to install.
-Extras: `python start.py --check` verifies the setup only, `python start.py --reinstall` rebuilds `.venv`.
+Each project has its own README, and its own method notes and AI usage log.
 
-## Setup (once, manual)
+## Run it
 ```bash
-python3.12 -m venv .venv && .venv/bin/pip install -e . lxml requests
-.venv/bin/python scripts/build_universe.py   # S&P 500 cohort for decile scores (~20 min, resumable)
+python start.py                 # creates .venv, installs requirements and opens the app (macOS / Windows / Linux)
 ```
-Optional: copy `.env.example` to `.env` and add `ANTHROPIC_API_KEY` for Claude-written highlights (template fallback otherwise).
-
-## Demo
+or by hand:
 ```bash
-.venv/bin/python scripts/prewarm.py HON AAPL MSFT JPM SAP.DE   # with internet: caches data + backup PDFs in output/
-.venv/bin/streamlit run app/streamlit_app.py                    # tick "Offline mode" to use cached data only
+python3.12 -m venv .venv && .venv/bin/pip install -r requirements-dev.txt
+.venv/bin/streamlit run app/streamlit_app.py
+.venv/bin/python -m pytest      # tests of all three projects
 ```
-CLI: `.venv/bin/python -m eqr.pipeline HON` · Tests: `.venv/bin/python -m pytest` · Benchmark check: `scripts/calibrate_hon.py`.
+API keys (optional, see `.env.example`) go in `.env` locally or in the app's Secrets on Streamlit Cloud, never in git.
 
-
-## Company Valuation mode
-
-Use the switch at the top centre of the app to move between **Equity Report** and **Company Valuation**.
-
-- **SAP.DE:** the full segment model from the AIFA Assignment 2 package, in two editions.
-  - *Data*: Capital IQ + Bloomberg. Offered only when the licensed exports are present locally in `Data Assigment 2/`.
-  - *Web*: public sources.
-  - Both support editable assumptions, sensitivities, peers, the intangibles analysis, and the Excel package download.
-- **Any other ticker:** a generic FCFF DCF with the same conventions, plus comps against peers suggested from a **global universe**:
-  - 1,234 companies across the S&P 500, European indices, FTSE 100, TSX 60, ASX 50, Hang Seng, NIFTY 50, and Japan/Korea/Taiwan large caps.
-  - You can add any other Yahoo ticker by typing it.
-- **Engine:** `src/eqr/valuation/` is copied from `../SAP_Valuation/valuation`, which is the single source of truth. To refresh it, run `scripts/sync_valuation_engine.py`.
-- **Global universe:** `data/global_universe.parquet`. To rebuild it, run `scripts/build_global_universe.py`; add `--resume` after rate limits.
+## AI and data
+- AI was used to build and document the code and, in Assignment 3's original pipeline, to label passages in-session.
+  Prompts and batch outputs are logged in each project's `AI_USAGE_LOG.md`.
+- The website does not call an AI model by default:
+  - The Earnings Calls page uses the deterministic **Mirada style** engine.
+  - The equity report writes its highlights from a template unless `ANTHROPIC_API_KEY` is set.
+- Not in this public repository:
+  - licensed Capital IQ / Bloomberg inputs and the Data-edition outputs
+  - raw earnings-call transcripts and full-text tables (Quartr content via StockAnalysis)
+  - The app fetches transcripts live, or uses saved snapshots that hold only aggregates.

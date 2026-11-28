@@ -1,16 +1,45 @@
+# environments / build
 .venv/
 __pycache__/
 *.pyc
 .pytest_cache/
+*.egg-info/
 .DS_Store
 .env
 .streamlit/secrets.toml
-*.egg-info/
-data/stress.log
-data/universe_build.log
-data/market_events_done.txt
-data/cache/*_sec_*.pkl
-data/cache/sec_tickers.pkl
-data/peer_features_build.log
-data/global_universe_build.log
-src/eqr/valuation/loaders/bloomberg.yaml
+
+# Assignment 1 - equity report: logs and per-filer SEC caches
+projects/01_equity_report/data/*.log
+projects/01_equity_report/data/market_events_done.txt
+projects/01_equity_report/data/cache/*_sec_*.pkl
+projects/01_equity_report/data/cache/sec_tickers.pkl
+projects/01_equity_report/data/stress.log
+
+# Assignment 2 - valuation: licensed Capital IQ / Bloomberg material never goes public
+projects/02_company_valuation/valuation/loaders/bloomberg.yaml
+projects/02_company_valuation/output/*_data.*
+projects/02_company_valuation/output/edition_compare.md
+Data Assigment 2/
+*.pptx
+!projects/03_earnings_calls/output/SAP_EarningsCalls_RuleBased_Deck.pptx
+
+# Assignment 3 - earnings calls: full transcript text (Quartr via StockAnalysis) stays local
+projects/03_earnings_calls/data/raw/
+projects/03_earnings_calls/data/transcripts/
+projects/03_earnings_calls/transcripts/
+projects/03_earnings_calls/output/web/
+projects/03_earnings_calls/output/corpus_*.csv
+projects/03_earnings_calls/output/passage_*.csv
+projects/03_earnings_calls/output/question_answer_pairs.csv
+projects/03_earnings_calls/output/rule_sentiment_rows.csv
+projects/03_earnings_calls/output/SAP_RuleBased_Sentiment.xlsx
+projects/03_earnings_calls/output/SAP_EarningsCalls_Analysis.xlsx
+projects/03_earnings_calls/output/hand_label_template.xlsx
+projects/03_earnings_calls/ai_io/**/in_*.jsonl
+projects/03_earnings_calls/ai_io/**/in.jsonl
+projects/03_earnings_calls/ai_io/rejected/
+projects/03_earnings_calls/data/mirada_cache/
+
+# local tooling
+.claude/
+projects/03_earnings_calls/output/mirada/

@@ -1,0 +1,110 @@
+{"id":"a000","topic":"T02","topic2":"T01","scepticism":-1,"pressure_point":"RISE share of backlog, deal fragmentation"}
+{"id":"a002","topic":"T03","topic2":"T05","scepticism":0,"pressure_point":"AI model routing cost savings and margin"}
+{"id":"a004","topic":"T01","topic2":"T08","scepticism":1,"pressure_point":"Backlog acceleration timing versus Q4 comment"}
+{"id":"a006","topic":"T05","topic2":"T07","scepticism":0,"pressure_point":"Flexibility to protect profit and cash flow"}
+{"id":"a008","topic":"T02","topic2":"T13","scepticism":0,"pressure_point":"Structural or volatile S/4 conversion rate"}
+{"id":"a010","topic":"T03","topic2":"T12","scepticism":1,"pressure_point":"GenAI decision delays at peers versus SAP"}
+{"id":"a012","topic":"T03","topic2":"T12","scepticism":2,"pressure_point":"AI copilots table stakes, no value extraction"}
+{"id":"a014","topic":"T14","topic2":"T09","scepticism":0,"pressure_point":"Renewed interest in own infrastructure offering"}
+{"id":"a016","topic":"T01","topic2":"T12","scepticism":0,"pressure_point":"Net new customers in large deals"}
+{"id":"a018","topic":"T03","topic2":"T06","scepticism":1,"pressure_point":"Need for more AI data scientists"}
+{"id":"a020","topic":"T08","topic2":"T05","scepticism":2,"pressure_point":"Mid-term margin dilution from cloud mix"}
+{"id":"a022","topic":"T05","topic2":"T06","scepticism":0,"pressure_point":"Drivers of PaaS and infrastructure margin gains"}
+{"id":"a024","topic":"T05","topic2":"T08","scepticism":2,"pressure_point":"H2 profit slowdown: conservatism or investment"}
+{"id":"a026","topic":"T08","topic2":null,"scepticism":1,"pressure_point":"New CFO guidance caution and review"}
+{"id":"a028","topic":"T13","topic2":"T07","scepticism":1,"pressure_point":"Amortization period change and R/3 support end"}
+{"id":"a030","topic":"T03","topic2":"T10","scepticism":0,"pressure_point":"What AI investments each bring technologically"}
+{"id":"a032","topic":"T08","topic2":"T09","scepticism":1,"pressure_point":"H2 profitability assumptions, licence weakness"}
+{"id":"a034","topic":"T07","topic2":"T05","scepticism":1,"pressure_point":"Is 11% stock comp the new normal"}
+{"id":"a036","topic":"T06","topic2":"T10","scepticism":2,"pressure_point":"Unexpected CFO departure and succession"}
+{"id":"a038","topic":"T12","topic2":"T08","scepticism":2,"pressure_point":"Enterprise architect shortage in channel"}
+{"id":"a040","topic":"T03","topic2":"T05","scepticism":1,"pressure_point":"AI parallels to cloud transition costs"}
+{"id":"a042","topic":"T13","topic2":"T01","scepticism":0,"pressure_point":"Support-to-cloud conversion factor trend"}
+{"id":"a044","topic":"T11","topic2":"T01","scepticism":-1,"pressure_point":"SuccessFactors and Concur growth versus average"}
+{"id":"a046","topic":"T02","topic2":"T07","scepticism":0,"pressure_point":"S/4 cloud customer count and FCF"}
+{"id":"a048","topic":"T02","topic2":"T12","scepticism":0,"pressure_point":"New customer share of S/4 Cloud"}
+{"id":"a050","topic":"T01","topic2":"T12","scepticism":2,"pressure_point":"Cloud incentives inflating CCB, future headwind"}
+{"id":"a052","topic":"T05","topic2":"T08","scepticism":2,"pressure_point":"H2 margin expansion slowing implied"}
+{"id":"a054","topic":"T08","topic2":"T07","scepticism":0,"pressure_point":"Linearity of profit and cash to 2025"}
+{"id":"a056","topic":"T09","topic2":"T01","scepticism":2,"pressure_point":"Cloud growth resilience in a recession"}
+{"id":"a058","topic":"T12","topic2":"T09","scepticism":0,"pressure_point":"Customer spend resilience on transformation projects"}
+{"id":"a060","topic":"T09","topic2":"T08","scepticism":1,"pressure_point":"Customer appetite despite Russia and Europe"}
+{"id":"a062","topic":"T08","topic2":"T01","scepticism":2,"pressure_point":"Confidence in next-year revenue acceleration"}
+{"id":"a064","topic":"T08","topic2":"T05","scepticism":2,"pressure_point":"Weak Q2 and guidance cut, less room"}
+{"id":"a066","topic":"T01","topic2":"T12","scepticism":2,"pressure_point":"Q4 CCB disappointment, late ramps, cancellations"}
+{"id":"a068","topic":"T10","topic2":"T08","scepticism":0,"pressure_point":"Larger M&A and organic constant-currency profit"}
+{"id":"a070","topic":"T06","topic2":"T05","scepticism":1,"pressure_point":"Is the efficiency programme really done"}
+{"id":"a072","topic":"T01","topic2":"T08","scepticism":-1,"pressure_point":"Transactional revenue stabilization continuing into 2027"}
+{"id":"a074","topic":"T09","topic2":"T12","scepticism":1,"pressure_point":"Why no demand slowdown seen at peers"}
+{"id":"a076","topic":"T09","topic2":"T13","scepticism":2,"pressure_point":"Q4 licence closing risk amid macro"}
+{"id":"a078","topic":"T01","topic2":"T09","scepticism":-1,"pressure_point":"Drivers of EMEA rebound, transformation return"}
+{"id":"a080","topic":"T09","topic2":"T08","scepticism":1,"pressure_point":"H2 customer decision pace and macro"}
+{"id":"a082","topic":"T01","topic2":"T08","scepticism":0,"pressure_point":"Cloud ERP acceleration drivers, CCB guide scenarios"}
+{"id":"a084","topic":"T08","topic2":"T02","scepticism":0,"pressure_point":"Timing of 2025 plan revisit, RISE visibility"}
+{"id":"a086","topic":"T06","topic2":"T05","scepticism":0,"pressure_point":"Cost levers and go-to-market beyond 2025"}
+{"id":"a088","topic":"T01","topic2":"T13","scepticism":0,"pressure_point":"Breakdown of cloud revenue growth sources"}
+{"id":"a090","topic":"T14","topic2":"T12","scepticism":0,"pressure_point":"Made for Germany initiative investment"}
+{"id":"a092","topic":"T03","topic2":"T02","scepticism":1,"pressure_point":"GenAI hit to cloud gross margin"}
+{"id":"a094","topic":"T03","topic2":"T12","scepticism":1,"pressure_point":"How far agents are from target quality"}
+{"id":"a096","topic":"T08","topic2":"T01","scepticism":1,"pressure_point":"Q4 and 2026 revenue guide conservatism"}
+{"id":"a098","topic":"T03","topic2":"T02","scepticism":1,"pressure_point":"Is AI actually monetized today"}
+{"id":"a100","topic":"T02","topic2":"T12","scepticism":1,"pressure_point":"Constraints converting backlog, integrator capacity"}
+{"id":"a102","topic":"T05","topic2":"T03","scepticism":0,"pressure_point":"Sustainability of margin gains amid AI investment"}
+{"id":"a104","topic":"T06","topic2":"T03","scepticism":1,"pressure_point":"How AI savings flow, another restructuring"}
+{"id":"a106","topic":"T07","topic2":"T10","scepticism":0,"pressure_point":"Use of Qualtrics proceeds"}
+{"id":"a108","topic":"T09","topic2":"T01","scepticism":-1,"pressure_point":"What changed to sustain CCB versus peers"}
+{"id":"a110","topic":"T11","topic2":"T01","scepticism":2,"pressure_point":"Flat ex-S/4 backlog despite cross-sell claims"}
+{"id":"a112","topic":"T09","topic2":"T02","scepticism":2,"pressure_point":"Customers pausing migrations, Middle East"}
+{"id":"a114","topic":"T13","topic2":"T12","scepticism":2,"pressure_point":"Licence deceleration cause and pricing actions"}
+{"id":"a116","topic":"T06","topic2":"T12","scepticism":2,"pressure_point":"Restructuring disruption to sales motion"}
+{"id":"a118","topic":"T01","topic2":"T02","scepticism":0,"pressure_point":"Cloud extension multiplier, backlog duration"}
+{"id":"a120","topic":"T11","topic2":"T09","scepticism":1,"pressure_point":"Softness in Ariba, Concur, other LoBs"}
+{"id":"a122","topic":"T06","topic2":"T07","scepticism":1,"pressure_point":"Size and timing of internal AI savings"}
+{"id":"a124","topic":"T13","topic2":"T01","scepticism":2,"pressure_point":"On-prem decline versus backlog step-up mismatch"}
+{"id":"a126","topic":"T01","topic2":"T11","scepticism":-1,"pressure_point":"Backlog growth by product versus 2025 plan"}
+{"id":"a128","topic":"T05","topic2":"T02","scepticism":0,"pressure_point":"Convergence costs and cloud margin maturity"}
+{"id":"a130","topic":"T06","topic2":"T05","scepticism":1,"pressure_point":"Where leavers come from, H2 profit"}
+{"id":"a132","topic":"T08","topic2":"T01","scepticism":2,"pressure_point":"Confidence in Q4 EUR 2 billion"}
+{"id":"a134","topic":"T13","topic2":"T02","scepticism":1,"pressure_point":"Extended maintenance scope and licence pricing"}
+{"id":"a136","topic":"T02","topic2":"T09","scepticism":1,"pressure_point":"Is migration pull-forward demand holding up"}
+{"id":"a138","topic":"T06","topic2":"T05","scepticism":1,"pressure_point":"Where AI efficiency flows, margin versus reinvest"}
+{"id":"a140","topic":"T07","topic2":"T08","scepticism":2,"pressure_point":"Logic of high factoring in FCF guide"}
+{"id":"a142","topic":"T03","topic2":"T01","scepticism":1,"pressure_point":"Joule adoption and revenue timing"}
+{"id":"a144","topic":"T11","topic2":"T12","scepticism":0,"pressure_point":"LoB cross-sell runway in installed base"}
+{"id":"a146","topic":"T01","topic2":"T08","scepticism":2,"pressure_point":"Cloud deceleration despite strong backlog signals"}
+{"id":"a148","topic":"T12","topic2":"T09","scepticism":1,"pressure_point":"Sapphire pipeline impact, US public sector elongation"}
+{"id":"a150","topic":"T04","topic2":"T03","scepticism":1,"pressure_point":"Economics of data flowing to Databricks"}
+{"id":"a152","topic":"T09","topic2":"T02","scepticism":2,"pressure_point":"Pipeline slowing in ERP amid macro"}
+{"id":"a154","topic":"T09","topic2":"T01","scepticism":1,"pressure_point":"Tariffs and public sector effect on CCB"}
+{"id":"a156","topic":"T05","topic2":"T08","scepticism":1,"pressure_point":"Why transitory cloud margin costs vanish"}
+{"id":"a158","topic":"T01","topic2":"T03","scepticism":0,"pressure_point":"Americas catching up to EMEA, APAC"}
+{"id":"a160","topic":"T03","topic2":"T12","scepticism":1,"pressure_point":"Is AI mandatory in RISE, pricing uplift"}
+{"id":"a162","topic":"T09","topic2":"T08","scepticism":2,"pressure_point":"Why no macro impact, next-year worry"}
+{"id":"a164","topic":"T01","topic2":"T02","scepticism":0,"pressure_point":"New bookings momentum quantification, RISE split"}
+{"id":"a166","topic":"T07","topic2":"T08","scepticism":1,"pressure_point":"Levers for FCF conversion improvement"}
+{"id":"a168","topic":"T08","topic2":"T13","scepticism":2,"pressure_point":"Conservative implied guide, Q4 maintenance deceleration"}
+{"id":"a170","topic":"T11","topic2":"T12","scepticism":2,"pressure_point":"Concur facing faster-growing T&E competitors"}
+{"id":"a172","topic":"T13","topic2":"T02","scepticism":1,"pressure_point":"Extended maintenance 2033 rationale"}
+{"id":"a174","topic":"T11","topic2":"T01","scepticism":0,"pressure_point":"Remaining cross-sell runway in base"}
+{"id":"a176","topic":"T13","topic2":"T02","scepticism":0,"pressure_point":"On-premise ERP renewal rates"}
+{"id":"a178","topic":"T08","topic2":"T01","scepticism":2,"pressure_point":"Implied H2 cloud revenue deceleration"}
+{"id":"a180","topic":"T02","topic2":"T06","scepticism":1,"pressure_point":"Large-customer traction, new cloud growth board role"}
+{"id":"a182","topic":"T08","topic2":"T01","scepticism":1,"pressure_point":"Implied caution in 8-10% revenue guide"}
+{"id":"a184","topic":"T01","topic2":"T12","scepticism":2,"pressure_point":"Weaker Americas cloud revenue"}
+{"id":"a186","topic":"T01","topic2":"T09","scepticism":2,"pressure_point":"US slowdown, Americas share of backlog"}
+{"id":"a188","topic":"T03","topic2":"T12","scepticism":1,"pressure_point":"Customer feedback on 30% AI pricing uplift"}
+{"id":"a190","topic":"T09","topic2":"T05","scepticism":2,"pressure_point":"Europe weakness, outsized Russia profit impact"}
+{"id":"a192","topic":"T12","topic2":"T09","scepticism":1,"pressure_point":"Large deal mix, Q4 pipeline in volatility"}
+{"id":"a194","topic":"T13","topic2":"T02","scepticism":0,"pressure_point":"2025 support revenue amid migrations"}
+{"id":"a196","topic":"T07","topic2":"T10","scepticism":0,"pressure_point":"Optimal leverage and buyback increase"}
+{"id":"a198","topic":"T01","topic2":"T08","scepticism":2,"pressure_point":"Backlog delays, Q4 cloud step-down"}
+{"id":"a200","topic":"T05","topic2":"T09","scepticism":1,"pressure_point":"Russia profit hit carryover into 2023"}
+{"id":"a202","topic":"T06","topic2":"T05","scepticism":1,"pressure_point":"OpEx intensity and restructuring scope"}
+{"id":"a204","topic":"T13","topic2":"T08","scepticism":1,"pressure_point":"Licence decline path after beat"}
+{"id":"a206","topic":"T14","topic2":"T13","scepticism":1,"pressure_point":"EU maintenance ruling prolonging ECC use"}
+{"id":"a208","topic":"T08","topic2":"T09","scepticism":2,"pressure_point":"Why guide only slight CCP decel"}
+{"id":"a210","topic":"T05","topic2":"T13","scepticism":2,"pressure_point":"Q4 profitability miss despite licence beat"}
+{"id":"a212","topic":"T07","topic2":"T08","scepticism":2,"pressure_point":"Reconciling FCF headwinds with EUR 10bn guide"}
+{"id":"a214","topic":"T08","topic2":"T01","scepticism":1,"pressure_point":"On track for double-digit 2024 revenue"}
+{"id":"a216","topic":"T01","topic2":"T02","scepticism":0,"pressure_point":"Drivers of sequential CCB acceleration"}
+{"id":"a218","topic":"T08","topic2":"T05","scepticism":2,"pressure_point":"H2 EBIT re-acceleration implied by guide"}

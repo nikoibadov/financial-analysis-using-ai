@@ -1,0 +1,13 @@
+{
+ "ticker": "MS",
+ "name": "Morgan Stanley",
+ "country": "United States",
+ "industry": "Capital Markets",
+ "mcap_eur": 262498842869.0757,
+ "ev_sales_ntm": 1.3125995213806503,
+ "ev_ebit_ntm": 3.265497863918426,
+ "pe_ntm": 13.602181800110891,
+ "g_ntm": 7.9537190832994265,
+ "ebit_margin": 40.196,
+ "rule40": 48.14971908329942
+}

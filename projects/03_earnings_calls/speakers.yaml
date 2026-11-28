@@ -1,0 +1,6 @@
+# Name normalisation + executive roster used for role tagging (sources in executives.csv)
+aliases: {}
+executives:
+  - {name: Christian Klein, role: CEO, start: "2020-04-24"}
+  - {name: Luka Mucic, role: CFO, start: "2014-01-01", end: "2023-03-06"}
+  - {name: Dominik Asam, role: CFO, start: "2023-03-07"}

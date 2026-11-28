@@ -1,0 +1,21 @@
+{
+  "v": 5,
+  "createdOnFiles": {"v": 1, "at": "2026-11-26T00:35:00Z"},
+  "lists": "css",
+  "format": {"v": 1, "shared": ["project/deck.css"]},
+  "title": "SAP Earnings Calls: Insight Deck",
+  "order": ["cover", "method", "monitor", "topics", "narrative", "talkask", "answers", "cfo", "market", "robust", "story", "limits"],
+  "sections": {
+    "s1": {"description": "What was measured and how", "start": "cover"},
+    "s2": {"description": "What management talks about, against the stock and the fundamentals", "start": "monitor"},
+    "s3": {"description": "How analysts ask and how management answers", "start": "talkask"},
+    "s4": {"description": "Tone, the CFO switch and the market", "start": "cfo"},
+    "s5": {"description": "Robustness, the storyline and the limits", "start": "robust"}
+  },
+  "cover": "cover",
+  "faces": {
+    "space-grotesk": {"family": "Space Grotesk", "href": "https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400..700&family=IBM+Plex+Sans:wght@400;600&display=swap"},
+    "ibm-plex-sans": {"family": "IBM Plex Sans", "href": "https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400..700&family=IBM+Plex+Sans:wght@400;600&display=swap"}
+  },
+  "designSystems": []
+}

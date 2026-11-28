@@ -1,0 +1,121 @@
+id,passage_id,quarter,year,confidence,cue,true,err
+L000,2023Q3-030-0,2023Q3,2024,50,"generative AI, clean core, total cloud backlog",2023,1
+L001,2026Q1-017-1,2026Q1,2026,65,RPT-1 foundation model,2026,0
+L002,2024Q3-002-3,2024Q3,2024,80,"Julia White, Scott Russell departure, Q3 wins",2024,0
+L003,2022Q1-036-1,2022Q1,2023,35,"transforming business model, pipeline momentum",2022,1
+L004,2023Q1-032-1,2023Q1,2023,65,"new CFO, 2025 business model",2023,0
+L005,2021Q2-032-0,2021Q2,2022,65,"Sapphire uplift, 350,000 trading partners",2021,1
+L006,2022Q3-017-0,2022Q3,2022,55,"software minus 40%, uncertain times",2022,0
+L007,2023Q1-002-2,2023Q1,2023,85,"Datasphere partners, OpenAI, Sapphire stay tuned",2023,0
+L008,2025Q4-025-1,2025Q4,2025,65,"Sovereign Cloud, regulation, EUR 1bn localization",2025,0
+L009,2021Q2-007-0,2021Q2,2024,40,"CCB ahead of planning, Q1 to Q2",2021,3
+L010,2026Q1-021-1,2026Q1,2025,65,ERP AI migration tools,2026,1
+L011,2023Q2-002-6,2023Q2,2023,70,AI revolution threshold moment,2023,0
+L012,2022Q2-028-0,2022Q2,2022,60,"Qualtrics X+O, priority shifts, delay",2022,0
+L013,2021Q4-007-1,2021Q4,2022,80,"outlook 2022, cloud conversion program ends 2023",2021,1
+L014,2024Q3-002-2,2024Q3,2024,85,"Mistral AI Large 2, GenAI Hub",2024,0
+L015,2022Q3-002-2,2022Q3,2022,80,"energy crisis, Prada, Ricoh, BBC",2022,0
+L016,2026Q2-002-5,2026Q2,2025,85,"AI ERP migration toolchain, AI agents, Dexco",2026,1
+L017,2021Q2-025-0,2021Q2,2021,60,"net new customer share 50%, Industry Cloud",2021,0
+L018,2026Q2-002-3,2026Q2,2025,85,"Joule Work, AI Agent Hub, MCP",2026,1
+L019,2023Q2-003-3,2023Q2,2023,85,Qualtrics divestiture last quarter,2023,0
+L020,2021Q3-004-5,2021Q3,2022,55,"IR change, Anthony Coletta new IR head",2021,1
+L021,2022Q3-010-0,2022Q3,2022,55,over 40% deals above EUR 5 million,2022,0
+L022,2024Q4-011-0,2024Q4,2022,55,"Q4 maintenance uptick, license higher",2024,2
+L023,2023Q3-024-1,2023Q3,2022,75,"accelerated commission amortization, cloud convergence",2023,1
+L024,2022Q2-014-1,2022Q2,2022,80,"3,800 go-to-market heads, Sapphire physical",2022,0
+L025,2021Q2-050-0,2021Q2,2021,80,"RISE larger opportunities, software license Q2 negative",2021,0
+L026,2022Q2-002-3,2022Q2,2021,80,"Moderna COVID, RISE Q2, 20,000 S/4 customers",2022,1
+L027,2024Q1-033-0,2024Q1,2024,50,"clean core, double-digit ACV BTP deals",2024,0
+L028,2026Q1-016-0,2026Q1,2026,60,"agents, graph, 7.3 million data fields",2026,0
+L029,2022Q2-003-3,2022Q2,2022,90,"war in Ukraine EUR 350 million, tax guidance",2022,0
+L030,2021Q2-013-0,2021Q2,2021,75,"half year one, customer satisfaction high, 2022",2021,0
+L031,2021Q1-007-0,2021Q1,2021,60,"Scott's first quarter, hyperscalers RISE",2021,0
+L032,2022Q3-045-0,2022Q3,2023,40,"clean core, public and private cloud",2022,1
+L033,2025Q3-016-0,2025Q3,2025,85,"BDC, agents, LLM data harmonization",2025,0
+L034,2024Q1-062-0,2024Q1,2025,60,"transformation incentive, Business AI",2024,1
+L035,2025Q2-018-0,2025Q2,2025,75,"transformation credit, 2026 outlook",2025,0
+L036,2025Q4-002-1,2025Q4,2026,90,"Q4 2025 best bookings, EUR 77bn backlog",2025,1
+L037,2022Q4-001-3,2022Q4,2022,50,"BMW RISE deal, Lockheed Martin, BTP",2022,0
+L038,2024Q1-012-0,2024Q1,2024,70,"Joule, premium AI consumption, RISE packages",2024,0
+L039,2026Q3-002-4,2026Q3,2026,85,"Dremio and Reltio acquisitions, Joule Studio",2026,0
+L040,2023Q3-029-0,2023Q3,2021,65,"cloud conversion, HANA Cloud, AWS ARM",2023,2
+L041,2025Q2-014-1,2025Q2,2023,35,"Alibaba partnership, China",2025,2
+L042,2023Q3-014-0,2023Q3,2023,60,"CCB over EUR 12bn, RISE three years",2023,0
+L043,2024Q2-007-0,2024Q2,2024,70,"first impact of business AI, GenAI use cases",2024,0
+L044,2025Q4-002-3,2025Q4,2026,90,"Q4 2025 bookings, shift cloud revenue 2026 to 2027",2025,1
+L045,2026Q1-021-0,2026Q1,2026,80,"Q1 AI agents in production, Q4 AI deals",2026,0
+L046,2024Q2-049-1,2024Q2,2024,55,restructuring headcount reductions rehire,2024,0
+L047,2021Q4-042-0,2021Q4,2023,45,"30,000 ECC base, ALDI Employee Central",2021,2
+L048,2021Q1-054-0,2021Q1,2023,40,net new share 40% to 50% Q1,2021,2
+L049,2021Q1-059-0,2021Q1,2021,90,RISE two months out,2021,0
+L050,2025Q2-002-0,2025Q2,2025,90,"tariffs, Q2 cloud revenue 28%, Business AI",2025,0
+L051,2026Q2-002-6,2026Q2,2026,75,"autonomous enterprise, Joule Work Desktop",2026,0
+L052,2021Q1-020-0,2021Q1,2022,65,"second quarter flat support, negative software",2021,1
+L053,2025Q1-001-6,2025Q1,2025,75,"turbulent times, AI efficiencies, Q1",2025,0
+L054,2023Q3-008-1,2023Q3,2022,45,"macro conditions, RISE extended capabilities",2023,1
+L055,2021Q4-027-0,2021Q4,2021,75,"2021 support revenues, 2022 expectation",2021,0
+L056,2026Q2-003-0,2026Q2,2026,90,"Middle East conflict, Reltio, Sapphire autonomous enterprise",2026,0
+L057,2026Q1-022-1,2026Q1,2026,85,"2027 ramp, Near East scenario",2026,0
+L058,2021Q1-078-0,2021Q1,2021,65,"RISE order entry mix, new BTP",2021,0
+L059,2021Q4-002-6,2021Q4,2022,65,"record year, Cloud for Sustainable Enterprises recent",2021,1
+L060,2025Q1-023-1,2025Q1,2025,75,"Business Data Cloud, data products marketplace",2025,0
+L061,2024Q2-002-1,2024Q2,2024,85,"almost 20% deals premium AI, 100 GenAI scenarios",2024,0
+L062,2022Q4-013-2,2022Q4,2023,70,"2023 guidance, working capital 2022",2022,1
+L063,2022Q2-048-0,2022Q2,2023,55,"updating 2025, 2023 guidance",2022,1
+L064,2026Q2-033-0,2026Q2,2025,35,expenses 90% of revenue growth,2026,1
+L065,2024Q4-024-0,2024Q4,2024,70,"agentic AI coming in 2025, Joule orchestrator",2024,0
+L066,2023Q1-056-0,2023Q1,2023,40,"new offering GROW with SAP, HCL",2023,0
+L067,2026Q3-007-4,2026Q3,2026,90,"revenue acceleration 2027, second half 2026",2026,0
+L068,2021Q3-004-2,2021Q3,2021,90,"Q3 S/4HANA Cloud backlog 58%, Asda",2021,0
+L069,2026Q1-002-6,2026Q1,2026,75,"Claude Code, Customer Zero, Joule for ABAP",2026,0
+L070,2026Q1-016-1,2026Q1,2026,60,"agents identity, graph, pharma GxP",2026,0
+L071,2024Q2-032-0,2024Q2,2024,55,"impact for 2025, prudent about environment",2024,0
+L072,2021Q1-078-1,2021Q1,2021,50,"fall bundle for RISE, cross sell",2021,0
+L073,2025Q2-003-1,2025Q2,2025,90,"global trade policy, Q2 push-outs, 86% predictable",2025,0
+L074,2025Q1-018-1,2025Q1,2023,25,ramp of subscription fee,2025,2
+L075,2026Q3-017-0,2026Q3,2026,70,"agent accuracy, harness, ontology layer",2026,0
+L076,2026Q2-040-0,2026Q2,2026,95,"Reltio inclusion, autonomous enterprise launch",2026,0
+L077,2025Q1-002-0,2025Q1,2025,90,"kick off 2025, CCB EUR 18.2bn",2025,0
+L078,2023Q1-007-0,2023Q1,2023,75,"Q1 9% constant, Fiori Datasphere, double digit 2024",2023,0
+L079,2024Q2-052-1,2024Q2,2024,65,"cloud ops under Saueressig, headcount rehiring",2024,0
+L080,2023Q1-050-0,2023Q1,2023,80,"Sapphire ChatGPT, maintenance beyond 2027",2023,0
+L081,2025Q2-021-1,2025Q2,2025,70,"trade predictability, half year two",2025,0
+L082,2024Q4-002-5,2024Q4,2025,85,"delivered 2024 objectives, in 2025 vigilant",2024,1
+L083,2026Q2-003-2,2026Q2,2026,95,"Reltio closed May 7, autonomous enterprise",2026,0
+L084,2025Q4-014-1,2025Q4,2025,55,"AI foundation, Knowledge Graph, H&M deal",2025,0
+L085,2024Q3-025-0,2024Q3,2026,65,"LeanIX comps, Business Network fees waived",2024,2
+L086,2023Q3-024-0,2023Q3,2022,70,"net 1,200 FTE added, software down 39%",2023,1
+L087,2024Q1-055-0,2024Q1,2024,65,"restructuring program, reskill data scientists",2024,0
+L088,2025Q1-015-0,2025Q1,2025,85,Business Data Cloud vs Datasphere,2025,0
+L089,2024Q2-003-2,2024Q2,2024,95,2024 transformation program restructuring EUR 3bn,2024,0
+L090,2025Q2-002-4,2025Q2,2025,90,"14 AI agents, WalkMe, Perplexity",2025,0
+L091,2023Q1-003-0,2023Q1,2023,95,"first call as CFO, Qualtrics sale pending",2023,0
+L092,2022Q3-046-0,2022Q3,2021,85,"Cloud Delivery Harmonization Q3, 73.5% margin",2022,1
+L093,2022Q2-054-0,2022Q2,2022,55,"over 2,000 RISE customers, 400 in Q2",2022,0
+L094,2023Q4-003-5,2023Q4,2024,90,"2024 free cash flow EUR 5.9bn, restructuring EUR 2bn",2023,1
+L095,2023Q1-003-2,2023Q1,2023,90,"Qualtrics sale accretive, Q1 reaffirm 2023",2023,0
+L096,2021Q2-002-1,2021Q2,2022,75,"S/4HANA Cloud backlog 48%, revenue 39%",2021,1
+L097,2024Q3-016-2,2024Q3,2021,65,"cloud margin trending to 75% 2025, Q3",2024,3
+L098,2022Q1-064-0,2022Q1,2022,70,"rising inflation, Taulia, Brexit",2022,0
+L099,2022Q2-002-2,2022Q2,2022,70,"RISE launched beginning of last year, 85% cross-sell",2022,0
+L100,2022Q2-038-1,2022Q2,2022,40,"IT spend pressure uncertainty, SuccessFactors",2022,0
+L101,2025Q4-002-2,2025Q4,2026,90,"Q4 CCB 25%, EUR 77bn total cloud backlog",2025,1
+L102,2022Q3-002-1,2022Q3,2022,80,"nearly 2,500 RISE customers, PaaS 44%, Q3",2022,0
+L103,2024Q3-029-1,2024Q3,2023,45,"NVIDIA on RISE, despite macro, end of maintenance",2024,1
+L104,2023Q2-002-5,2023Q2,2023,95,"Anthropic, Cohere, Aleph Alpha investments",2023,0
+L105,2025Q4-015-0,2025Q4,2026,85,"sovereign solutions, dollar devaluation, AI winning",2025,1
+L106,2026Q1-032-0,2026Q1,2026,85,"All-in on AI program, software sector pressure",2026,0
+L107,2025Q1-026-0,2025Q1,2025,40,"heavy Q4 order entry boost, VFS",2025,0
+L108,2023Q1-002-3,2023Q1,2022,80,"BMW January announcement, AMD Air India go-lives, Q1",2023,1
+L109,2022Q1-010-0,2022Q1,2022,90,"discontinue Russia operations, accelerated amortization",2022,0
+L110,2021Q2-033-0,2021Q2,2023,35,"HXM suite, ECC cross-sell",2021,2
+L111,2026Q1-002-3,2026Q1,2025,70,"Joule for Consultants, AI early stages",2026,1
+L112,2024Q3-006-0,2024Q3,2023,30,installed base large enterprises flywheel,2024,1
+L113,2025Q1-029-0,2025Q1,2026,65,"USD 5 billion buyback, valuations under pressure",2025,1
+L114,2023Q4-023-0,2023Q4,2023,75,"copilot, Microsoft NVIDIA partnership",2023,0
+L115,2022Q3-003-0,2022Q3,2022,90,"Q3 cloud EUR 3.3bn, S/4 CCB 90%, Ukraine",2022,0
+L116,2024Q4-001-9,2024Q4,2025,60,profitable growth 2025 and beyond,2024,1
+L117,2026Q3-014-1,2026Q3,2025,75,"Reltio coming soon, Joule Work Q4",2026,1
+L118,2021Q2-007-1,2021Q2,2022,30,sequential margin increase doubling,2021,1
+L119,2023Q3-007-0,2023Q3,2023,65,"LG Electronics, GROW start, Business AI announcement",2023,0

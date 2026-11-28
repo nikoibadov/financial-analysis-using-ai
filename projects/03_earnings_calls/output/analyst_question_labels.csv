@@ -1,0 +1,222 @@
+id,turn_id,quarter,call_date,speaker,words,topic,topic2,scepticism,pressure_point
+a000,2021Q2-055,2021Q2,2021-07-21,Mark Moerdler,152,T02,T01,-1,"RISE share of backlog, deal fragmentation"
+a001,2022Q2-047,2022Q2,2022-07-21,Michael Briest,48,T08,,0,Update 2025 ambition or new midterm target
+a002,2026Q3-031,2026Q3,2026-10-21,Johannes Schaller,108,T03,T05,0,AI model routing cost savings and margin
+a003,2022Q2-037,2022Q2,2022-07-21,Mohammed Moawalla,211,T09,T05,1,Discretionary cloud risk in recession; cost flex
+a004,2021Q3-022,2021Q3,2021-10-21,Mohammed Moawalla,199,T01,T08,1,Backlog acceleration timing versus Q4 comment
+a005,2026Q2-039,2026Q2,2026-07-23,Michael Turrin,103,T01,T05,1,CCB improved but no operating income flow-through
+a006,2025Q1-021,2025Q1,2025-04-22,Adam Wood,194,T05,T07,0,Flexibility to protect profit and cash flow
+a007,2021Q3-036,2021Q3,2021-10-21,Frederic Boulan,166,T05,T11,0,Cloud option margin impact; 2022 profit guide drivers
+a008,2021Q1-053,2021Q1,2021-04-22,Johannes Schaller,35,T02,T13,0,Structural or volatile S/4 conversion rate
+a009,2026Q2-021,2026Q2,2026-07-23,Michael Briest,100,T06,T05,1,R&D cost up 14% versus headcount 3%
+a010,2024Q2-045,2024Q2,2024-07-22,Balaji Tirupati,81,T03,T12,1,GenAI decision delays at peers versus SAP
+a011,2021Q3-007,2021Q3,2021-10-21,Kirk Materne,168,T02,T01,-1,S/4HANA Cloud geographic split; Americas lagging
+a012,2023Q3-018,2023Q3,2023-10-18,Adam Wood,146,T03,T12,2,"AI copilots table stakes, no value extraction"
+a013,2025Q1-031,2025Q1,2025-04-22,Mark L Moerdler,80,T09,T05,0,Tariff impact on hardware costs and cloud margin
+a014,2025Q1-035,2025Q1,2025-04-22,Philipp Mertens,56,T14,T09,0,Renewed interest in own infrastructure offering
+a015,2024Q4-017,2024Q4,2025-01-28,Mohammed Moawalla,101,T07,T08,1,"FY25 outlook moving parts: FCF definition, tax"
+a016,2024Q1-030,2024Q1,2024-04-22,Jackson Ader,85,T01,T12,0,Net new customers in large deals
+a017,2021Q4-032,2021Q4,2022-01-27,Kirk Materne,119,T02,T01,0,RISE adoption balance across geographies; Americas
+a018,2023Q2-052,2023Q2,2023-07-20,Patrick Walravens,31,T03,T06,1,Need for more AI data scientists
+a019,2026Q2-017,2026Q2,2026-07-23,Kirk Materne,101,T10,T03,1,Return on Prior Labs acquisition and monetisation
+a020,2022Q2-044,2022Q2,2022-07-21,Michael Briest,90,T08,T05,2,Mid-term margin dilution from cloud mix
+a021,2026Q1-027,2026Q1,2026-04-23,Frederic Boulan,70,T03,T04,2,Agentic layer outside SAP capturing value
+a022,2023Q3-028,2023Q3,2023-10-18,Frederic Boulan,156,T05,T06,0,Drivers of PaaS and infrastructure margin gains
+a023,2022Q1-016,2022Q1,2022-04-22,Toby Ogg,116,T05,T02,1,Cloud gross margin headwind size and 2023 level
+a024,2025Q2-031,2025Q2,2025-07-22,Ben Castillo-Bernaus,111,T05,T08,2,H2 profit slowdown: conservatism or investment
+a025,2022Q1-063,2022Q1,2022-04-22,Johannes Schaller,149,T09,T02,2,RISE exposure if recession; projects paused
+a026,2023Q1-026,2023Q1,2023-04-21,Adam Wood,125,T08,,1,New CFO guidance caution and review
+a027,2025Q1-028,2025Q1,2025-04-22,Frederic Boulan,112,T07,T05,-1,Margin phasing and extending buyback program
+a028,2023Q3-060,2023Q3,2023-10-18,Chandramouli Sriraman,54,T13,T07,1,Amortization period change and R/3 support end
+a029,2021Q1-026,2021Q1,2021-04-22,Stefan Slowinski,64,T13,T02,1,Maintenance migrating to subscription; will it decline
+a030,2023Q2-025,2023Q2,2023-07-20,Johannes Schaller,72,T03,T10,0,What AI investments each bring technologically
+a031,2023Q2-015,2023Q2,2023-07-20,Adam Wood,94,T03,T06,1,Internal AI savings versus rising R&D investment
+a032,2022Q2-018,2022Q2,2022-07-21,Adam Wood,227,T08,T09,1,"H2 profitability assumptions, licence weakness"
+a033,2026Q1-031,2026Q1,2026-04-23,Michael Briest,124,T12,T04,1,Third-party data access protection; FT messaging
+a034,2021Q4-011,2021Q4,2022-01-27,Stefan Slowinski,155,T07,T05,1,Is 11% stock comp the new normal
+a035,2025Q2-013,2025Q2,2025-07-22,Jackson Ader,75,T12,T09,0,Alibaba partnership mechanics and China footprint
+a036,2022Q1-043,2022Q1,2022-04-22,Michael Briest,142,T06,T10,2,Unexpected CFO departure and succession
+a037,2025Q4-013,2025Q4,2026-01-29,Frederic Boulan,194,T03,T12,2,AI usage among cloud customers; displacement risk
+a038,2024Q2-026,2024Q2,2024-07-22,Charles Brennan,152,T12,T08,2,Enterprise architect shortage in channel
+a039,2025Q1-011,2025Q1,2025-04-22,Toby Ogg,143,T01,T09,0,CCB tracking above guide; tariff effects
+a040,2026Q1-015,2026Q1,2026-04-23,Charles Brennan,92,T03,T05,1,AI parallels to cloud transition costs
+a041,2026Q1-034,2026Q1,2026-04-23,Jackson Ader,70,T08,T10,2,Why inorganic buffer needed in revenue guidance
+a042,2021Q2-030,2021Q2,2021-07-21,Johannes Schaller,196,T13,T01,0,Support-to-cloud conversion factor trend
+a043,2026Q3-048,2026Q3,2026-10-21,Balajee Tirupati,48,T01,T02,0,Backlog mix: migration versus AI and BDC
+a044,2021Q4-047,2021Q4,2022-01-27,Johannes Schaller,188,T11,T01,-1,SuccessFactors and Concur growth versus average
+a045,2023Q1-061,2023Q1,2023-04-21,Mohammed Moawalla,123,T05,T06,0,Cost efficiency scope beyond gross margin
+a046,2021Q4-052,2021Q4,2022-01-27,Frederic Boulan,175,T02,T07,0,S/4 cloud customer count and FCF
+a047,2023Q4-020,2023Q4,2024-01-24,Adam Wood,146,T06,T03,-1,Post-2025 restructuring benefits; AI data differentiation
+a048,2022Q2-052,2022Q2,2022-07-21,Mark Moerdler,124,T02,T12,0,New customer share of S/4 Cloud
+a049,2023Q3-072,2023Q3,2023-10-18,Ben Castillo-Bernaus,116,T07,T08,2,Implied Q4 FCF decline; factoring unwind
+a050,2024Q1-060,2024Q1,2024-04-22,Charles Brennan,145,T01,T12,2,"Cloud incentives inflating CCB, future headwind"
+a051,2025Q3-036,2025Q3,2025-10-22,Michael Turrin,86,T01,T03,0,Q4 CCB range and swing factors
+a052,2025Q2-006,2025Q2,2025-07-22,Adam Wood,160,T05,T08,2,H2 margin expansion slowing implied
+a053,2021Q2-072,2021Q2,2021-07-21,Josh Waller,79,T01,T09,1,APAC sequential slowdown and China cloud
+a054,2023Q3-047,2023Q3,2023-10-18,Michael Briest,166,T08,T07,0,Linearity of profit and cash to 2025
+a055,2023Q2-029,2023Q2,2023-07-20,James Goodman,114,T08,T05,2,EBIT upgrade too small; H2 implied decline
+a056,2022Q2-012,2022Q2,2022-07-21,Amit Daryanani,209,T09,T01,2,Cloud growth resilience in a recession
+a057,2024Q3-018,2024Q3,2024-10-21,Jackson Ader,63,T14,T12,1,US government investigation risk; federal exposure
+a058,2022Q3-028,2022Q3,2022-10-25,Phil Winslow,123,T12,T09,0,Customer spend resilience on transformation projects
+a059,2021Q2-067,2021Q2,2021-07-21,Mohammed Moawalla,69,T01,,1,Q4 backlog re-acceleration; pull-forward
+a060,2022Q1-035,2022Q1,2022-04-22,Frederic Boulan,154,T09,T08,1,Customer appetite despite Russia and Europe
+a061,2021Q1-013,2021Q1,2021-04-22,Kirk Materne,124,T05,T13,0,Post-COVID opex efficiency versus license decline
+a062,2025Q3-018,2025Q3,2025-10-22,Adam Wood,174,T08,T01,2,Confidence in next-year revenue acceleration
+a063,2025Q2-017,2025Q2,2025-07-22,Michael Briest,79,T07,,0,Contract liabilities inflow; transformation credit unwind
+a064,2026Q2-006,2026Q2,2026-07-23,Adam Wood,196,T08,T05,2,"Weak Q2 and guidance cut, less room"
+a065,2025Q3-012,2025Q3,2025-10-22,Michael Briest,88,T02,T12,0,Uptake of ERP transition option pricing
+a066,2025Q4-006,2025Q4,2026-01-29,Adam Wood,266,T01,T12,2,"Q4 CCB disappointment, late ramps, cancellations"
+a067,2022Q1-021,2022Q1,2022-04-22,Adam Wood,168,T01,T09,1,Confidence in CCB reacceleration; macro cost response
+a068,2022Q3-033,2022Q3,2022-10-25,Charles Brennan,72,T10,T08,0,Larger M&A and organic constant-currency profit
+a069,2024Q1-016,2024Q1,2024-04-22,Johannes Schaller,80,T03,T01,1,Is CCB delta AI-driven; sustainable high-20s
+a070,2024Q2-051,2024Q2,2024-07-22,Johannes Schaller,137,T06,T05,1,Is the efficiency programme really done
+a071,2026Q1-024,2026Q1,2026-04-23,Mark Moerdler,88,T01,T12,2,CCB pull-forward; discounting or contract duration
+a072,2026Q3-042,2026Q3,2026-10-21,Kirk Materne,99,T01,T08,-1,Transactional revenue stabilization continuing into 2027
+a073,2023Q1-020,2023Q1,2023-04-21,Michael Briest,100,T01,T10,1,"Annual report targets post-Qualtrics: CCB, margin"
+a074,2023Q1-012,2023Q1,2023-04-21,Frederic Boulan,132,T09,T12,1,Why no demand slowdown seen at peers
+a075,2025Q2-024,2025Q2,2025-07-22,Charles Brennan,54,T01,,1,One-off catch-up in cloud revenue
+a076,2022Q3-015,2022Q3,2022-10-25,Adam Wood,228,T09,T13,2,Q4 licence closing risk amid macro
+a077,2023Q3-012,2023Q3,2023-10-18,Toby Ogg,101,T01,T08,2,Confidence in implied Q4 cloud acceleration
+a078,2021Q1-083,2021Q1,2021-04-22,Knut Woller,80,T01,T09,-1,"Drivers of EMEA rebound, transformation return"
+a079,2022Q4-038,2022Q4,2023-01-26,Stefan Slowinski,132,T08,T05,1,Hyperscaler leverage; double-digit growth timing
+a080,2026Q1-008,2026Q1,2026-04-23,Mohammed Moawalla,124,T09,T08,1,H2 customer decision pace and macro
+a081,2025Q3-040,2025Q3,2025-10-22,Johannes Schaller,124,T02,T03,1,RISE deals pulled forward; AI role and attach
+a082,2024Q3-014,2024Q3,2024-10-21,Frederic Boulan,150,T01,T08,0,"Cloud ERP acceleration drivers, CCB guide scenarios"
+a083,2021Q2-041,2021Q2,2021-07-21,Frederic Boulan,77,T11,T12,0,"Industry Cloud reception, pricing and pipeline"
+a084,2022Q3-006,2022Q3,2022-10-25,Michael Briest,143,T08,T02,0,"Timing of 2025 plan revisit, RISE visibility"
+a085,2022Q4-005,2022Q4,2023-01-26,Adam Wood,109,T01,T08,2,Cloud revenue lagging CCB; 2023 acceleration
+a086,2024Q4-026,2024Q4,2025-01-28,Frederic Boulan,91,T06,T05,0,Cost levers and go-to-market beyond 2025
+a087,2022Q3-038,2022Q3,2022-10-25,Toby Ogg,94,T08,T05,2,Building blocks for Q4 EBIT growth
+a088,2024Q4-020,2024Q4,2025-01-28,Sven Merkt,64,T01,T13,0,Breakdown of cloud revenue growth sources
+a089,2026Q2-031,2026Q2,2026-07-23,Frederic Boulan,82,T05,T06,2,Cloud margin decline and R&D rebalancing
+a090,2025Q2-035,2025Q2,2025-07-22,Johannes Schaller,129,T14,T12,0,Made for Germany initiative investment
+a091,2021Q2-017,2021Q2,2021-07-21,Kirk Materne,110,T02,T12,0,Cycle versus share gain; S/4 Cloud competitors
+a092,2024Q3-027,2024Q3,2024-10-21,Mark Moerdler,107,T03,T02,1,GenAI hit to cloud gross margin
+a093,2021Q1-072,2021Q1,2021-04-22,Neil Steer,57,T05,T02,0,Public cloud workload share needed for margins
+a094,2026Q3-016,2026Q3,2026-10-21,Charlie Brennan,129,T03,T12,1,How far agents are from target quality
+a095,2024Q1-006,2024Q1,2024-04-22,Toby Ogg,107,T08,T05,0,Rule of 40 achievability
+a096,2026Q3-025,2026Q3,2026-10-21,Mark Moerdler,127,T08,T01,1,Q4 and 2026 revenue guide conservatism
+a097,2021Q4-026,2021Q4,2022-01-27,James Goodman,224,T13,T01,1,Support resilience; cannibalisation; backlog flat outlook
+a098,2024Q1-011,2024Q1,2024-04-22,Adam Wood,144,T03,T02,1,Is AI actually monetized today
+a099,2021Q1-036,2021Q1,2021-04-22,Michael Briest,166,T13,T06,1,License upside reinvestment; low headcount adds
+a100,2023Q4-057,2023Q4,2024-01-24,Mohammed Moawalla,109,T02,T12,1,"Constraints converting backlog, integrator capacity"
+a101,2025Q4-021,2025Q4,2026-01-29,Mohammed Essaji Moawalla,148,T01,T04,2,Steep TCB/CCB decel despite large deals
+a102,2025Q2-009,2025Q2,2025-07-22,Mark Moerdler,88,T05,T03,0,Sustainability of margin gains amid AI investment
+a103,2023Q1-055,2023Q1,2023-04-21,Kirk Materne,97,T11,T01,0,Non-S/4 cloud growth stable; can accelerate
+a104,2025Q4-009,2025Q4,2026-01-29,Charles Brennan,126,T06,T03,1,"How AI savings flow, another restructuring"
+a105,2021Q2-061,2021Q2,2021-07-21,Mark Moerdler,69,T02,T01,0,RISE conversion timing into cloud bookings
+a106,2023Q1-043,2023Q1,2023-04-21,James Goodman,26,T07,T10,0,Use of Qualtrics proceeds
+a107,2022Q2-027,2022Q2,2022-07-21,Johannes Schaller,150,T09,T05,1,Deal-cycle lengthening beyond Qualtrics; margin trajectory
+a108,2025Q2-028,2025Q2,2025-07-22,Mohammed Moawalla,165,T09,T01,-1,What changed to sustain CCB versus peers
+a109,2024Q1-053,2024Q1,2024-04-22,Mohammed Moawalla,192,T06,T07,0,Transformation charge phasing; working capital levers
+a110,2021Q2-006,2021Q2,2021-07-21,Stefan Slowinski,107,T11,T01,2,Flat ex-S/4 backlog despite cross-sell claims
+a111,2024Q2-017,2024Q2,2024-07-22,Mohammed Moawalla,143,T07,T06,0,Working capital savings longevity; reinvestment versus savings
+a112,2026Q1-020,2026Q1,2026-04-23,Ben Castillo-Bernaus,169,T09,T02,2,"Customers pausing migrations, Middle East"
+a113,2022Q4-045,2022Q4,2023-01-26,Toby Ogg,102,T08,T05,1,2023 EBIT growth phasing
+a114,2022Q2-006,2022Q2,2022-07-21,Frederic Boulan,102,T13,T12,2,Licence deceleration cause and pricing actions
+a115,2021Q2-047,2021Q2,2021-07-21,Michael Briest,189,T02,T13,1,RISE versus S/4 mix; support decline confidence
+a116,2023Q4-046,2023Q4,2024-01-24,Charles Brennan,80,T06,T12,2,Restructuring disruption to sales motion
+a117,2021Q4-019,2021Q4,2022-01-27,Adam Wood,283,T01,T07,1,Cloud visibility metrics; spend needed to stay competitive
+a118,2022Q4-032,2022Q4,2023-01-26,Johannes Schaller,131,T01,T02,0,"Cloud extension multiplier, backlog duration"
+a119,2023Q1-036,2023Q1,2023-04-21,Mark Moerdler,85,T05,T11,-2,Business platform gross margin drivers
+a120,2023Q2-047,2023Q2,2023-07-20,Mohammed Moawalla,80,T11,T09,1,"Softness in Ariba, Concur, other LoBs"
+a121,2023Q3-023,2023Q3,2023-10-18,Mohammed Moawalla,99,T08,T05,1,Implied Q4 profit decline; cost dynamics
+a122,2024Q1-038,2024Q1,2024-04-22,Michael Briest,130,T06,T07,1,Size and timing of internal AI savings
+a123,2023Q2-021,2023Q2,2023-07-20,Michael Briest,94,T07,T08,2,FCF needs work; unchanged guide despite capex cut
+a124,2021Q3-041,2021Q3,2021-10-21,Michael Briest,201,T13,T01,2,On-prem decline versus backlog step-up mismatch
+a125,2025Q1-025,2025Q1,2025-04-22,Jackson Ader,85,T09,T02,1,Pipeline insulation from macro disruption
+a126,2022Q3-022,2022Q3,2022-10-25,James Goodman,177,T01,T11,-1,Backlog growth by product versus 2025 plan
+a127,2026Q1-012,2026Q1,2026-04-23,Adam Wood,166,T03,T06,2,GenAI pace-of-innovation problem at SAP
+a128,2022Q4-024,2022Q4,2023-01-26,Michael Briest,98,T05,T02,0,Convergence costs and cloud margin maturity
+a129,2024Q3-011,2024Q3,2024-10-21,Adam Wood,184,T06,T07,1,Reorg disruption risk; FCF repeatability
+a130,2024Q2-013,2024Q2,2024-07-22,Michael Briest,99,T06,T05,1,"Where leavers come from, H2 profit"
+a131,2026Q2-010,2026Q2,2026-07-23,Mohammed Moawalla,129,T01,T03,0,Cloud revenue visibility; AI monetisation timing
+a132,2026Q3-028,2026Q3,2026-10-21,Michael Briest,69,T08,T01,2,Confidence in Q4 EUR 2 billion
+a133,2022Q3-043,2022Q3,2022-10-25,Frederic Boulan,60,T02,T05,0,Private versus public cloud take-up and margin
+a134,2024Q4-034,2024Q4,2025-01-28,Michael Briest,98,T13,T02,1,Extended maintenance scope and licence pricing
+a135,2025Q1-005,2025Q1,2025-04-22,Michael Briest,97,T08,T09,2,Current trading and cloud revenue guide confidence
+a136,2024Q2-020,2024Q2,2024-07-22,Jackson Ader,84,T02,T09,1,Is migration pull-forward demand holding up
+a137,2023Q1-048,2023Q1,2023-04-21,Amit Harchandani,112,T02,T12,0,On-premise support versus cloud balance
+a138,2024Q4-030,2024Q4,2025-01-28,Mark Moerdler,102,T06,T05,1,"Where AI efficiency flows, margin versus reinvest"
+a139,2024Q4-005,2024Q4,2025-01-28,Adam Wood,170,T01,T02,1,CCB deceleration; S/4 upgrade peak
+a140,2023Q1-022,2023Q1,2023-04-21,Michael Briest,40,T07,T08,2,Logic of high factoring in FCF guide
+a141,2021Q3-057,2021Q3,2021-10-21,Adam Wood,229,T02,T04,1,Public cloud sufficiency; analytics competition and charging
+a142,2024Q4-023,2024Q4,2025-01-28,Toby Ogg,66,T03,T01,1,Joule adoption and revenue timing
+a143,2026Q3-038,2026Q3,2026-10-21,Frederic Boulan,82,T05,T08,1,Gross margin down; operating leverage next year
+a144,2024Q3-023,2024Q3,2024-10-21,Mohammed Moawalla,144,T11,T12,0,LoB cross-sell runway in installed base
+a145,2024Q2-043,2024Q2,2024-07-22,Balaji Tirupati,124,T06,T03,1,Program benefit timing; AI-driven decision delays
+a146,2025Q4-017,2025Q4,2026-01-29,Ben Castillo,159,T01,T08,2,Cloud deceleration despite strong backlog signals
+a147,2022Q1-056,2022Q1,2022-04-22,Kirk Materne,52,T02,T01,0,S/4 Cloud backlog: new versus existing customers
+a148,2025Q2-038,2025Q2,2025-07-22,Michael Turrin,96,T12,T09,1,"Sapphire pipeline impact, US public sector elongation"
+a149,2021Q1-069,2021Q1,2021-04-22,Neil Steer,135,T02,,0,RISE deals going private versus public cloud
+a150,2025Q3-015,2025Q3,2025-10-22,Mark Moerdler,89,T04,T03,1,Economics of data flowing to Databricks
+a151,2021Q2-011,2021Q2,2021-07-21,Adam Wood,235,T01,T11,1,Disappointing cloud acceleration; renewal and order metrics
+a152,2023Q3-006,2023Q3,2023-10-18,Mark Moerdler,109,T09,T02,2,Pipeline slowing in ERP amid macro
+a153,2021Q2-023,2021Q2,2021-07-21,Julian Serafini,80,T13,T09,1,License decline: cloud shift versus market
+a154,2025Q2-020,2025Q2,2025-07-22,Frederic Boulan,102,T09,T01,1,Tariffs and public sector effect on CCB
+a155,2023Q2-005,2023Q2,2023-07-20,Toby Ogg,68,T01,T09,2,Transactional revenue shortfall; macro headwinds
+a156,2021Q4-006,2021Q4,2022-01-27,Michael Briest,153,T05,T08,1,Why transitory cloud margin costs vanish
+a157,2025Q1-014,2025Q1,2025-04-22,Charlie Brennan,86,T04,,1,BDC versus Datasphere: rebranding or incremental
+a158,2026Q3-020,2026Q3,2026-10-21,Jackson Ader,84,T01,T03,0,"Americas catching up to EMEA, APAC"
+a159,2023Q1-031,2023Q1,2023-04-21,Toby Ogg,103,T07,T08,1,Confidence in EUR 4.9bn FCF guide
+a160,2023Q2-037,2023Q2,2023-07-20,Ben Castillo-Bernaus,128,T03,T12,1,"Is AI mandatory in RISE, pricing uplift"
+a161,2024Q2-030,2024Q2,2024-07-22,Fredrick Boulan,91,T08,T01,1,Meaning of Q4 decisive for cloud growth
+a162,2024Q2-006,2024Q2,2024-07-22,Mark Moerdler,70,T09,T08,2,"Why no macro impact, next-year worry"
+a163,2022Q4-012,2022Q4,2023-01-26,Amit Harchandani,133,T07,T08,1,2023 FCF bridge; confidence in EUR 8bn
+a164,2021Q1-076,2021Q1,2021-04-22,Mohammed Moawalla,152,T01,T02,0,"New bookings momentum quantification, RISE split"
+a165,2026Q3-013,2026Q3,2026-10-21,Toby Ogg,82,T01,T08,0,Backlog ahead of expectations; upside products
+a166,2023Q4-035,2023Q4,2024-01-24,Ben Castillo-Bernaus,95,T07,T08,1,Levers for FCF conversion improvement
+a167,2023Q4-028,2023Q4,2024-01-24,Toby Ogg,107,T01,T10,1,Core CCB drivers net of M&A; cloud guide reconciliation
+a168,2023Q3-041,2023Q3,2023-10-18,James Goodman,130,T08,T13,2,"Conservative implied guide, Q4 maintenance deceleration"
+a169,2024Q2-048,2024Q2,2024-07-22,Ben Castillo-Bernaus,114,T06,,2,Rehiring instead of savings within restructuring
+a170,2026Q3-045,2026Q3,2026-10-21,Patrick Walravens,58,T11,T12,2,Concur facing faster-growing T&E competitors
+a171,2021Q2-038,2021Q2,2021-07-21,Frederic Boulan,112,T01,T08,1,CCB sufficient for 2025 cloud CAGR
+a172,2024Q4-014,2024Q4,2025-01-28,Johannes Schaller,137,T13,T02,1,Extended maintenance 2033 rationale
+a173,2025Q3-028,2025Q3,2025-10-22,Jackson Ader,97,T12,T01,1,Price discipline impact on bookings linearity
+a174,2021Q4-040,2021Q4,2022-01-27,Mohammed Moawalla,158,T11,T01,0,Remaining cross-sell runway in base
+a175,2022Q4-017,2022Q4,2023-01-26,James Goodman,127,T10,,1,Rationale and timing of Qualtrics divestiture
+a176,2021Q1-019,2021Q1,2021-04-22,Mark Moerdler,74,T13,T02,0,On-premise ERP renewal rates
+a177,2021Q3-051,2021Q3,2021-10-21,Mark Moerdler,145,T02,T11,0,Revenue lift from workload shift; cloud attach
+a178,2026Q2-014,2026Q2,2026-07-23,Ben Castillo-Bernaus,153,T08,T01,2,Implied H2 cloud revenue deceleration
+a179,2025Q3-024,2025Q3,2025-10-22,Frederic Boulan,63,T12,,1,Oracle infrastructure pivot competitive risk
+a180,2023Q4-006,2023Q4,2024-01-24,Frederic Boulan,140,T02,T06,1,"Large-customer traction, new cloud growth board role"
+a181,2025Q1-038,2025Q1,2025-04-22,Keith Bachman,167,T04,T05,1,BDC cannibalisation risk and margin dilution
+a182,2023Q4-040,2023Q4,2024-01-24,James Goodman,150,T08,T01,1,Implied caution in 8-10% revenue guide
+a183,2024Q2-035,2024Q2,2024-07-22,Sven Merkt,52,T01,T09,0,Transactional cloud revenue growth and H2 comps
+a184,2021Q1-006,2021Q1,2021-04-22,Kirk Materne,108,T01,T12,2,Weaker Americas cloud revenue
+a185,2022Q3-009,2022Q3,2022-10-25,Michael Briest,43,T02,T01,0,RISE contract growth over time
+a186,2021Q1-051,2021Q1,2021-04-22,Johannes Schaller,178,T01,T09,2,"US slowdown, Americas share of backlog"
+a187,2026Q3-034,2026Q3,2026-10-21,Ben Castillo,105,T03,T12,1,Headless software and model-agnostic AI strategy
+a188,2023Q3-066,2023Q3,2023-10-18,Johannes Schaller,178,T03,T12,1,Customer feedback on 30% AI pricing uplift
+a189,2024Q2-023,2024Q2,2024-07-22,Toby Ogg,126,T01,T09,1,"Macro headwinds, migration credits, H2 backlog confidence"
+a190,2022Q1-006,2022Q1,2022-04-22,James Goodman,97,T09,T05,2,"Europe weakness, outsized Russia profit impact"
+a191,2023Q4-013,2023Q4,2024-01-24,Johannes Schaller,129,T10,T06,2,Underperforming non-ERP cloud 18%; action
+a192,2024Q3-005,2024Q3,2024-10-21,Michael Briest,125,T12,T09,1,"Large deal mix, Q4 pipeline in volatility"
+a193,2024Q1-043,2024Q1,2024-04-22,James Goodman,195,T13,T02,1,Remaining maintenance base transition; services weakness
+a194,2024Q4-010,2024Q4,2025-01-28,Jackson Ader,75,T13,T02,0,2025 support revenue amid migrations
+a195,2024Q2-010,2024Q2,2024-07-22,Adam Wood,103,T03,T02,-1,AI driving S/4 move; use cases
+a196,2023Q2-011,2023Q2,2023-07-20,Frederic Boulan,69,T07,T10,0,Optimal leverage and buyback increase
+a197,2021Q3-046,2021Q3,2021-10-21,Amit Harchandani,129,T11,T12,0,HXM growth and competition; CX ambitions
+a198,2025Q3-008,2025Q3,2025-10-22,Mohammed Moawalla,78,T01,T08,2,"Backlog delays, Q4 cloud step-down"
+a199,2022Q3-050,2022Q3,2022-10-25,Mohammed Moawalla,165,T01,T02,0,Q4 CCB acceleration; installed base penetration runway
+a200,2022Q1-027,2022Q1,2022-04-22,Stacy Pollard,118,T05,T09,1,Russia profit hit carryover into 2023
+a201,2021Q3-030,2021Q3,2021-10-21,James Goodman,178,T13,T05,2,License guide implies sharp Q4 drop; conservatism
+a202,2023Q1-041,2023Q1,2023-04-21,James Goodman,144,T06,T05,1,OpEx intensity and restructuring scope
+a203,2025Q3-031,2025Q3,2025-10-22,Charlie Brennan,170,T03,T13,1,"Funding AI investment; support decline, TCB transfer"
+a204,2023Q4-053,2023Q4,2024-01-24,Michael Briest,34,T13,T08,1,Licence decline path after beat
+a205,2024Q3-031,2024Q3,2024-10-21,Sven Merkt,119,T13,T08,2,Support decline trend; conservative Q4 guide
+a206,2026Q2-028,2026Q2,2026-07-23,Charles Brennan,88,T14,T13,1,EU maintenance ruling prolonging ECC use
+a207,2021Q1-058,2021Q1,2021-04-22,Adam Wood,186,T02,T12,0,RISE complexity confusion; public cloud competitiveness
+a208,2026Q3-010,2026Q3,2026-10-21,Adam Wood,129,T08,T09,2,Why guide only slight CCP decel
+a209,2025Q1-017,2025Q1,2025-04-22,Mohammed Moawalla,157,T09,T01,1,Large-deal sustainability; FX assumption choice
+a210,2023Q4-051,2023Q4,2024-01-24,Michael Briest,91,T05,T13,2,Q4 profitability miss despite licence beat
+a211,2025Q1-008,2025Q1,2025-04-22,Ben Castillo,141,T01,T08,2,Cloud revenue deceleration causes; return to guide
+a212,2025Q4-028,2025Q4,2026-01-29,Toby Ogg,66,T07,T08,2,Reconciling FCF headwinds with EUR 10bn guide
+a213,2021Q1-065,2021Q1,2021-04-22,James Goodman,212,T08,T05,0,Exit growth above guide; cloud margin investment drag
+a214,2023Q1-006,2023Q1,2023-04-21,Stefan Slowinski,121,T08,T01,1,On track for double-digit 2024 revenue
+a215,2024Q3-034,2024Q3,2024-10-21,Toby Ogg,118,T01,T12,0,WalkMe contribution to backlog; go-to-market changes
+a216,2024Q1-024,2024Q1,2024-04-22,Frederic Boulan,119,T01,T02,0,Drivers of sequential CCB acceleration
+a217,2025Q4-024,2025Q4,2026-01-29,Mark Moerdler,115,T01,T14,2,Why CCB missed street; sovereign deal economics
+a218,2026Q2-036,2026Q2,2026-07-23,Toby Ogg,101,T08,T05,2,H2 EBIT re-acceleration implied by guide
+a219,2023Q3-035,2023Q3,2023-10-18,Kirk Materne,111,T01,T12,1,Americas cloud softness: macro or competition
+a220,2023Q2-043,2023Q2,2023-07-20,Charles Brennan,95,T01,T08,1,Cloud revenue growth lagging CCB growth

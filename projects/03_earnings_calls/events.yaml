@@ -1,0 +1,17 @@
+# date = event date (or the call date where the event is first discussed); source = press release/news URL or the call transcript where it is evidenced.
+# type: exec | M&A | strategy | restructuring | guidance | macro
+events:
+  - {date: "2021-04-22", type: strategy, label: "RISE with SAP era (cloud-transition focus)", source: "Q1 2021 call (RISE mentioned 11x)"}
+  - {date: "2022-04-22", type: macro, label: "Russia/Ukraine war, SAP wind-down", source: "Q1 2022 call"}
+  - {date: "2022-10-25", type: "M&A", label: "Taulia integration", source: "Q3 2022 call"}
+  - {date: "2023-01-26", type: exec, label: "Mucic's last call as CFO", source: "Q4 2022 call"}
+  - {date: "2023-03-07", type: exec, label: "Dominik Asam becomes CFO", source: "https://www.zawya.com/en/press-release/people-in-the-news/sap-announces-dominik-asam-as-new-cfo-yxagxbip"}
+  - {date: "2023-03-13", type: "M&A", label: "Agreement to sell Qualtrics stake", source: "Q1 2023 call ('announcement in March')"}
+  - {date: "2024-01-23", type: restructuring, label: "EUR 2bn restructuring, ~8,000 roles, AI focus", source: "https://siliconangle.com/2024/01/24/sap-announces-major-restructuring-plan-impacting-8000-jobs/"}
+  - {date: "2024-06-05", type: strategy, label: "Financial Analyst Conference (Sapphire Orlando)", source: "Q1 2024 call"}
+  - {date: "2024-10-21", type: "M&A", label: "WalkMe acquisition completed", source: "Q3 2024 call"}
+  - {date: "2025-04-22", type: macro, label: "US tariffs / FX headwind", source: "Q1 2025 call (tariffs 8x)"}
+  - {date: "2025-10-22", type: "M&A", label: "SmartRecruiters acquisition closed", source: "Q3 2025 call"}
+  - {date: "2026-01-29", type: guidance, label: "Q4-25: weaker CCB outlook, shares -15%+, EUR 10bn buyback", source: "https://www.nasdaq.com/articles/saps-q4-earnings-revenues-y-y-stock-down-weak-cloud-backlog"}
+  - {date: "2026-05-13", type: strategy, label: "Financial Analyst Conference 2026 (Sapphire)", source: "https://www.nasdaq.com/press-release/sap-quarterly-statement-q1-2026-2026-04-23"}
+  - {date: "2026-07-23", type: "M&A", label: "AI data platform deals (Dremio, Reltio, Prior Labs)", source: "Q2 2026 call"}

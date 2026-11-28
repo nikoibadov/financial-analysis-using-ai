@@ -1,0 +1,12 @@
+<section id="robust">
+<p class="eyebrow">Robustness checks from the literature</p>
+<h2>The AI scores hold up against a dictionary and a topic model; look-ahead bias is real</h2>
+<div class="nums">
+<div class="num" style="--i:0"><p class="big">0.70</p><p class="lbl">Loughran–McDonald net tone vs AI sentiment, call level</p></div>
+<div class="num" style="--i:1"><p class="big">0.69</p><p class="lbl">LDA vs AI topic over time, for AI (median of 10 random seeds)</p></div>
+<div class="num" style="--i:2"><p class="big warm">62%</p><p class="lbl">“blind” passages dated to the exact year (chance 17%)</p></div>
+</div>
+<img class="figwide" src="/_blob/4cf8964d23f9d1f0fd872c676454c0c9" alt="Three panels: dictionary vs LLM sentiment scatter; look-ahead confusion matrix; LDA vs LLM topic correlations across 10 seeds">
+<p class="src">Figure: fig12_robustness.png · LM master dictionary via pysentiment2; scikit-learn LDA, 14 topics, 10 seeds; dating probe on 120 passages</p>
+<aside>Dictionary uncertainty words also track AI confidence inversely (−0.71). LDA replicates AI, migration and cash (median 0.67–0.69 over 10 seeds) but backlog only weakly (0.34), and single runs swing widely (AI from −0.07 to 0.85), so treat it as a rough check (NMI 0.28). Product names such as RISE, Joule and Reltio date a passage even without names or dates, so look-ahead bias cannot be ruled out; anonymising further would also strip real signal.</aside>
+</section>
